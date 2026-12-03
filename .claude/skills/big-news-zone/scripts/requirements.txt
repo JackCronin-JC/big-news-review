@@ -1,0 +1,12 @@
+# Video toolchain: Python 3.12 (spaCy, which misaki needs, does not build on 3.14).
+# Install into the venv at .bnr/zone/tts/venv; the renderer runs on that same interpreter.
+# kokoro-v1.0.onnx and voices-v1.0.bin (Kokoro model files) sit next to tts_kokoro.py's link
+# in .bnr/zone/tts/; they are not in git. ffmpeg and ffprobe must be on PATH.
+kokoro-onnx==0.6.1
+misaki==0.9.4
+numpy==2.5.5
+onnxruntime==1.32.0
+soundfile==0.14.0
+pillow==13.0.0
+spacy==3.8.18
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

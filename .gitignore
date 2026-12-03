@@ -1,0 +1,13 @@
+# Big News Review build scratch: raw API data, intermediate JSON, render temp
+.bnr/
+__pycache__/
+*.pyc
+
+# Voice model files and virtual environments for the video
+*.onnx
+voices-*.bin
+venv/
+.venv/
+
+# Local Claude Code settings
+.claude/settings.local.json
