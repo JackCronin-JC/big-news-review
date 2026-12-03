@@ -30,6 +30,9 @@ archive index, with the latest week pinned at the top.
 /week-9/          Week 9, with both trade trackers, Nobody's lineup, Road to Glory (playoff
                   odds from 100,000 simulated finishes of the remaining schedule), and
                   redzone.mp4 with Bot Hanson
+/week-12/         Week 12, with Weeks 10 and 11 inside (no separate pages), Trade Talk (every
+                  trade of the season scored, plus the Jack and Jake tracker), Road to Glory
+                  with exact clinch and elimination checks, and redzone.mp4 with Bot Hanson
 ```
 
 To add a week: copy the most recent `week-N/` to `week-N+1/`, replace the
