@@ -11,7 +11,10 @@ is the point of you: the author reads what they meant to write, and you read wha
 ## Inputs
 
 The site directory, the week N, and the data folder (`BNR_DATA`, default `.bnr/data`). If you
-are given only a week, the site is the repo root.
+are given only a week, the site is the repo root. You may be asked to audit the In the Hunt page
+(`in-the-hunt/index.html`) too. On that page, also check every route row against a replay of the
+simulations (`.claude/skills/in-the-hunt/scripts/paths.py`), the embedded model constants against
+`odds{N}.json`, and every WHAT IT TAKES condition against all outcomes of the last week.
 
 ## Ground rules
 

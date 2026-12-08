@@ -92,6 +92,9 @@ Hand the `big-news-zone` skill to the `bnr-video-producer` agent once the copy i
 its length is known, re-run step 6 with the final zone intro (what it covers and how long it
 runs).
 
+In the last regular-season week, while teams are still in the hunt, also build the In the Hunt
+page with the `in-the-hunt` skill and link it from the week page and `index.html`.
+
 ### 9. Check
 
 Follow `references/checks.md`:

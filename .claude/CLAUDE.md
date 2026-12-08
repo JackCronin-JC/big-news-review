@@ -5,6 +5,8 @@ A static GitHub Pages site for the Sleeper fantasy league *Dont tell your motha*
 
 - `week-N/index.html`: the weekly review, a roast built on real numbers, plus the Big News Zone
   video (`redzone.mp4`, `redzone.vtt`, `redzone-poster.jpg`).
+- `in-the-hunt/index.html`: In the Hunt, every team still chasing a playoff place with an animated
+  route into the playoffs (the `in-the-hunt` skill).
 - `index.html`: the All Weeks page. The season stats dashboard sits between
   `<!-- dashboard:start -->` and `<!-- dashboard:end -->`, followed by one card per week.
 
@@ -19,6 +21,7 @@ league better than any script does and they will catch a wrong number.
 | Rebuild the season stats page | `/update-stats [N]` | `season-stats` | `bnr-data-analyst` |
 | Make or fix the video | `/make-zone [N]` | `big-news-zone` | `bnr-video-producer` |
 | Check a built week before it goes out | `/check-week [N]` | `big-news-review` (checks) | `bnr-fact-checker` |
+| Build the In the Hunt page (animated routes to the playoffs) | `/make-hunt [N]` | `in-the-hunt` | `bnr-hunt-builder`, `bnr-fact-checker` |
 
 The rules in `.claude/rules/` apply to every change: `numbers-and-claims.md`,
 `voice-and-people.md`, `publishing.md`.

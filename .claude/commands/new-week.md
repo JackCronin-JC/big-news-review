@@ -14,3 +14,5 @@ Arguments: $ARGUMENTS
   and the video) are in unless the request drops one.
 - Finish with the stats page (`season-stats`) and the video (`big-news-zone`), then run every
   gate in `.claude/rules/publishing.md`. Push, and reply with what went live and the URL.
+- In the last regular-season week, while teams are still in the hunt, also rebuild In the Hunt
+  (`/make-hunt`, the `in-the-hunt` skill). In any other week, ask the editor before building it.

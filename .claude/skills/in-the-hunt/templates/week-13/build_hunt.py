@@ -1,6 +1,6 @@
 """Build in-the-hunt/index.html from the data files and the sources in src/ next to this script.
 
-Run from the repo root:  PYTHONPATH=.claude/skills/big-news-review/scripts BNR_WEEK=13 python3 .claude/skills/big-news-review/templates/in-the-hunt/build_hunt.py
+Run from the repo root:  PYTHONPATH=.claude/skills/big-news-review/scripts BNR_WEEK=13 python3 .claude/skills/in-the-hunt/templates/week-13/build_hunt.py
 Every number the page computes (records, points for, model constants, odds, "After Week 12") comes from the
 data files here; the checker re-derives them separately from the raw files.
 """

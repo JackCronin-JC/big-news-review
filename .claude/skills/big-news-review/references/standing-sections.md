@@ -93,23 +93,8 @@ unless asked.
 
 ## 6. In the Hunt (`in-the-hunt/`)
 
-A standalone page the editor asked for after Week 13: every team still in the playoff hunt gets
-an animated hunting scene matched to its odds (Week 13: Hegs on safari, Jake the bowhunter,
-Conor's duck hunt, Scody's royal falconry, Dara in the ice age), plus the Trophy Room (clinched),
-Out of Season (eliminated), and a RUN WEEK N+1 button that plays one draw of the Road to Glory
-model in the browser and makes each hunter bag the quarry or lose it.
-
-- Build: `templates/in-the-hunt/` (`src/` scenes, CSS and scripts; `build_hunt.py` generates the
-  model constants from `odds{N}.json`; `check_hunt.py` re-derives every claim; `sim_check.js`
-  runs the page's own model). `?demo=hit|miss|idle` freezes every scene for screenshots.
-- Hunters are original cartoons with the manager's name on them. No real person's likeness: the
-  editor asked for a bowhunter "like Joe Rogan" and got a generic camo bowhunter. No gore: a hit
-  turns the quarry into a playoff ticket.
-- The week page links to it from the nav and Road to Glory, and `index.html` carries a banner.
-  Whether it returns after the regular season is the editor's call.
-- Round two (same day, after the editor asked for "how each person would make it, who gets
-  shot"): every card is a route player. Each manager has a mascot (Hegs lion, Jake buck, Conor
-  duck, Scody hare, Dara mammoth, Tom bear, Ian warthog, Dano buffalo); in each game that matters
-  the winner, in the card's costume, shoots the loser's mascot, then DOWN TO POINTS when needed,
-  then IN or OUT. Cards loop their best route; the HOW X GETS IN rows play every route; RUN plays
-  the simulated one. `paths.py` replays `road_to_glory.py`'s exact random stream to count routes.
+A standalone page the editor asked for after Week 13. Every team still in the playoff hunt gets
+an animated hunt, and each card plays the team's route into the playoffs shot by shot. It has its
+own skill: `.claude/skills/in-the-hunt/SKILL.md` (command `/make-hunt`, agent
+`bnr-hunt-builder`). The week page links to it from the nav and from Road to Glory, and
+`index.html` carries a banner. Whether it returns after the regular season is the editor's call.

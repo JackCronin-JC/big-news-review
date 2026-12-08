@@ -1,7 +1,7 @@
 """Check in-the-hunt/index.html against the raw Sleeper and ESPN data.
 
 Usage (from the repo root):
-  PYTHONPATH=.claude/skills/big-news-review/scripts BNR_WEEK=13 python3 .claude/skills/big-news-review/templates/in-the-hunt/check_hunt.py <site_dir>
+  PYTHONPATH=.claude/skills/big-news-review/scripts BNR_WEEK=13 python3 .claude/skills/in-the-hunt/templates/week-13/check_hunt.py <site_dir>
 
 Every number-bearing phrase is built here from data/ (m1..m13, rosters, tx*.json, espn*.json, odds13.json,
 exact13.json and the published week-12 page), never from facts13.json and never copied from the page, and must
@@ -363,7 +363,7 @@ for label, text in (('visible text', TXT), ('aria-labels and titles', ' | '.join
 
 # ------------------------------------------------------------ the routes (paths.py replays road_to_glory.py's random stream)
 here = os.path.dirname(os.path.abspath(__file__))
-rp = subprocess.run([sys.executable, os.path.join(here, 'paths.py')], capture_output=True, text=True)
+rp = subprocess.run([sys.executable, os.path.join(here, '..', '..', 'scripts', 'paths.py')], capture_output=True, text=True)
 check(rp.returncode == 0 and 'replay matches odds13 n_playoff for all five' in rp.stdout, 'paths.py replay reproduces odds13 n_playoff for all five hunters: ' + rp.stderr[-300:])
 PA = load('paths13.json'); GW = PA['games_won']
 eq(PA['n'], N, 'paths13 n')
