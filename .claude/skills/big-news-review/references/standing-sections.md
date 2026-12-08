@@ -107,3 +107,9 @@ model in the browser and makes each hunter bag the quarry or lose it.
   turns the quarry into a playoff ticket.
 - The week page links to it from the nav and Road to Glory, and `index.html` carries a banner.
   Whether it returns after the regular season is the editor's call.
+- Round two (same day, after the editor asked for "how each person would make it, who gets
+  shot"): every card is a route player. Each manager has a mascot (Hegs lion, Jake buck, Conor
+  duck, Scody hare, Dara mammoth, Tom bear, Ian warthog, Dano buffalo); in each game that matters
+  the winner, in the card's costume, shoots the loser's mascot, then DOWN TO POINTS when needed,
+  then IN or OUT. Cards loop their best route; the HOW X GETS IN rows play every route; RUN plays
+  the simulated one. `paths.py` replays `road_to_glory.py`'s exact random stream to count routes.

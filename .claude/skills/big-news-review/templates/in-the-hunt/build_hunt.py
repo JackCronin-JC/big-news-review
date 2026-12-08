@@ -61,6 +61,7 @@ RUN_NOTE = "Each press plays one random Week 14 from the same model as the odds,
 HOW = ("The odds come from 100,000 simulated Week 14s. Each team's score is drawn from a normal curve centred on its season average, pulled three weeks' worth towards the league average of 123.09, with a spread of 23.89. "
        "The top six make the playoffs, with ties broken on points for. Every \"clinched\", \"in\" and \"out\" on this page was also checked exactly against all 32 ways the five Week 14 games can go. "
        "In 100,000 simulations Hegs never missed, so the real fight is four teams for one place. " "The model knows nothing about injuries or byes: Arizona and Dallas sit out Week 14, which takes Tyler Allgeier and Trey McBride from Scody and Dak Prescott from Hegs. " "The WHAT IT TAKES lines for Jake, Conor, Scody and Dara assume Hegs stays in the top six. Hegs only drops out by losing to Dano while at least two 5-8 teams win and pass Hegs on points, and then the two of them with the most points are in.")
+HOW2 = "The routes come from the same 100,000 simulations: for each team, every combination of the three games between the chasers, how often it happens, and how often that team gets in on it."
 CARDS = {
  'Hegs': dict(kick='THE SAFARI', head='SAFARI, SO GOOD',
    takes="Beat Dano and the 5 seed is Hegs's. Lose, and Hegs is still in unless two chasers finish 6-8 with more points: they start 108.42 (Jake), 116.74 (Conor), 143.08 (Scody) and 159.72 (Dara) behind. Hegs made it in all 100,000 simulations.",
@@ -90,15 +91,79 @@ def burst_css(m):
     return (f"@keyframes {p}-burst{{0%,{a}%{{opacity:0;transform:translate(0,0) scale(.2)}}"
             f"{a + 2}%{{opacity:1;transform:translate(calc(var(--dx)*.3),calc(var(--dy)*.3)) scale(1)}}"
             f"{b}%,100%{{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1)}}}}")
+# ---------- stages: themed backdrop + shooter (stageN.svg), shared layers added here ----------
+STAR_DIRS = [(-30, -14), (30, -18), (-12, -34), (18, -36), (-38, 6), (40, 4)]
+def common(m):
+    cx, fy, vx, vy = (int(x) for x in m.groups())
+    st = ''.join(f'<g class="tg-st" style="--dx:{dx}px;--dy:{dy}px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g>' for dx, dy in STAR_DIRS)
+    return (f'<g class="tg" transform="translate({cx},{fy})">'
+            '<g class="tg-m"><g class="tg-mi"><use class="tg-use" href="#m-hegs" x="-40" y="-58" width="80" height="60"/></g></g>'
+            '<g class="tg-tag"><rect class="o" x="-23" y="4" width="46" height="13.5" rx="2" fill="#fffbe6"/><text class="tg-n" x="0" y="14.4" font-size="11.5" fill="#14211B">NAME</text></g>'
+            '<g class="tg-pen"><path class="ol" stroke-width="2.2" d="M0 0V-50"/><path class="o" fill="#B3261E" d="M0-50H52L43-37 52-24H0Z"/>'
+            '<text class="tg-pl" x="23" y="-36.5" font-size="17" fill="#fff">L</text><text class="tg-pn" x="23" y="-27.4" font-size="8.6" fill="#fff">NAME</text></g>'
+            f'<g class="tg-pf" transform="translate(0,-30)">{st}</g></g>'
+            '<g class="ptsg"><rect x="8" y="8" width="304" height="164" rx="9" fill="#fffdf2" stroke="#2a1f16" stroke-width="2"/>'
+            '<text class="pt-h" x="160" y="29" font-size="18" fill="#B3261E">DOWN TO POINTS</text><g class="pt-rows"></g></g>'
+            f'<g transform="translate({vx},{vy})"><g class="vtk-in"><use href="#tkt" x="-39" y="-19.5" width="78" height="39"/>'
+            '<use href="#star" x="-52" y="-24" width="11" height="11"/><use href="#star" x="42" y="-26" width="9" height="9"/><use href="#star" x="40" y="12" width="10" height="10"/><use href="#star" x="-50" y="10" width="8" height="8"/></g></g>'
+            f'<g transform="translate({cx},{fy - 24})"><g class="vtk-out"><path class="ol" stroke-width="2" d="M-8 12L-12 24M8 12L12 24"/><use href="#tkt" x="-26" y="-13" width="52" height="26"/></g></g>')
 SCENE_FILES = {'Hegs': 1, 'Jake': 2, 'Conor': 3, 'Scody': 4, 'Dara': 5}
-scene_css, scenes = '', {}
+scene_css, scenes = read('stage.css') + '\n' + burst_css(re.match(r'@@BURST:(\w+):([\d.]+):([\d.]+)@@', '@@BURST:tg:45:66@@')) + '\n', {}
 for n, i in SCENE_FILES.items():
-    f = f'scene{i}.svg'
-    if os.path.exists(os.path.join(SRC, f)):
-        scenes[n] = read(f)
-        scene_css += re.sub(r'@@BURST:(\w+):([\d.]+):([\d.]+)@@', burst_css, read(f'scene{i}.css')) + '\n'
-    else:
-        scenes[n] = '<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="Scene to come"><rect width="320" height="180" fill="#456"/></svg>'
+    scenes[n] = re.sub(r'@@COMMON:(\d+):(\d+):(\d+):(\d+)@@', common, read(f'stage{i}.svg'))
+    scene_css += read(f'stage{i}.css') + '\n'
+MASCOTS = read('mascots.svg')
+
+# ---------- routes (paths13.json, a replay of the same 100,000 simulations) ----------
+PA = load('paths13.json')
+GW = PA['games_won']
+CHASE = [('Scody', 'Jake'), ('Conor', 'Tom'), ('Ian', 'Dara')]
+ORDER = {'Hegs': ['HD'], 'Jake': ['SJ', 'CT', 'ID'], 'Scody': ['SJ', 'CT', 'ID'], 'Conor': ['CT', 'SJ', 'ID'], 'Dara': ['ID', 'SJ', 'CT']}
+GAMEPAIR = {'HD': ('Hegs', 'Dano'), 'SJ': ('Scody', 'Jake'), 'CT': ('Conor', 'Tom'), 'ID': ('Ian', 'Dara')}
+CIDX = {'SJ': 0, 'CT': 1, 'ID': 2}
+FENCE = f"{PF13['Hegs'] - PF13['Jake']:.2f}"
+def loser_of(g, w): return GAMEPAIR[g][1] if GAMEPAIR[g][0] == w else GAMEPAIR[g][0]
+def join_and(xs): return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
+def route_rows(n):
+    rows = []
+    if n == 'Hegs':
+        for w in ('Hegs', 'Dano'):
+            inn = sum(r['n'] for r in PA['ways']['Hegs'] if r['winners'][0] == w)
+            rows.append(dict(win=[w], happens=GW[w], inn=inn, shots=[(w, loser_of('HD', w))], tied=[]))
+        rows.sort(key=lambda r: -r['inn'])
+        return rows
+    for r in PA['routes'][n]:
+        if not r['hunter_in']: continue
+        win = r['winners']
+        wmap = {g: win[CIDX[g]] for g in CIDX}
+        tied = sorted({wmap['SJ']} | ({'Conor'} if wmap['CT'] == 'Conor' else set()) | ({'Dara'} if wmap['ID'] == 'Dara' else set()), key=lambda x: HUNTERS.index(x))
+        rows.append(dict(win=win, happens=r['happens'], inn=r['hunter_in'], shots=[(wmap[g], loser_of(g, wmap[g])) for g in ORDER[n]], tied=tied))
+    return rows
+def route_html(n):
+    rows = route_rows(n); out = ''
+    for i, r in enumerate(rows):
+        every = r['inn'] == r['happens']
+        words = ', '.join(f'{w} shoots {l}' for w, l in r['shots'])
+        if n == 'Hegs':
+            tail = f"{n} in every time" if r['shots'][0][0] == 'Hegs' else f"{n} still in every time: nobody clears the {FENCE} fence"
+        else:
+            others = [t for t in r['tied'] if t != n]
+            tail = f"{n} in every time" if every else f"{n} in {pc(r['inn'], r['happens'])} of these: down to points with {join_and(others)}"
+        lead = f"Happens in {pc(r['happens'])}" + (' of simulations' if i == 0 else '')
+        if n == 'Hegs': sub = f"Down to points: Hegs stays in every time, nobody clears the {FENCE} fence" if r['shots'][0][0] == 'Dano' else ''; tied = ['Hegs'] + HUNTERS[1:] if sub else []
+        else:
+            tied = r['tied'] if not every else []
+            sub = f"Down to points: {n} gets in on {pc(r['inn'], r['happens'])} of these" if tied else ''
+        icons = ''.join(f'<svg class="mi" viewBox="0 0 80 60"><use href="#m-{l.lower() if l != "Hegs" else "hegs"}"/></svg>' for w, l in r['shots'])
+        out += (f'<li><button type="button" class="rt" data-w="{",".join(r["win"])}" data-tied="{",".join(tied)}" data-sub="{html.escape(sub)}" aria-pressed="false">'
+                f'<span class="rt-ic" aria-hidden="true">{icons}</span><span class="rt-t">{esc(words)}</span><span class="rt-n">{esc(lead)} · {esc(tail)}</span></button></li>')
+    total = f"All routes: {n} in {odds_label(n)}"
+    tot = sum(r['inn'] for r in rows)
+    assert tot == OT[n]['n_playoff'] or n == 'Hegs', (n, tot)
+    if n == 'Hegs': assert tot == OT['Hegs']['n_playoff'] == N
+    return f'<ul class="routes">{out}</ul><p class="rt-all">{total}</p>'
+CONST['gameWin'] = {w: pc(c) for w, c in GW.items()}
+CONST['fence'] = FENCE
 
 # ---------- trophy room ----------
 def cup(fill, star=False):
@@ -146,13 +211,17 @@ for n in HUNTERS:
     line = f"Week 14 v {OPP[n]}: win {cond_label(n, True)}, lose {cond_label(n, False)} · After Week 12: {after12(n)}"
     team = team_name(RID[n])
     seed = '5 SEED' if n == 'Hegs' else '6 SEED'
-    cards_html += f'''<article class="hcard sc" id="card-{n.lower()}" data-nick="{n}" data-s="idle">
+    cards_html += f'''<article class="hcard sc" id="card-{n.lower()}" data-nick="{n}" data-ph="idle">
 <p class="kick">{c['kick']}</p>
 <h3 class="hl">{c['head']}</h3>
 <div class="scene">
 {scenes[n]}
 <div class="ov" aria-hidden="true"></div>
 </div>
+<div class="pbar"><div class="dots" aria-hidden="true"></div><button type="button" class="replay">REPLAY</button></div>
+<p class="cap"><b class="cap-t"></b><span class="cap-o"></span></p>
+<h4 class="lab">HOW {n.upper()} GETS IN</h4>
+{route_html(n)}
 <p class="mgr">{n} <span>· {esc(team)} · {REC[n]} · {PF[n]} PF</span></p>
 <div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:{width:.2f}%"></span></span><span class="gl-val">{lab}</span></div>
 <p class="gl-sub">{esc(line)}</p>
@@ -170,7 +239,7 @@ RUNSVG = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r=
 DESC = "Five teams, two playoff places, one week left: " + ', '.join(f"{n} {odds_label(n)}" for n in HUNTERS) + '.'
 page = read('template.html')
 rep = {
-  '@@CSS@@': read('style.css') + '\n' + scene_css,
+  '@@CSS@@': read('style.css') + '\n' + scene_css, '@@MASCOTS@@': MASCOTS, '@@HOW2@@': esc(HOW2),
   '@@DESC@@': html.escape(DESC, quote=True),
   '@@HERO_INTRO@@': esc(HERO_INTRO), '@@RUN_NOTE@@': esc(RUN_NOTE), '@@HOW@@': esc(HOW),
   '@@TROPHY@@': trophy_html, '@@CARDS@@': cards_html, '@@BALL@@': BALL, '@@RUNSVG@@': RUNSVG,

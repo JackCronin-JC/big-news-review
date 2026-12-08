@@ -1,0 +1,34 @@
+<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="The Ice Age route player: snowy tundra under a pale sky with ice mountains and falling snow. A hunter in furs, with the winner's name on the fur, holds a spear ready to throw at the loser's mascot.">
+<defs><linearGradient id="s5sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd7ee"/><stop offset="1" stop-color="#f1f7fc"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#s5sky)"/>
+<circle cx="60" cy="40" r="16" fill="#fff" opacity=".85"/><circle cx="60" cy="40" r="26" fill="#fff" opacity=".3"/>
+<path class="o" fill="#9cc2e2" d="M120 112L170 52 196 78 226 40 272 92 300 66 330 112Z"/>
+<path fill="#fff" stroke="#2a1f16" stroke-width="1.2" stroke-linejoin="round" d="M170 52L158 70 168 66 176 74 184 66 196 78 186 62Z M226 40L212 64 222 60 230 70 238 60 252 66 244 54Z M300 66L290 82 298 78 306 86 314 78 322 82Z"/>
+<path class="o" fill="#b8d6ee" d="M-10 112L30 68 52 92 84 58 126 112Z"/>
+<path fill="#fff" stroke="#2a1f16" stroke-width="1.2" stroke-linejoin="round" d="M84 58L72 76 82 72 90 80 98 70 108 80 98 66Z M30 68L20 82 28 80 36 86 44 78 50 86 44 76Z"/>
+<rect y="112" width="320" height="68" fill="#f3f8fc"/>
+<path fill="#dbe8f4" d="M0 124Q60 114 130 124T260 120T320 122V132Q250 126 190 132T70 130T0 132Z"/>
+<path fill="#e6eff8" d="M0 150Q80 140 170 150T320 148V180H0Z"/>
+<path fill="#d3e2f0" d="M0 168Q90 160 190 168T320 166V180H0Z"/>
+<g class="shooter"><g class="s5-dwrap">
+<rect class="o" x="54" y="142" width="11" height="6" rx="2.5" fill="#6b5340"/><rect class="o" x="66" y="142" width="11" height="6" rx="2.5" fill="#6b5340"/>
+<rect class="o" x="56" y="128" width="7.5" height="15" fill="#8a6a4a"/><rect class="o" x="67" y="128" width="7.5" height="15" fill="#8a6a4a"/>
+<path class="o" fill="#a47c52" d="M50 105Q64 99 78 105L82 130 78 126 74 132 70 127 66 133 62 127 58 132 54 126 48 131Z"/>
+<g fill="#7d5c3a"><ellipse cx="55" cy="122" rx="3" ry="2"/><ellipse cx="75" cy="118" rx="3.4" ry="2.2"/></g>
+<g transform="rotate(-4 65 113)"><rect class="o" x="54" y="107" width="22" height="12" rx="2" fill="#efe2c2"/><text class="who" x="65" y="116.4" font-size="9.2" fill="#3b2a18">DARA</text></g>
+<ellipse class="o" cx="64" cy="103" rx="12" ry="4.2" fill="#6b5340"/>
+<path class="ol" stroke="#a47c52" stroke-width="5.4" d="M54 108L46 118"/><circle class="o" cx="45" cy="119" r="3" fill="#e9b88a"/>
+<circle class="o" cx="64" cy="92" r="7.4" fill="#e9b88a"/>
+<path class="o" fill="#2f2118" d="M56 92Q55 80 64 80Q73 80 72 92Q68 86 64 86Q60 86 56 92Z"/><path class="o" fill="#2f2118" d="M56.4 90Q52 98 54.5 106Q57 100 58.5 93Z"/>
+<circle cx="67.4" cy="92" r="1.1" fill="#2a1f16"/><path class="ol" stroke-width="1.1" d="M65 88.6L69.6 89.6M66.4 96q1.8 1 3.4 0"/>
+<g transform="translate(74,106)"><g class="s5-arm"><path class="ol" stroke="#a47c52" stroke-width="5.6" d="M0 0L14 -12"/><circle class="o" cx="14.6" cy="-12.4" r="3.2" fill="#e9b88a"/></g></g>
+</g>
+</g>
+<!-- spear -->
+<g transform="translate(88.6,93.6)"><g class="s5-spr"><g class="s5-fly">
+<g class="s5-sp1"><path class="ol" stroke="#8b5a2b" stroke-width="2.6" d="M-26 0H10"/><path class="ol" stroke="#d9c9a6" stroke-width="1.2" d="M-8 -1.6L-4 1.6M-3 -1.6L1 1.6"/></g>
+<g class="s5-sp2"><path class="ol" stroke="#8b5a2b" stroke-width="2.6" d="M10 0H25"/><path class="o" fill="#9aa0a6" d="M24 -3.4L33 0 24 3.4Z"/></g>
+</g></g></g>
+@@COMMON:232:150:64:56@@
+<g class="s5-snow"><circle class="s5-fl" cx="235" cy="-6" r="2.2" fill="#fff" style="animation-duration:4.7s;animation-delay:-4.0s"/><circle class="s5-fl" cx="101" cy="-6" r="1.4" fill="#fff" style="animation-duration:5.9s;animation-delay:-2.8s"/><circle class="s5-fl" cx="99" cy="-6" r="1.1" fill="#fff" style="animation-duration:4.7s;animation-delay:-0.7s"/><circle class="s5-fl" cx="279" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.2s;animation-delay:-2.0s"/><circle class="s5-fl" cx="235" cy="-6" r="1.4" fill="#fff" style="animation-duration:5.3s;animation-delay:-4.4s"/><circle class="s5-fl" cx="36" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.3s;animation-delay:-2.9s"/><circle class="s5-fl" cx="311" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.8s;animation-delay:-1.9s"/><circle class="s5-fl" cx="306" cy="-6" r="1.4" fill="#fff" style="animation-duration:4.9s;animation-delay:-3.1s"/><circle class="s5-fl" cx="259" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.4s;animation-delay:-2.5s"/><circle class="s5-fl" cx="146" cy="-6" r="2.2" fill="#fff" style="animation-duration:6.5s;animation-delay:-6.5s"/><circle class="s5-fl" cx="46" cy="-6" r="1.8" fill="#fff" style="animation-duration:4.2s;animation-delay:-1.0s"/><circle class="s5-fl" cx="151" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.4s;animation-delay:-2.6s"/><circle class="s5-fl" cx="209" cy="-6" r="1.1" fill="#fff" style="animation-duration:6.0s;animation-delay:-2.3s"/><circle class="s5-fl" cx="12" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.9s;animation-delay:-3.6s"/><circle class="s5-fl" cx="30" cy="-6" r="2.2" fill="#fff" style="animation-duration:4.4s;animation-delay:-3.1s"/><circle class="s5-fl" cx="218" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.1s;animation-delay:-1.0s"/><circle class="s5-fl" cx="142" cy="-6" r="1.8" fill="#fff" style="animation-duration:3.5s;animation-delay:-1.2s"/><circle class="s5-fl" cx="213" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.6s;animation-delay:-2.6s"/><circle class="s5-fl" cx="9" cy="-6" r="1.1" fill="#fff" style="animation-duration:4.7s;animation-delay:-2.3s"/><circle class="s5-fl" cx="290" cy="-6" r="1.4" fill="#fff" style="animation-duration:4.7s;animation-delay:-0.9s"/><circle class="s5-fl" cx="71" cy="-6" r="2.2" fill="#fff" style="animation-duration:5.3s;animation-delay:-0.6s"/><circle class="s5-fl" cx="219" cy="-6" r="1.4" fill="#fff" style="animation-duration:3.2s;animation-delay:-2.8s"/><circle class="s5-fl" cx="307" cy="-6" r="1.8" fill="#fff" style="animation-duration:6.5s;animation-delay:-0.1s"/><circle class="s5-fl" cx="99" cy="-6" r="2.2" fill="#fff" style="animation-duration:6.5s;animation-delay:-3.9s"/><circle class="s5-fl" cx="299" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.3s;animation-delay:-0.5s"/><circle class="s5-fl" cx="230" cy="-6" r="1.8" fill="#fff" style="animation-duration:3.2s;animation-delay:-2.0s"/></g>
+</svg>

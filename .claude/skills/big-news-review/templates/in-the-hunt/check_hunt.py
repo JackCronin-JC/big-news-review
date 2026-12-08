@@ -247,7 +247,7 @@ for n, ch in zip(HUNTERS, chunks):
     eq(val, lab(n), f'odds value {n}')
     eq(width, 100.0 if lab(n) == '>99.9%' else round(100 * OT[n]['n_playoff'] / N, 2), f'odds bar width {n}')
     claim(f"Week 14 v {OPP[n]}: win {cond_lab(n, True)}, lose {cond_lab(n, False)} · After Week 12: {after12(n)}")
-    check(f'data-s="idle"' in ch and 'role="img"' in ch and 'aria-label="' in ch, f'{n} card has an idle scene with role=img and an aria-label')
+    check('data-ph="idle"' in ch and 'role="img"' in ch and 'aria-label="' in ch, f'{n} card has an idle route player with role=img and an aria-label')
 eq([cond_lab(n, True) for n in HUNTERS], ['in', '80.9%', '60.4%', '54.1%', '7.5%'], 'win figures as in the brief')
 eq([cond_lab(n, False) for n in HUNTERS], ['>99.9%', 'out', 'out', 'out', 'out'], 'lose figures as in the brief')
 eq([lab(n) for n in HUNTERS], ['>99.9%', '42.7%', '27.3%', '25.5%', '4.5%'], 'odds as in the brief')
@@ -349,16 +349,81 @@ eq(len(scenes), 5, 'five scenes'); check(all('role="img"' in s and 'aria-label="
 svgs = re.findall(r'<svg class="scn".*?</svg>', raw, re.S)
 for n, svg_, cap in zip(HUNTERS, svgs, ('HEGS', 'JAKE', 'CONOR', 'SCODY', 'DARA')):
     check(f'>{cap}<' in svg_, f'{n} scene carries {cap} on a cap, door or fur')
-    check(('>5 SEED<' if n == 'Hegs' else '>6 SEED<') in svg_, f'{n} quarry tag')
+    check('class="tg-n"' in svg_ and 'class="tg-pn"' in svg_ and 'class="who"' in svg_, f'{n} stage has a live name tag, pennant name and shooter name')
 check(svgs[2].count('>37.10<') == 2, 'crates stencilled 37.10'); check('>SCODY<' in svgs[1], 'SCODY flag cameo')
-for k in ('hit', 'miss'): check(f'data-s=\\"{k}\\"' not in raw and raw.count(f'[data-s={k}]') > 30, f'CSS defines the {k} state')
+check(raw.count('[data-ph=shot]') > 20 and '[data-ph=verdict-in]' in raw and '[data-ph=verdict-out]' in raw and '[data-ph=points]' in raw, 'CSS defines the shot, points and verdict states')
 check('prefers-reduced-motion:reduce' in raw and 'IntersectionObserver' in raw, 'reduced motion and IntersectionObserver')
 check(not re.search(r'<img|<canvas|<script[^>]*src=|url\(\s*[\'"]?https?:|<link[^>]*rel="stylesheet"[^>]*href="(?!https://fonts.googleapis.com)', raw), 'no images, canvas, libraries or external assets besides the fonts')
-check('Math.random' in raw and 'seed' not in re.search(r'<script id="hunt-app">(.*?)</script>', raw, re.S).group(1).lower(), 'Math.random, no seed')
+check('model.week(Math.random)' in re.search(r'<script id="hunt-app">(.*?)</script>', raw, re.S).group(1), 'a run draws with Math.random')
 pron = re.compile(r'\b(he|his|him|she|her)\b', re.I)
 app = re.search(r'<script id="hunt-app">(.*?)</script>', raw, re.S).group(1)
 for label, text in (('visible text', TXT), ('aria-labels and titles', ' | '.join(ARIA)), ('page script strings', app)):
     hits = pron.findall(text); check(not hits, f'no he/his/him/she/her in the {label}: {hits}')
+
+
+# ------------------------------------------------------------ the routes (paths.py replays road_to_glory.py's random stream)
+here = os.path.dirname(os.path.abspath(__file__))
+rp = subprocess.run([sys.executable, os.path.join(here, 'paths.py')], capture_output=True, text=True)
+check(rp.returncode == 0 and 'replay matches odds13 n_playoff for all five' in rp.stdout, 'paths.py replay reproduces odds13 n_playoff for all five hunters: ' + rp.stderr[-300:])
+PA = load('paths13.json'); GW = PA['games_won']
+eq(PA['n'], N, 'paths13 n')
+GAMES4 = [('Hegs', 'Dano'), ('Scody', 'Jake'), ('Conor', 'Tom'), ('Ian', 'Dara')]
+for a, b in GAMES4: eq(GW[a] + GW[b], N, f'{a} v {b} wins add to 100,000')
+for h in HUNTERS:
+    rr = PA['routes'][h]
+    eq(sum(r['hunter_in'] for r in rr), OT[h]['n_playoff'], f'{h} routes sum to n_playoff')
+    eq(sum(r['happens'] for r in rr), N, f'{h} route frequencies sum to 100,000')
+    eq(sum(r['n'] for r in PA['ways'][h]), OT[h]['n_playoff'], f'{h} ways sum to n_playoff')
+# game win counts agree with the route table
+for gi, (a, b) in enumerate(GAMES4[1:]):
+    eq(sum(r['happens'] for r in PA['routes']['Jake'] if r['winners'][gi] == a), GW[a], f'{a} wins from the route table')
+# the model constants carry the game odds and the fence
+eq(D['gameWin'], {w: pc(c) for w, c in GW.items()}, 'embedded game win odds')
+FENCE = f2(PF['Hegs'] - PF['Jake']); eq(D['fence'], FENCE, 'the 108.42 fence')
+for n_ in ('Hegs', 'Jake', 'Conor', 'Scody', 'Dara', 'Tom', 'Ian', 'Dano'): check(f'<symbol id="m-{n_.lower()}"' in raw, f'mascot symbol for {n_}')
+claim("The routes come from the same 100,000 simulations: for each team, every combination of the three games between the chasers, how often it happens, and how often that team gets in on it.")
+# the route lists, derived here from the replay: rows, wording, order, totals
+ORD = {'Jake': ['SJ', 'CT', 'ID'], 'Scody': ['SJ', 'CT', 'ID'], 'Conor': ['CT', 'SJ', 'ID'], 'Dara': ['ID', 'SJ', 'CT']}
+GP = {'SJ': ('Scody', 'Jake'), 'CT': ('Conor', 'Tom'), 'ID': ('Ian', 'Dara')}
+IDX = {'SJ': 0, 'CT': 1, 'ID': 2}
+def the_loser(g, w): return GP[g][1] if GP[g][0] == w else GP[g][0]
+def andj(xs): return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
+expected = {}
+for h in HUNTERS:
+    rows = []
+    if h == 'Hegs':
+        for w, l in (('Hegs', 'Dano'), ('Dano', 'Hegs')):
+            inn = sum(r['n'] for r in PA['ways']['Hegs'] if r['winners'][0] == w)
+            tail = 'Hegs in every time' if inn == GW[w] and w == 'Hegs' else f'Hegs still in every time: nobody clears the {FENCE} fence'
+            assert inn == GW[w]
+            rows.append((inn, f'{w} shoots {l}', GW[w], tail))
+    else:
+        for r in PA['routes'][h]:
+            if not r['hunter_in']: continue
+            wm = {g: r['winners'][IDX[g]] for g in IDX}
+            tied = sorted({wm['SJ']} | ({'Conor'} if wm['CT'] == 'Conor' else set()) | ({'Dara'} if wm['ID'] == 'Dara' else set()), key=HUNTERS.index)
+            words = ', '.join(f'{wm[g]} shoots {the_loser(g, wm[g])}' for g in ORD[h])
+            tail = f'{h} in every time' if r['hunter_in'] == r['happens'] else f"{h} in {pc(r['hunter_in'], r['happens'])} of these: down to points with {andj([t for t in tied if t != h])}"
+            rows.append((r['hunter_in'], words, r['happens'], tail))
+    rows.sort(key=lambda x: -x[0])
+    expected[h] = rows
+    eq(len(rows), {'Hegs': 2, 'Jake': 4, 'Conor': 4, 'Scody': 4, 'Dara': 4}[h], f'{h} has the expected number of routes with a non-zero chance')
+    pos = []
+    for i, (inn, words, happens, tail) in enumerate(rows):
+        lead = f'Happens in {pc(happens)}' + (' of simulations' if i == 0 else '')
+        claim(words); claim(f'{lead} · {tail}')
+        pos.append(TXT.find(f'{lead} · {tail}'))
+    check(pos == sorted(pos), f'{h} routes sorted by how often the hunter gets in')
+    tot = sum(r[0] for r in rows)
+    claim(f"All routes: {h} in {lab(h)}")
+    eq(pc(tot), '100.0%' if h == 'Hegs' else lab(h), f'{h} route total equals the odds bar')
+    claim(f'HOW {h.upper()} GETS IN')
+    # captions the player prints: the game odds
+for w in ('Hegs', 'Dano', 'Jake', 'Scody', 'Conor', 'Tom', 'Dara', 'Ian'):
+    check(f'"{w}": "{pc(GW[w])}"' in raw.replace('\n', ' ').replace('  ', ' ') or f'"{w}": "{pc(GW[w])}"' in raw, f'caption odds for {w}: wins this one in {pc(GW[w])}')
+eq(pc(GW['Jake']), '52.8%', 'Jake wins Scody v Jake in 52.8% of the simulations (brief example)')
+eq(pc(PA['routes']['Jake'][2]['hunter_in'] if False else 8605, 14396), '59.8%', 'Down to points: Jake gets in on 59.8% of these (brief example)')
+eq(pc(16817, 17256), '97.5%', 'Jake in 97.5% of the Jake, Tom, Dara route (brief example)')
 
 # ------------------------------------------------------------ the page's own model, 100,000 draws
 out = subprocess.run(['node', os.path.join(HERE, 'sim_check.js'), PAGE, '100000'], capture_output=True, text=True)

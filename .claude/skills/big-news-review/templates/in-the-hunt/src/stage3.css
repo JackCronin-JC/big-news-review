@@ -1,0 +1,20 @@
+/* ---- stage 3: the duck hunt ---- */
+.s3-tail{transform-box:fill-box;transform-origin:0 100%;animation:s3-wag .28s ease-in-out infinite alternate}
+@keyframes s3-wag{from{transform:rotate(-16deg)}to{transform:rotate(22deg)}}
+.s3-reeds{transform-box:fill-box;transform-origin:50% 100%;animation:s3-sway 3.2s ease-in-out infinite alternate}
+@keyframes s3-sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.s3-dec{animation:s3-bob 2.3s ease-in-out infinite}
+@keyframes s3-bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(1.6px) rotate(2.5deg)}}
+.s3-rip{animation:s3-ripple 3.4s ease-in-out infinite alternate}
+@keyframes s3-ripple{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
+.s3-paws{opacity:0}
+.s3-pel{opacity:0}
+.s3-bang{transform:scale(0)}
+.sc[data-ph=shot] .s3-gun,.sc[data-ph=end] .s3-gun,.sc[data-ph=points] .s3-gun{transform:rotate(56deg)}
+.sc[data-ph=shot] .s3-gun{animation:s3-gun var(--D) both}
+@keyframes s3-gun{0%{transform:rotate(0)}18%,36%{transform:rotate(56deg)}38%{transform:translate(-2px,0) rotate(50deg)}44%,100%{transform:translate(0,0) rotate(56deg)}}
+.sc[data-ph=shot] .s3-pel{animation:s3-pel var(--D) linear both}
+@keyframes s3-pel{0%,38%{opacity:0;transform:translate(0,0) scale(1)}39%{opacity:1}45%{opacity:1;transform:translate(67px,22px) scale(2)}45.5%,100%{opacity:0;transform:translate(67px,22px) scale(2)}}
+.sc[data-ph=shot] .s3-bang{animation:s3-bang var(--D) both}
+@keyframes s3-bang{0%,36%{transform:scale(0) rotate(-12deg)}40%{transform:scale(1.25) rotate(3deg)}46%,52%{transform:scale(1) rotate(0)}58%,100%{transform:scale(0) rotate(6deg)}}
+.sc[data-ph=shot] .s3-dbody{animation:none}

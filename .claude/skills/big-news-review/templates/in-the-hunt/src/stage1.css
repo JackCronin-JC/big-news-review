@@ -1,0 +1,14 @@
+/* ---- stage 1: the safari ---- */
+.s1-shim{animation:s1-shim 2.4s linear infinite}
+@keyframes s1-shim{from{transform:translateX(0)}to{transform:translateX(20px)}}
+.s1-jb,.s1-jf,.s1-jb2{animation:s1-bob .42s ease-in-out infinite alternate}
+@keyframes s1-bob{from{transform:translateY(0)}to{transform:translateY(-.9px)}}
+.s1-bul,.s1-pop{opacity:0}
+.s1-pop{transform:scale(0)}
+.sc[data-ph=shot] .s1-rifle{animation:s1-rifle var(--D) both}
+@keyframes s1-rifle{0%{transform:rotate(22deg)}16%,38%{transform:rotate(0)}39%{transform:translate(-3px,0) rotate(-5deg)}46%,100%{transform:translate(0,0) rotate(0)}}
+.sc[data-ph=shot] .s1-bul{animation:s1-bul var(--D) linear both}
+@keyframes s1-bul{0%,39%{opacity:0;transform:translate(0,0)}40%{opacity:1;transform:translate(0,0)}45%{opacity:1;transform:translate(128px,12px)}45.5%,100%{opacity:0;transform:translate(128px,12px)}}
+.sc[data-ph=shot] .s1-pop{opacity:1;animation:s1-pop var(--D) both}
+@keyframes s1-pop{0%,38%{transform:scale(0) rotate(-10deg)}42%{transform:scale(1.2) rotate(3deg)}50%{transform:scale(1) rotate(0)}56%,100%{transform:scale(0)}}
+.sc[data-ph=idle] .s1-rifle{transform:rotate(14deg)}

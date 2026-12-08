@@ -1,0 +1,23 @@
+/* ---- stage 4: the royal hunt ---- */
+.s4-cl{animation:s4-cl 14s ease-in-out infinite alternate}
+@keyframes s4-cl{from{transform:translateX(-10px)}to{transform:translateX(18px)}}
+.s4-pen{transform-origin:0 0;animation:s4-pen .8s ease-in-out infinite alternate}
+.s4-pen2{animation-delay:-.4s}
+@keyframes s4-pen{from{transform:skewY(-9deg) scaleX(1)}to{transform:skewY(9deg) scaleX(.82)}}
+.s4-bfd{animation:s4-bfd 7s ease-in-out infinite}
+@keyframes s4-bfd{0%,100%{transform:translate(0,0)}25%{transform:translate(22px,-6px)}50%{transform:translate(8px,10px)}75%{transform:translate(-18px,-2px)}}
+.s4-bf{animation:s4-bf .22s ease-in-out infinite alternate}
+@keyframes s4-bf{from{transform:scaleY(1)}to{transform:scaleY(.35)}}
+.s4-fwings{opacity:0;transform-box:fill-box;transform-origin:50% 60%}
+.s4-fwings path:first-child,.s4-fwings path:nth-child(2){transform-box:fill-box;transform-origin:50% 100%;animation:s4-wf .18s ease-in-out infinite alternate}
+@keyframes s4-wf{from{transform:scaleY(1)}to{transform:scaleY(.4)}}
+.sc[data-ph=idle] .s4-fperch{animation:s4-shift 2.8s ease-in-out infinite}
+@keyframes s4-shift{0%,100%{transform:translate(0,0) rotate(0)}22%{transform:translate(-1.2px,0) rotate(-4deg)}44%{transform:translate(1px,-1.2px) rotate(3deg)}66%{transform:translate(0,0) rotate(0)}}
+.sc[data-ph=shot] .s4-falcon{animation:s4-fal var(--D) linear both}
+@keyframes s4-fal{0%,8%{transform:translate(0,0)}13%{transform:translate(20px,-30px)}19%{transform:translate(62px,-54px)}26%{transform:translate(100px,-60px)}33%{transform:translate(112px,-40px)}38%{transform:translate(104px,-10px);animation-timing-function:ease-in}45%{transform:translate(94px,28px)}50%{transform:translate(90px,24px)}58%{transform:translate(60px,2px)}66%{transform:translate(34px,-12px)}74%{transform:translate(14px,-12px)}80%{transform:translate(2px,-1px)}84%,100%{transform:translate(0,0)}}
+.sc[data-ph=shot] .s4-fbody{animation:s4-fb var(--D) both}
+@keyframes s4-fb{0%,8%{transform:rotate(0) scale(1,1)}12%{transform:rotate(-35deg) scale(1,1)}20%{transform:rotate(-12deg) scale(1,1)}26%{transform:rotate(20deg) scale(1,1)}33%{transform:rotate(60deg) scale(1,1)}38%{transform:rotate(75deg) scale(1,1)}45%{transform:rotate(70deg) scale(1,1)}46%{transform:rotate(-30deg) scale(-1,1)}62%{transform:rotate(-12deg) scale(-1,1)}78%{transform:rotate(-4deg) scale(-1,1)}80%{transform:rotate(0) scale(-1,1)}81%,100%{transform:rotate(0) scale(1,1)}}
+.sc[data-ph=shot] .s4-fwings{animation:s4-fvis var(--D) both}
+.sc[data-ph=shot] .s4-fperch{animation:s4-pvis var(--D) both}
+@keyframes s4-fvis{0%,8%{opacity:0}9%,80%{opacity:1}81%,100%{opacity:0}}
+@keyframes s4-pvis{0%,8%{opacity:1}9%,80%{opacity:0}81%,100%{opacity:1}}

@@ -103,26 +103,44 @@ section{scroll-margin-top:60px}
 .stamp.in b,.ov.in{color:var(--good)}
 .stamp.out b,.ov.out{color:var(--bad)}
 .ov{position:absolute;right:10px;bottom:10px;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(16px,4.6vw,24px);letter-spacing:.06em;line-height:1;padding:4px 9px 3px;border:3px solid currentColor;border-radius:4px;background:color-mix(in srgb,var(--surface) 93%,transparent);transform:rotate(-6deg);opacity:0;pointer-events:none}
-.sc[data-s=hit] .ov,.sc[data-s=miss] .ov{opacity:1}
-.sc[data-s=hit] .ov{animation:ov-in var(--D) both}
-.sc[data-s=miss] .ov{animation:ov-in var(--D) both}
-@keyframes ov-in{0%,84%{opacity:0;transform:rotate(-6deg) scale(1.7)}100%{opacity:1;transform:rotate(-6deg) scale(1)}}
-.sc[data-s=hit]{--D:3.6s}
-.sc[data-s=miss]{--D:3.4s}
-.stamp b{opacity:0}
-.sc[data-s=hit] .stamp b,.sc[data-s=miss] .stamp b{opacity:1;animation:st-in var(--D) both}
-@keyframes st-in{0%,86%{opacity:0;transform:rotate(-3deg) scale(1.5)}100%{opacity:1;transform:rotate(-3deg) scale(1)}}
-
+.ov.in{color:var(--good)}
+.ov.out{color:var(--bad)}
+.sc[data-ph=verdict-in],.sc[data-ph=verdict-out]{--D:2.2s}
+.sc[data-ph=shot]{--D:2s}
+.sc[data-ph=verdict-in] .ov,.sc[data-ph=verdict-out] .ov{opacity:1;animation:ov-in var(--D) both}
+@keyframes ov-in{0%,40%{opacity:0;transform:rotate(-6deg) scale(1.7)}56%,100%{opacity:1;transform:rotate(-6deg) scale(1)}}
+.stamp b{opacity:1}
 /* scenes: shared */
 .scn .o{stroke:#2a1f16;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
 .scn .ol{fill:none;stroke:#2a1f16;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
 .scn text{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;text-anchor:middle;letter-spacing:.02em}
-.scn .tk{opacity:0}
-.scn .puff{opacity:0}
 .sc.off .scn *{animation-play-state:paused!important}
-.sc.seek .scn *,.sc.seek .ov,.sc.seek .stamp b{animation-delay:calc(-1 * var(--t,0s))!important;animation-play-state:paused!important}
-.sc.end .scn *,.sc.end .ov,.sc.end .stamp b{animation:none!important}
-@media (prefers-reduced-motion:reduce){ .scn *,.ov,.stamp b{animation:none!important} }
+.sc.end .scn *,.sc.end .ov{animation:none!important}
+.sc.seek .scn *,.sc.seek .ov{animation-delay:calc(-1 * var(--t,0s))!important;animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){ .scn *,.ov{animation:none!important} }
+
+/* route player */
+.pbar{display:flex;align-items:center;gap:10px;margin-top:8px;margin-bottom:0}
+.dots{display:flex;gap:7px;flex:1;min-width:0;flex-wrap:wrap}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--line);border:2px solid var(--line)}
+.dot.done{background:var(--turf);border-color:var(--turf)}
+.dot.on{background:var(--flag);border-color:var(--on-flag)}
+.replay{min-height:40px;padding:0 14px;border:2px solid var(--turf);border-radius:3px;background:transparent;color:var(--turf);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:15px;letter-spacing:.04em;cursor:pointer}
+.replay:hover{background:var(--flag);color:var(--on-flag);border-color:var(--flag)}
+.replay:focus-visible,.rt:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.cap{margin-top:6px;margin-bottom:0;min-height:3.1em}
+.cap-t{display:block;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-weight:400;font-size:19px;letter-spacing:.03em;line-height:1.1;color:var(--ink)}
+.cap-o{display:block;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.4;color:var(--ink-2);margin-top:2px}
+.routes{list-style:none;padding:0;margin-top:6px;margin-bottom:0;display:grid;gap:6px}
+.rt{display:grid;grid-template-columns:1fr;gap:3px;width:100%;text-align:left;padding:8px 10px;border:2px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink);cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent}
+.rt:hover{border-color:var(--turf)}
+.rt[aria-pressed=true]{border-color:var(--flag);background:color-mix(in srgb,var(--flag) 16%,var(--surface))}
+.rt-ic{display:flex;gap:4px}
+.mi{width:30px;height:22.5px;flex:none}
+.rt-t{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:14px;line-height:1.35}
+.rt-n{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:12.5px;line-height:1.4;color:var(--ink-2)}
+.rt-all{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:16px;letter-spacing:.03em;margin-top:8px;margin-bottom:0;color:var(--turf)}
+.how p+p{margin-top:.75rem}
 
 /* this run */
 #this-run[hidden]{display:none}

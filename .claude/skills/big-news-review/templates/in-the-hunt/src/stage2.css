@@ -1,0 +1,27 @@
+/* ---- stage 2: the bowhunter ---- */
+.s2-aim{transform:rotate(12deg)}
+.s2-str{transform:scaleX(0)}
+.s2-dtube{transform:scaleX(1)}
+.s2-flag{transform-origin:0 0;animation:s2-flag 1.3s ease-in-out infinite}
+@keyframes s2-flag{0%,100%{transform:skewY(-4deg) scaleX(1)}50%{transform:skewY(5deg) scaleX(.92)}}
+.s2-mist1{animation:s2-drift 9s ease-in-out infinite alternate}
+.s2-mist2{animation:s2-drift 11s ease-in-out infinite alternate-reverse}
+@keyframes s2-drift{from{transform:translateX(-14px)}to{transform:translateX(16px)}}
+.s2-fly{transform:translateX(0)}
+.sc[data-ph=idle] .s2-str{animation:s2-str-i 6.4s ease-in-out infinite}
+.sc[data-ph=idle] .s2-hand,.sc[data-ph=idle] .s2-fly{animation:s2-arr-i 6.4s ease-in-out infinite}
+.sc[data-ph=idle] .s2-dtube{animation:s2-tube-i 6.4s ease-in-out infinite}
+@keyframes s2-str-i{0%{transform:scaleX(0)}34%,54%{transform:scaleX(1)}72%,100%{transform:scaleX(0)}}
+@keyframes s2-arr-i{0%{transform:translateX(0)}34%,54%{transform:translateX(-16px)}72%,100%{transform:translateX(0)}}
+@keyframes s2-tube-i{0%{transform:scaleX(1)}34%,54%{transform:scaleX(.1)}72%,100%{transform:scaleX(1)}}
+.sc[data-ph=shot] .s2-aim{animation:s2-aim var(--D) both}
+@keyframes s2-aim{0%{transform:rotate(12deg)}20%,45%{transform:rotate(22.6deg)}75%,100%{transform:rotate(12deg)}}
+.sc[data-ph=shot] .s2-str{animation:s2-str var(--D) both}
+@keyframes s2-str{0%{transform:scaleX(0)}20%,34%{transform:scaleX(1)}36%{transform:scaleX(-.3)}40%,100%{transform:scaleX(0)}}
+.sc[data-ph=shot] .s2-hand{animation:s2-hand var(--D) both}
+@keyframes s2-hand{0%{transform:translateX(0)}20%,34%{transform:translateX(-16px)}37%,100%{transform:translateX(0)}}
+.sc[data-ph=shot] .s2-dtube{animation:s2-tube var(--D) both}
+@keyframes s2-tube{0%{transform:scaleX(1)}20%,34%{transform:scaleX(.1)}37%,100%{transform:scaleX(1)}}
+.sc[data-ph=shot] .s2-fly{animation:s2-fly var(--D) both}
+@keyframes s2-fly{0%{transform:translateX(0);opacity:1}20%,34%{transform:translateX(-16px);opacity:1;animation-timing-function:linear}45%{transform:translateX(122.8px);opacity:1}45.5%,100%{transform:translateX(122.8px);opacity:0}}
+.sc[data-ph=end] .s2-fly,.sc[data-ph=points] .s2-fly{opacity:0}

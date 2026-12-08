@@ -1,0 +1,42 @@
+/* ---- route player: shared layers (target slot, pennant, points panel, verdict) ---- */
+.tg-pen,.tg-st,.vtk-in,.vtk-out{opacity:0}
+.tg-pen{transform:scale(0)}
+.tg-m{transform-origin:0 0}
+.tg-mi{animation:tg-bob 1.5s ease-in-out infinite alternate}
+@keyframes tg-bob{from{transform:translateY(0)}to{transform:translateY(-1.6px)}}
+.ptsg{opacity:0}
+.sc[data-ph=points] .tg,.sc[data-ph=verdict-in] .tg,.sc[data-ph=verdict-out] .tg{opacity:0}
+.sc[data-ph=points] .ptsg{opacity:1;animation:pt-in .35s both}
+@keyframes pt-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pt-bar{transform-box:fill-box;transform-origin:0 50%;animation:pt-bar .9s ease-out both}
+@keyframes pt-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.sc.end .pt-bar{animation:none}
+/* a shot */
+.sc[data-ph=shot] .tg-mi{animation:none}
+.sc[data-ph=shot] .tg-m{animation:tg-m var(--D) both}
+@keyframes tg-m{
+ 0%,18%{transform:translate(0,0) rotate(0) scale(1,1)}
+ 24%{transform:translate(0,-10px) rotate(0) scale(.94,1.1)}
+ 30%{transform:translate(0,0) rotate(0) scale(1.07,.9)}
+ 34%{transform:translate(-3px,0) rotate(-6deg) scale(1,1)}
+ 38%{transform:translate(3px,-2px) rotate(6deg) scale(1,1)}
+ 42%{transform:translate(-2px,0) rotate(-4deg) scale(1,1)}
+ 45%{transform:translate(7px,0) rotate(11deg) scale(1,1)}
+ 50%{transform:translate(0,-7px) rotate(0) scale(1.05,1.05)}
+ 56%,100%{transform:translate(0,0) rotate(0) scale(0,1)}}
+.sc[data-ph=shot] .tg-pen{animation:tg-pen var(--D) both}
+@keyframes tg-pen{0%,55%{opacity:0;transform:scale(0) rotate(-20deg)}62%{opacity:1;transform:scale(1.2) rotate(4deg)}68%,100%{opacity:1;transform:scale(1) rotate(0)}}
+.sc[data-ph=shot] .tg-st{animation:tg-burst var(--D) both}
+.sc[data-ph=end] .tg-m{opacity:0}
+.sc[data-ph=end] .tg-mi{animation:none}
+.sc[data-ph=end] .tg-pen{opacity:1;transform:scale(1)}
+/* verdict */
+.sc[data-ph=verdict-in] .vtk-in{opacity:1;transform:rotate(-6deg);animation:vtk-in var(--D) both}
+@keyframes vtk-in{0%{opacity:0;transform:scale(0) rotate(-24deg)}30%{opacity:1;transform:scale(1.25) rotate(2deg)}45%,100%{opacity:1;transform:scale(1) rotate(-6deg)}}
+.sc[data-ph=verdict-out] .vtk-out{animation:vtk-out var(--D) both}
+@keyframes vtk-out{0%{opacity:1;transform:translate(0,0) rotate(0)}8%{transform:translate(-4px,0) rotate(-8deg)}14%{transform:translate(4px,0) rotate(8deg)}20%{opacity:1;transform:translate(0,0) rotate(0)}
+ 30%{transform:translate(20px,-8px) rotate(6deg)}38%{transform:translate(48px,0) rotate(-4deg)}46%{transform:translate(78px,-8px) rotate(6deg)}54%{transform:translate(108px,0) rotate(-4deg)}62%{transform:translate(140px,-8px) rotate(6deg)}72%,100%{opacity:1;transform:translate(220px,0) rotate(0)}}
+.tg-tag{opacity:1}
+.sc[data-ph=shot] .tg-tag{animation:tg-tag var(--D) both}
+@keyframes tg-tag{0%,44%{opacity:1}50%,100%{opacity:0}}
+.sc[data-ph=end] .tg-tag{opacity:0}
