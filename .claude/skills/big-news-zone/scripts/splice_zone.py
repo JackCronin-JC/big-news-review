@@ -18,7 +18,7 @@ rep = [
  ('    d.text((W - 30, 36), "WEEK 4 · 2026 · DONT TELL YOUR MOTHA", font=F(30), fill=GREY, anchor="rm")',
   f'    d.text((474, 36), "WITH BOT HANSON · AI", font=F(28), fill=YEL, anchor="lm")\n    d.text((W - 30, 36), "WEEK {WK} · 2026 · DONT TELL YOUR MOTHA", font=F(30), fill=GREY, anchor="rm")'),
  ('poster_at = timeline[1]["start"] + timeline[1]["bt"][6] + 0.6       # Ian, FINAL + FIRST WIN on screen',
-  'poster_at = timeline[9]["start"] + timeline[9]["bt"][4] + 1.5       # Road to Glory, every team on the board'),
+  'poster_at = timeline[7]["start"] + timeline[7]["bt"][3] + 3.0       # In the Hunt, every team on the board'),
 ]
 for x, y in rep:
     assert s.count(x) == 1, x[:60]

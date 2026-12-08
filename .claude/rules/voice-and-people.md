@@ -12,7 +12,8 @@ the trade that lost every week), not from padding.
   `.claude/skills/big-news-review/references/league.md`.
 - Use names or "they" for managers and players, never he, she, his or her. Scan the page and
   the captions with `\b(he|his|him|she|her)\b` on its own. A pattern with trailing context misses
-  a pronoun at the end of a line, which is how "his Achilles" once got into the captions.
+  a pronoun at the end of a line, which is how "his Achilles" once got into the captions. Scan the new All Weeks card
+  too: "the team that traded him" got onto it in Week 13.
 - Don't add an aside that undercuts a manager's joke with a fact the league may not share. The
   page nearly said "this is a redraft league" in reply to a keeper joke, but `max_keepers` is 1.
 

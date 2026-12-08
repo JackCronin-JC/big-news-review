@@ -13,14 +13,14 @@ What has to pass before a week goes live, and how to build each check. The rules
 
 ## 1. The claims checker (`check_wN_claims.py`)
 
-Copy `templates/week-12/check_w12_claims.py` and rewrite its asserts for the new page. It reads
+Copy `templates/week-13/check_w12_claims.py` and rewrite its asserts for the new page. It reads
 the built page and the raw data, and for every number-bearing sentence it:
 
 - **re-derives the figure** from the raw matchups, transactions and stats, never from
   `facts{N}.json` alone. The facts file came from the same code that wrote the prose, so it
   cannot catch that code's mistakes.
 - **asserts the exact phrase is on the page** with `claim("...")`, so a figure changed in the
-  copy without changing the data (or the reverse) fails. Week 12 had 155 phrase checks.
+  copy without changing the data (or the reverse) fails. Week 13 had 409 phrase checks.
 - **checks every swap** with `swap(w, team, started, benched)`. That asserts the benched player
   was on the roster in time, fits the slot (no tight end in the flex), and gives the stated
   delta.

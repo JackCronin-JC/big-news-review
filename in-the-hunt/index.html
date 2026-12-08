@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In the Hunt — Big News Review</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Five teams, two playoff places, one week left: Hegs &gt;99.9%, Jake 42.7%, Conor 27.3%, Scody 25.5%, Dara 4.5%.">
+<meta property="og:title" content="In the Hunt — Big News Review">
+<meta property="og:description" content="Five teams, two playoff places, one week left: Hegs &gt;99.9%, Jake 42.7%, Conor 27.3%, Scody 25.5%, Dara 4.5%.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E3B24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,400;0,600;0,700;1,400&family=Staatliches&display=swap">
+<style>
+:root{
+  --bg:#FBFBF7;
+  --surface:#FFFFFF;
+  --turf:#0E3B24;
+  --turf-2:#175C37;
+  --flag:#FFC629;
+  --on-flag:#14211B;
+  --pigskin:#8C4A24;
+  --ink:#14211B;
+  --ink-2:#5A6560;
+  --line:#D8DDD8;
+  --good:#175C37;
+  --mid:#B9821A;
+  --bad:#B3261E;
+  --target:#B9821A;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) {
+  --bg:#0C1410; --surface:#131E18; --turf:#48B87A; --turf-2:#2E8C55; --flag:#FFD14D;
+  --pigskin:#C87B44; --ink:#EAF1EC; --ink-2:#9BAAA1; --line:#25352C;
+  --good:#48B87A; --mid:#E0A83A; --bad:#FF6B5E; --target:#FFD14D;
+} }
+:root[data-theme="dark"]{
+  --bg:#0C1410; --surface:#131E18; --turf:#48B87A; --turf-2:#2E8C55; --flag:#FFD14D;
+  --pigskin:#C87B44; --ink:#EAF1EC; --ink-2:#9BAAA1; --line:#25352C;
+  --good:#48B87A; --mid:#E0A83A; --bad:#FF6B5E; --target:#FFD14D;
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
+h1,h2,h3,h4,h5,h6,.Staatliches{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;letter-spacing:.02em;text-transform:uppercase;font-weight:400}
+h1{font-size:clamp(26px,7vw,40px);margin:.5em 0}
+h3{font-size:clamp(20px,5vw,28px);margin:.5em 0}
+.wrap{width:min(100%,1180px);margin-inline:auto;padding-inline:16px}
+@media (min-width:600px){ .wrap{padding-inline:20px} }
+.paragraph{max-width:62ch}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* hero */
+.hero{position:relative;background:var(--turf);color:var(--surface);padding-block:1.75rem;background-image:repeating-linear-gradient(90deg,var(--turf) 0 60px,var(--turf-2) 60px 120px)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .hero{color:#EAF1EC} }
+.hero-meta{font-size:14px;margin:0 0 .5em;opacity:.9}
+.hero h1{margin:0 0 .75rem}
+.hero-intro{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.6;color:inherit;margin:0}
+.hero-goalpost{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:120px;height:200px;opacity:.18;pointer-events:none}
+@media (max-width:819px){ .hero-goalpost{display:none} }
+.hero-run{margin-top:1.25rem;max-width:460px}
+.run-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:64px;padding:0 18px;border:3px solid var(--on-flag);border-radius:6px;background:var(--flag);color:var(--on-flag);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:34px;letter-spacing:.04em;line-height:1;cursor:pointer;box-shadow:0 5px 0 var(--on-flag);-webkit-tap-highlight-color:transparent}
+.run-btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--on-flag)}
+.run-btn:focus-visible{outline:3px solid var(--surface);outline-offset:3px}
+.run-btn svg{width:30px;height:30px;flex:none}
+.run-note{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.5;margin:.9rem 0 0;max-width:46ch;opacity:.95}
+.endzone-hatch{display:flex;gap:3px;padding:0 20px;height:10px;overflow:hidden}
+.endzone-tick{flex:1;height:100%;background:var(--flag);transform:skewX(-20deg);transform-origin:left}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:2px solid var(--turf);overflow-x:hidden}
+.nav-list{list-style:none;margin:0;padding:0;display:flex;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.nav-list::-webkit-scrollbar{display:none}
+.nav-link{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding-inline:12px;text-decoration:none;color:var(--turf);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:14px;letter-spacing:.02em;text-transform:uppercase}
+@media (prefers-reduced-motion:no-preference){ .nav-link{transition:background-color .15s ease} }
+.nav-link:hover{background-color:var(--flag);color:var(--on-flag)}
+@media (hover:hover){ .nav-link{text-decoration:underline;text-decoration-color:var(--flag)} }
+.nav-link:focus-visible{outline:3px solid var(--flag);outline-offset:-3px}
+
+section{scroll-margin-top:60px}
+.sec{padding-block:1.75rem}
+.sec-head{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(24px,6.5vw,34px);letter-spacing:.02em;color:var(--turf);margin:0 0 .75rem;display:flex;align-items:center;gap:8px}
+.ball-marker{width:18px;height:18px;display:inline-block;flex:none}
+.bc-lede{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:17px;font-weight:700;color:var(--ink);margin:0 0 .6rem;max-width:62ch}
+
+/* trophy room */
+.tr-list{display:grid;gap:10px}
+@media (min-width:900px){ .tr-list{grid-template-columns:repeat(2,1fr);gap:12px 16px} }
+.tr-row{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start;background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:10px 12px}
+.tr-ico{width:48px;height:48px;display:block}
+.tr-title{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:20px;line-height:1.1;letter-spacing:.02em;color:var(--ink);margin:0}
+.tr-title.out{color:var(--ink-2)}
+.tr-text{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.5;color:var(--ink-2);margin:4px 0 0}
+.tr-sub{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(20px,5vw,26px);color:var(--pigskin);margin:1.25rem 0 .6rem;letter-spacing:.02em}
+
+/* hunters */
+.hunt-grid{display:grid;gap:18px}
+@media (min-width:900px){ .hunt-grid{grid-template-columns:repeat(2,1fr);gap:22px 20px;align-items:start} }
+.hcard{background:var(--surface);border:2px solid var(--line);border-radius:4px;overflow:hidden;padding-bottom:12px}
+.hcard>*:not(.scene){margin-inline:12px}
+.kick{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:13px;letter-spacing:.08em;color:var(--pigskin);margin-top:12px;margin-bottom:0}
+.hl{font-size:clamp(26px,8vw,34px);line-height:1;margin:2px 12px 10px;color:var(--ink)}
+.scene{position:relative;margin:0;background:#222;border-block:2px solid var(--line)}
+.scn{display:block;width:100%;height:auto;aspect-ratio:16/9;overflow:hidden}
+.mgr{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:19px;line-height:1.15;letter-spacing:.02em;margin-top:12px;margin-bottom:0;color:var(--ink)}
+.mgr span{color:var(--ink-2)}
+.gl-track{display:flex;align-items:center;gap:8px;margin-top:8px;margin-bottom:5px}
+.gl-rail{flex:1;min-width:0;height:22px;border-radius:4px;background:color-mix(in srgb,var(--line) 70%,transparent)}
+.gl-bar{display:block;height:100%;border-radius:4px;background:var(--turf)}
+.gl-val{flex:none;min-width:4.4em;text-align:right;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums}
+.gl-sub{margin-top:0;margin-bottom:0;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;color:var(--ink-2)}
+.lab{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:15px;letter-spacing:.06em;color:var(--turf);margin-top:14px;margin-bottom:0}
+.hcard p.txt{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.55;margin-top:3px;margin-bottom:0;color:var(--ink)}
+.stamp{min-height:42px;margin-top:12px;margin-bottom:0;display:flex;align-items:center}
+.stamp b{display:inline-block;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.06em;padding:2px 10px;border:3px solid currentColor;border-radius:4px;transform:rotate(-3deg)}
+.stamp.in b,.ov.in{color:var(--good)}
+.stamp.out b,.ov.out{color:var(--bad)}
+.ov{position:absolute;right:10px;bottom:10px;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(16px,4.6vw,24px);letter-spacing:.06em;line-height:1;padding:4px 9px 3px;border:3px solid currentColor;border-radius:4px;background:color-mix(in srgb,var(--surface) 93%,transparent);transform:rotate(-6deg);opacity:0;pointer-events:none}
+.sc[data-s=hit] .ov,.sc[data-s=miss] .ov{opacity:1}
+.sc[data-s=hit] .ov{animation:ov-in var(--D) both}
+.sc[data-s=miss] .ov{animation:ov-in var(--D) both}
+@keyframes ov-in{0%,84%{opacity:0;transform:rotate(-6deg) scale(1.7)}100%{opacity:1;transform:rotate(-6deg) scale(1)}}
+.sc[data-s=hit]{--D:3.6s}
+.sc[data-s=miss]{--D:3.4s}
+.stamp b{opacity:0}
+.sc[data-s=hit] .stamp b,.sc[data-s=miss] .stamp b{opacity:1;animation:st-in var(--D) both}
+@keyframes st-in{0%,86%{opacity:0;transform:rotate(-3deg) scale(1.5)}100%{opacity:1;transform:rotate(-3deg) scale(1)}}
+
+/* scenes: shared */
+.scn .o{stroke:#2a1f16;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+.scn .ol{fill:none;stroke:#2a1f16;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+.scn text{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;text-anchor:middle;letter-spacing:.02em}
+.scn .tk{opacity:0}
+.scn .puff{opacity:0}
+.sc.off .scn *{animation-play-state:paused!important}
+.sc.seek .scn *,.sc.seek .ov,.sc.seek .stamp b{animation-delay:calc(-1 * var(--t,0s))!important;animation-play-state:paused!important}
+.sc.end .scn *,.sc.end .ov,.sc.end .stamp b{animation:none!important}
+@media (prefers-reduced-motion:reduce){ .scn *,.ov,.stamp b{animation:none!important} }
+
+/* this run */
+#this-run[hidden]{display:none}
+.board{background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:12px}
+.board-tag{display:inline-block;padding:2px 8px;background:var(--line);color:var(--ink);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:13px;letter-spacing:.06em;border-radius:3px}
+.games{list-style:none;margin:.6rem 0 0;padding:0}
+.games li{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line);font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:15px}
+.games li:last-child{border-bottom:none}
+.games .l{text-align:right}
+.games .v{color:var(--ink-2);font-size:12px}
+.games .w{font-weight:700;color:var(--ink)}
+.games .lo{color:var(--ink-2)}
+.games .n{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:18px;font-variant-numeric:tabular-nums;letter-spacing:.02em;margin-inline:6px}
+.games .h{border-bottom:2px solid var(--flag);padding-bottom:0}
+.run-result{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:17px;font-weight:700;margin:.9rem 0 .2rem}
+.run-tally{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;color:var(--ink-2);margin:0 0 .9rem}
+.board .run-btn{font-size:28px;min-height:56px;max-width:420px}
+
+/* sticky bar */
+.runbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;gap:12px;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:var(--surface);border-top:2px solid var(--turf);box-shadow:0 -4px 14px rgba(0,0,0,.18)}
+.runbar.show{display:flex}
+.runbar .run-btn{min-height:48px;font-size:24px;box-shadow:0 3px 0 var(--on-flag);flex:1}
+.runbar .run-btn svg{width:22px;height:22px}
+.runbar .rb-count{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:15px;letter-spacing:.04em;color:var(--ink-2);white-space:nowrap}
+.runbar .rb-count b{font-weight:400;color:var(--ink);font-size:20px}
+@media (min-width:700px){ .runbar.show{display:none} }
+@media (max-width:699px){ body.has-bar{padding-bottom:72px} }
+
+/* how + footer */
+.how p{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:16px;margin:0;max-width:62ch}
+.foot{padding-block:1.75rem;text-align:center}
+.foot-meta{font-size:12px;color:var(--ink-2);font-family:Chivo,'Helvetica Neue',Arial,sans-serif;margin-bottom:1rem}
+.foot-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:1rem}
+.foot-link{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border:2px solid var(--line);border-radius:3px;text-decoration:none;color:var(--turf);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:14px;letter-spacing:.02em}
+.foot-link:hover{border-color:var(--flag);background:var(--flag);color:var(--on-flag)}
+.foot-link:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.top-btn{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:var(--turf);color:var(--surface);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:16px;letter-spacing:.02em;border-radius:3px;padding:0 16px}
+.top-btn:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+
+/* ---- scene 1: the safari (Hegs) ---- */
+#card-hegs .ov{left:8px;right:auto}
+.s1-shim{animation:s1-shim 2.4s linear infinite}
+@keyframes s1-shim{from{transform:translateX(0)}to{transform:translateX(20px)}}
+.sc[data-s=idle] .s1-jb,.sc[data-s=idle] .s1-jf,.sc[data-s=idle] .s1-jb2,
+.sc[data-s=hit] .s1-jb,.sc[data-s=hit] .s1-jf,.sc[data-s=hit] .s1-jb2{animation:s1-bob .42s ease-in-out infinite alternate}
+@keyframes s1-bob{from{transform:translateY(0)}to{transform:translateY(-.9px)}}
+.sc[data-s=idle] .s1-bino{animation:s1-scan 3.4s ease-in-out infinite}
+@keyframes s1-scan{0%,100%{transform:translateX(0) rotate(0)}50%{transform:translateX(2px) rotate(-6deg)}}
+.s1-breath{transform-box:fill-box;transform-origin:50% 100%}
+.sc[data-s=idle] .s1-breath,.sc[data-s=idle] .s1-head{animation:s1-breathe 2.6s ease-in-out infinite}
+@keyframes s1-breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.07)}}
+.sc[data-s=idle] .s1-head{animation-name:s1-headb}
+@keyframes s1-headb{0%,100%{transform:translate(22px,-3px)}50%{transform:translate(22px,-4.2px)}}
+.s1-eyeo,.s1-mouth{opacity:0}
+.s1-mouth{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0)}
+.s1-z text{opacity:0}
+.sc[data-s=idle] .s1-z text{animation:s1-zz 3s ease-out infinite}
+.sc[data-s=idle] .s1-z2{animation-delay:-1s!important}
+.sc[data-s=idle] .s1-z3{animation-delay:-2s!important}
+@keyframes s1-zz{0%{opacity:0;transform:translate(0,6px)}25%{opacity:1}100%{opacity:0;transform:translate(6px,-12px)}}
+.s1-roar,.s1-dust{opacity:0}
+.s1-roarin{transform:scale(0)}
+.s1-st{opacity:0}
+.s1-tw{opacity:0}
+.s1-tag{transform-origin:0 0}
+
+/* hit */
+.sc[data-s=hit] .s1-lion{transform:translate(130px,-15px) scale(.55);animation:s1-lion-hit var(--D) both}
+@keyframes s1-lion-hit{
+ 0%,34%{transform:translate(0,0) scale(1);animation-timing-function:ease-in-out}
+ 38%{transform:translate(8px,-2px) scale(1)}42%{transform:translate(16px,0) scale(1)}46%{transform:translate(26px,-2px) scale(1)}
+ 50%{transform:translate(38px,0) scale(1)}54%{transform:translate(50px,-2px) scale(1)}58%{transform:translate(62px,0) scale(1)}
+ 62%{transform:translate(76px,-2px) scale(1)}66%{transform:translate(90px,0) scale(1)}70%{transform:translate(104px,-2px) scale(1);animation-timing-function:ease-out}
+ 78%{transform:translate(118px,-34px) scale(.8);animation-timing-function:ease-in}
+ 86%,100%{transform:translate(130px,-15px) scale(.55)}}
+.sc[data-s=hit] .s1-eyec{opacity:0;animation:s1-eyec-hit var(--D) both}
+.sc[data-s=hit] .s1-eyeo{opacity:1;animation:s1-eyeo-hit var(--D) both}
+@keyframes s1-eyec-hit{0%,11%{opacity:1}12%,100%{opacity:0}}
+@keyframes s1-eyeo-hit{0%,11%{opacity:0}12%,100%{opacity:1}}
+.sc[data-s=hit] .s1-mouth{animation:s1-yawn-hit var(--D) both}
+@keyframes s1-yawn-hit{0%,18%{transform:scaleY(0);opacity:0}22%{opacity:1;transform:scaleY(1.2)}30%{opacity:1;transform:scaleY(1.2)}35%,100%{transform:scaleY(0);opacity:0}}
+.sc[data-s=hit] .s1-head{animation:s1-head-hit var(--D) both;transform:translate(22px,-3px)}
+@keyframes s1-head-hit{0%,8%{transform:translate(22px,-3px) rotate(0)}16%{transform:translate(22px,-8px) rotate(-10deg)}22%,32%{transform:translate(22px,-9px) rotate(-14deg)}38%,100%{transform:translate(22px,-5px) rotate(0)}}
+.sc[data-s=hit] .s1-z text{opacity:0;animation:none}
+.sc[data-s=hit] .s1-bu .s1-st{animation:s1-burst var(--D) both}
+@keyframes s1-burst{0%,86.0%{opacity:0;transform:translate(0,0) scale(.2)}88.0%{opacity:1;transform:translate(calc(var(--dx)*.3),calc(var(--dy)*.3)) scale(1)}97.0%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1)}}
+.sc[data-s=hit] .s1-tk{opacity:1;transform:rotate(-6deg) scale(1);animation:s1-tk-pop var(--D) both}
+@keyframes s1-tk-pop{0%,87%{opacity:0;transform:rotate(-20deg) scale(0)}93%{opacity:1;transform:rotate(-2deg) scale(1.25)}100%{opacity:1;transform:rotate(-6deg) scale(1)}}
+.sc[data-s=hit] .s1-tw{opacity:1;animation:s1-tw-in var(--D) both}
+@keyframes s1-tw-in{0%,92%{opacity:0}100%{opacity:1}}
+.sc[data-s=hit] .s1-tag{transform:scale(1.55)}
+.sc[data-s=hit] .s1-tag{animation:s1-tag-hit var(--D) both}
+@keyframes s1-tag-hit{0%,72%{transform:scale(1)}86%,100%{transform:scale(1.55)}}
+
+/* miss */
+.sc[data-s=miss] .s1-jb,.sc[data-s=miss] .s1-jf,.sc[data-s=miss] .s1-jb2{transform:translateX(200px);animation:s1-jeep-miss var(--D) both}
+@keyframes s1-jeep-miss{0%,30%{transform:translateX(0);animation-timing-function:cubic-bezier(.5,0,.9,.6)}85%,100%{transform:translateX(200px)}}
+.sc[data-s=miss] .s1-wh{animation:s1-wheels var(--D) both}
+@keyframes s1-wheels{0%,30%{transform:rotate(0)}100%{transform:rotate(1500deg)}}
+.sc[data-s=miss] .s1-lion{transform:translate(345px,0);animation:s1-lion-miss var(--D) both}
+@keyframes s1-lion-miss{
+ 0%,32%{transform:translate(0,0);animation-timing-function:ease-in}
+ 40%{transform:translate(26px,-3px)}46%{transform:translate(50px,0)}52%{transform:translate(78px,-3px)}58%{transform:translate(108px,0)}64%{transform:translate(140px,-3px)}70%{transform:translate(172px,0)}76%{transform:translate(204px,-3px)}82%{transform:translate(236px,0)}90%{transform:translate(310px,-3px)}100%{transform:translate(345px,0)}}
+.sc[data-s=miss] .s1-eyec{opacity:0;animation:s1-eyec-hit var(--D) both}
+.sc[data-s=miss] .s1-eyeo{opacity:1;animation:s1-eyeo-hit var(--D) both}
+.sc[data-s=miss] .s1-mouth{opacity:1;transform:scaleY(1.3);animation:s1-roar-m var(--D) both}
+@keyframes s1-roar-m{0%,17%{transform:scaleY(0);opacity:0}22%,60%{opacity:1;transform:scaleY(1.4)}100%{opacity:1;transform:scaleY(1.4)}}
+.sc[data-s=miss] .s1-head{animation:s1-head-miss var(--D) both;transform:translate(22px,-8px) rotate(-14deg)}
+@keyframes s1-head-miss{0%,8%{transform:translate(22px,-3px) rotate(0)}16%{transform:translate(22px,-8px) rotate(-10deg)}22%,100%{transform:translate(22px,-9px) rotate(-16deg)}}
+.sc[data-s=miss] .s1-z text{opacity:0;animation:none}
+.sc[data-s=miss] .s1-roar{opacity:1}
+.sc[data-s=miss] .s1-roarin{animation:s1-roar-pop var(--D) both}
+@keyframes s1-roar-pop{0%,20%{transform:scale(0) rotate(-10deg)}27%{transform:scale(1.2) rotate(3deg)}32%,44%{transform:scale(1) rotate(0)}52%,100%{transform:scale(0) rotate(8deg)}}
+.sc[data-s=miss] .s1-dust{opacity:.9;animation:s1-dust var(--D) both}
+@keyframes s1-dust{0%,30%{opacity:0;transform:translateX(0) scale(.3)}40%{opacity:.95;transform:translateX(-6px) scale(1)}100%{opacity:.4;transform:translateX(-30px) scale(1.5)}}
+
+/* ---- scene 2: the bowhunter (Jake) ---- */
+.s2-aim{transform:rotate(12deg)}
+.s2-str{transform:scaleX(0)}
+.s2-dtube{transform:scaleX(1)}
+.s2-head{transform:rotate(52deg)}
+.s2-tagc{transform:rotate(-52deg)}
+.s2-flag{transform-origin:0 0;animation:s2-flag 1.3s ease-in-out infinite}
+@keyframes s2-flag{0%,100%{transform:skewY(-4deg) scaleX(1)}50%{transform:skewY(5deg) scaleX(.92)}}
+.s2-mist1{animation:s2-drift 9s ease-in-out infinite alternate}
+.s2-mist2{animation:s2-drift 11s ease-in-out infinite alternate-reverse}
+@keyframes s2-drift{from{transform:translateX(-14px)}to{transform:translateX(16px)}}
+.s2-st,.s2-tw,.s2-leaf{opacity:0}
+.s2-fly{transform:translateX(0)}
+/* idle */
+.sc[data-s=idle] .s2-str{animation:s2-str-i 6.4s ease-in-out infinite}
+.sc[data-s=idle] .s2-hand,.sc[data-s=idle] .s2-fly{animation:s2-arr-i 6.4s ease-in-out infinite}
+.sc[data-s=idle] .s2-dtube{animation:s2-tube-i 6.4s ease-in-out infinite}
+@keyframes s2-str-i{0%{transform:scaleX(0)}34%,54%{transform:scaleX(1)}72%,100%{transform:scaleX(0)}}
+@keyframes s2-arr-i{0%{transform:translateX(0)}34%,54%{transform:translateX(-16px)}72%,100%{transform:translateX(0)}}
+@keyframes s2-tube-i{0%{transform:scaleX(1)}34%,54%{transform:scaleX(.1)}72%,100%{transform:scaleX(1)}}
+.sc[data-s=idle] .s2-head{animation:s2-head-i 7.5s ease-in-out infinite}
+.sc[data-s=idle] .s2-tagc{animation:s2-tagc-i 7.5s ease-in-out infinite}
+@keyframes s2-head-i{0%,52%{transform:rotate(52deg)}60%,76%{transform:rotate(-20deg)}84%,100%{transform:rotate(52deg)}}
+@keyframes s2-tagc-i{0%,52%{transform:rotate(-52deg)}60%,76%{transform:rotate(20deg)}84%,100%{transform:rotate(-52deg)}}
+.sc[data-s=idle] .s2-tail{animation:s2-tail 3.1s ease-in-out infinite}
+@keyframes s2-tail{0%,70%,100%{transform:translate(-17px,-5px) rotate(0)}80%{transform:translate(-17px,-5px) rotate(-22deg)}90%{transform:translate(-17px,-5px) rotate(8deg)}}
+
+/* hit */
+.sc[data-s=hit] .s2-aim{transform:rotate(12deg);animation:s2-aim-hit var(--D) both}
+@keyframes s2-aim-hit{0%{transform:rotate(12deg)}22%,32%{transform:rotate(28deg)}60%,100%{transform:rotate(12deg)}}
+.sc[data-s=hit] .s2-str{animation:s2-str-hit var(--D) both}
+@keyframes s2-str-hit{0%{transform:scaleX(0)}22%,30%{transform:scaleX(1)}32%{transform:scaleX(-.3)}36%,100%{transform:scaleX(0)}}
+.sc[data-s=hit] .s2-hand{animation:s2-hand-hit var(--D) both}
+@keyframes s2-hand-hit{0%{transform:translateX(0)}22%,30%{transform:translateX(-16px)}33%,100%{transform:translateX(0)}}
+.sc[data-s=hit] .s2-dtube{animation:s2-tube-hit var(--D) both}
+@keyframes s2-tube-hit{0%{transform:scaleX(1)}22%,30%{transform:scaleX(.1)}33%,100%{transform:scaleX(1)}}
+.sc[data-s=hit] .s2-fly{transform:translateX(104px);opacity:0;animation:s2-fly-hit var(--D) both}
+@keyframes s2-fly-hit{0%{transform:translateX(0);opacity:1}22%,30%{transform:translateX(-16px);opacity:1;animation-timing-function:linear}40%{transform:translateX(104px);opacity:1}40.5%,100%{transform:translateX(104px);opacity:0}}
+.sc[data-s=hit] .s2-head{transform:rotate(-20deg);animation:s2-head-hit var(--D) both}
+.sc[data-s=hit] .s2-tagc{transform:rotate(20deg);animation:s2-tagc-hit var(--D) both}
+@keyframes s2-head-hit{0%,10%{transform:rotate(52deg)}18%,100%{transform:rotate(-20deg)}}
+@keyframes s2-tagc-hit{0%,10%{transform:rotate(-52deg)}18%,100%{transform:rotate(20deg)}}
+.sc[data-s=hit] .s2-buck{transform:scale(0);animation:s2-buck-hit var(--D) both}
+@keyframes s2-buck-hit{0%,40%{transform:scale(1)}42%{transform:translate(-4px,-3px) scale(1.04)}44%{transform:scale(1)}56%,100%{transform:scale(0) rotate(40deg)}}
+.sc[data-s=hit] .s2-bu .s2-st{animation:s2-burst var(--D) both}
+@keyframes s2-burst{0%,40.0%{opacity:0;transform:translate(0,0) scale(.2)}42.0%{opacity:1;transform:translate(calc(var(--dx)*.3),calc(var(--dy)*.3)) scale(1)}54.0%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1)}}
+.sc[data-s=hit] .s2-tk{opacity:1;transform:rotate(-6deg);animation:s2-tk-hit var(--D) both}
+@keyframes s2-tk-hit{0%,46%{opacity:0;transform:rotate(-30deg) scale(0)}54%{opacity:1;transform:rotate(0) scale(1.25)}62%,100%{opacity:1;transform:rotate(-6deg) scale(1)}}
+.sc[data-s=hit] .s2-tw{opacity:1;animation:s2-tw-in var(--D) both}
+@keyframes s2-tw-in{0%,60%{opacity:0}70%,100%{opacity:1}}
+
+/* miss */
+.sc[data-s=miss] .s2-str{animation:s2-str-miss var(--D) both}
+@keyframes s2-str-miss{0%{transform:scaleX(0)}20%,28%{transform:scaleX(1)}30%{transform:scaleX(-.3)}34%,100%{transform:scaleX(0)}}
+.sc[data-s=miss] .s2-hand{animation:s2-hand-miss var(--D) both}
+@keyframes s2-hand-miss{0%{transform:translateX(0)}20%,28%{transform:translateX(-16px)}31%,100%{transform:translateX(0)}}
+.sc[data-s=miss] .s2-dtube{animation:s2-tube-miss var(--D) both}
+@keyframes s2-tube-miss{0%{transform:scaleX(1)}20%,28%{transform:scaleX(.1)}31%,100%{transform:scaleX(1)}}
+.sc[data-s=miss] .s2-fly{transform:translateX(178px);animation:s2-fly-miss var(--D) both}
+@keyframes s2-fly-miss{0%{transform:translateX(0)}20%,28%{transform:translateX(-16px);animation-timing-function:linear}40%,100%{transform:translateX(178px)}}
+.sc[data-s=miss] .s2-quiv{animation:s2-quiv var(--D) both}
+@keyframes s2-quiv{0%,40%{transform:rotate(0)}43%{transform:rotate(6deg)}47%{transform:rotate(-5deg)}51%{transform:rotate(3.5deg)}55%{transform:rotate(-2deg)}59%{transform:rotate(1deg)}63%,100%{transform:rotate(0)}}
+.sc[data-s=miss] .s2-head{transform:rotate(-8deg);animation:s2-head-miss var(--D) both}
+.sc[data-s=miss] .s2-tagc{transform:rotate(8deg);animation:s2-tagc-miss var(--D) both}
+@keyframes s2-head-miss{0%,24%{transform:rotate(52deg)}32%,50%{transform:rotate(-24deg)}58%,100%{transform:rotate(-8deg)}}
+@keyframes s2-tagc-miss{0%,24%{transform:rotate(-52deg)}32%,50%{transform:rotate(24deg)}58%,100%{transform:rotate(8deg)}}
+.sc[data-s=miss] .s2-pupil{transform:translate(-1.2px,-.2px)}
+.sc[data-s=miss] .s2-tail{animation:s2-tail-miss var(--D) both}
+@keyframes s2-tail-miss{0%,42%{transform:translate(-17px,-5px) rotate(0)}46%{transform:translate(-17px,-5px) rotate(-30deg)}50%{transform:translate(-17px,-5px) rotate(10deg)}54%,100%{transform:translate(-17px,-5px) rotate(-12deg)}}
+.sc[data-s=miss] .s2-buck{transform:translate(215px,0);animation:s2-buck-miss var(--D) both}
+@keyframes s2-buck-miss{0%,52%{transform:translate(0,0);animation-timing-function:ease-out}57%{transform:translate(34px,-15px)}62%{transform:translate(68px,0)}67%{transform:translate(102px,-15px)}72%{transform:translate(136px,0)}77%{transform:translate(170px,-15px)}84%,100%{transform:translate(215px,0)}}
+.sc[data-s=miss] .s2-leaf{opacity:1;transform:translate(268px,128px);animation:s2-leaf var(--D) both}
+@keyframes s2-leaf{0%,40%{opacity:0;transform:translate(268px,72px) rotate(0)}41%{opacity:1;transform:translate(268px,72px) rotate(0)}60%{transform:translate(256px,100px) rotate(160deg)}80%,100%{opacity:1;transform:translate(262px,128px) rotate(260deg)}}
+
+/* ---- scene 3: the duck hunt (Conor) ---- */
+.s3-wing,.s3-tail,.s3-reeds{transform-box:fill-box}
+.s3-wing{transform-origin:50% 100%;animation:s3-flap .34s ease-in-out infinite alternate}
+@keyframes s3-flap{from{transform:scaleY(1)}to{transform:scaleY(-.55)}}
+.s3-flock>g:nth-child(2) .s3-wing{animation-delay:-.08s}
+.s3-flock>g:nth-child(3) .s3-wing{animation-delay:-.17s}
+.s3-flock>g:nth-child(4) .s3-wing{animation-delay:-.05s}
+.s3-tail{transform-origin:0 100%;animation:s3-wag .28s ease-in-out infinite alternate}
+@keyframes s3-wag{from{transform:rotate(-16deg)}to{transform:rotate(22deg)}}
+.s3-dec{animation:s3-bob 2.3s ease-in-out infinite}
+@keyframes s3-bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(1.6px) rotate(2.5deg)}}
+.s3-reeds{transform-origin:50% 100%;animation:s3-sway 3.2s ease-in-out infinite alternate}
+@keyframes s3-sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.s3-rip{animation:s3-ripple 3.4s ease-in-out infinite alternate}
+@keyframes s3-ripple{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
+.s3-dtag{animation:s3-dtag .5s ease-in-out infinite alternate;transform-origin:1px 3px}
+@keyframes s3-dtag{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.s3-splash,.s3-feather,.s3-st,.s3-tw{opacity:0}
+.s3-bang{transform:scale(0)}
+.s3-paws{opacity:0}
+.s3-dbody{transform-box:fill-box;transform-origin:50% 100%}
+.sc[data-s=idle] .s3-flock,.sc[data-s=idle] .s3-lead{animation:s3-fly 9s linear infinite}
+@keyframes s3-fly{from{transform:translateX(0)}to{transform:translateX(450px)}}
+.sc[data-s=idle] .s3-gun{animation:s3-track 9s linear infinite}
+@keyframes s3-track{0%{transform:rotate(-22deg)}100%{transform:rotate(24deg)}}
+
+/* shared: the shot, the flock, the gun */
+.s3-flock,.s3-lead{transform:translateX(150px)}
+.sc[data-s=hit] .s3-flock,.sc[data-s=miss] .s3-flock{transform:translateX(480px);animation:s3-run var(--D) linear both}
+@keyframes s3-run{0%{transform:translateX(160px)}90%,100%{transform:translateX(480px)}}
+.sc[data-s=hit] .s3-gun,.sc[data-s=miss] .s3-gun{transform:rotate(12deg);animation:s3-gun var(--D) both}
+@keyframes s3-gun{0%{transform:rotate(-8deg)}8%{transform:rotate(12deg)}10%{transform:translate(-3px,1px) rotate(7deg)}18%,100%{transform:rotate(12deg)}}
+.sc[data-s=hit] .s3-bang,.sc[data-s=miss] .s3-bang{animation:s3-bang var(--D) both}
+@keyframes s3-bang{0%,8%{transform:scale(0) rotate(-12deg)}12%{transform:scale(1.25) rotate(3deg)}16%,24%{transform:scale(1) rotate(0)}29%,100%{transform:scale(0) rotate(6deg)}}
+.sc[data-s=hit] .s3-dtag,.sc[data-s=miss] .s3-dtag{animation:none}
+
+/* hit */
+.sc[data-s=hit] .s3-lead{opacity:0;animation:s3-lead-hit var(--D) linear both}
+@keyframes s3-lead-hit{0%{transform:translate(160px,0);opacity:1}10%{transform:translate(190px,0)}34%{transform:translate(206px,78px);opacity:1;animation-timing-function:step-end}34.5%,100%{transform:translate(206px,78px);opacity:0}}
+.sc[data-s=hit] .s3-leadspin{animation:s3-spin var(--D) linear both}
+@keyframes s3-spin{0%,10%{transform:rotate(0)}34%,100%{transform:rotate(-760deg)}}
+.sc[data-s=hit] .s3-splash{animation:s3-splash var(--D) both}
+@keyframes s3-splash{0%,34%{opacity:0;transform:scale(.2)}38%{opacity:1;transform:scale(1.1)}48%,100%{opacity:0;transform:scale(1.5) translateY(-4px)}}
+.sc[data-s=hit] .s3-tkw{opacity:0;animation:s3-tkw var(--D) both}
+@keyframes s3-tkw{0%,34%{opacity:0;transform:scale(0) rotate(-40deg)}40%{opacity:1;transform:scale(1.15) rotate(4deg)}46%,51%{opacity:1;transform:scale(1) rotate(-3deg)}52%,100%{opacity:0;transform:scale(.6)}}
+.sc[data-s=hit] .s3-bu .s3-st{animation:s3-burst var(--D) both}
+@keyframes s3-burst{0%,34.0%{opacity:0;transform:translate(0,0) scale(.2)}36.0%{opacity:1;transform:translate(calc(var(--dx)*.3),calc(var(--dy)*.3)) scale(1)}48.0%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1)}}
+.sc[data-s=hit] .s3-dog{transform:translate(-16px,0) scale(-1,1);animation:s3-dog-hit var(--D) both}
+@keyframes s3-dog-hit{
+ 0%,34%{transform:translate(0,0) scale(1,1);animation-timing-function:ease-out}
+ 40%{transform:translate(22px,-26px) scale(1,1);animation-timing-function:ease-in}
+ 48%{transform:translate(48px,-12px) scale(1,1)}
+ 52%{transform:translate(48px,-9px) scale(1,1)}
+ 52.1%{transform:translate(48px,-9px) scale(-1,1)}
+ 60%{transform:translate(30px,-10px) scale(-1,1)}68%{transform:translate(10px,-7px) scale(-1,1)}76%{transform:translate(-8px,-3px) scale(-1,1)}
+ 86%,100%{transform:translate(-16px,0) scale(-1,1)}}
+.sc[data-s=hit] .s3-tkdi{opacity:1;transform:scale(-1,1);animation:s3-tkdi var(--D) both}
+@keyframes s3-tkdi{0%,51%{opacity:0;transform:scale(1,1)}52%{opacity:1;transform:scale(0,1)}56%,100%{opacity:1;transform:scale(-1,1)}}
+.sc[data-s=hit] .s3-tw{opacity:1;animation:s3-tw-in var(--D) both}
+@keyframes s3-tw-in{0%,86%{opacity:0}100%{opacity:1}}
+
+/* miss */
+.sc[data-s=miss] .s3-lead{transform:translateX(480px);animation:s3-run var(--D) linear both}
+.sc[data-s=miss] .s3-feather{opacity:1;transform:translate(150px,114px) rotate(30deg);animation:s3-feather var(--D) both}
+@keyframes s3-feather{0%,10%{opacity:0;transform:translate(153px,46px) rotate(0)}11%{opacity:1;transform:translate(153px,46px) rotate(0)}30%{transform:translate(138px,68px) rotate(-40deg)}50%{transform:translate(160px,90px) rotate(30deg)}70%,100%{opacity:1;transform:translate(150px,114px) rotate(30deg)}}
+.sc[data-s=miss] .s3-dbody{transform:scaleY(.72);animation:s3-dbody-miss var(--D) both}
+@keyframes s3-dbody-miss{0%,22%{transform:scaleY(1)}34%,100%{transform:scaleY(.72)}}
+.sc[data-s=miss] .s3-dhead{transform:translate(4px,12px) rotate(14deg);animation:s3-dhead-miss var(--D) both}
+@keyframes s3-dhead-miss{0%,22%{transform:translate(0,0) rotate(0)}34%,100%{transform:translate(4px,12px) rotate(14deg)}}
+.sc[data-s=miss] .s3-paws{opacity:1;animation:s3-paws var(--D) both}
+@keyframes s3-paws{0%,36%{opacity:0;transform:translateY(5px)}46%,100%{opacity:1;transform:translateY(0)}}
+.sc[data-s=miss] .s3-tail{animation:none;transform:rotate(-10deg)}
+.sc[data-s=miss] .s3-tkd,.sc[data-s=miss] .s3-tkdi{opacity:0}
+
+/* ---- scene 4: the royal hunt (Scody) ---- */
+.s4-cl{animation:s4-cl 14s ease-in-out infinite alternate}
+@keyframes s4-cl{from{transform:translateX(-10px)}to{transform:translateX(18px)}}
+.s4-pen{transform-origin:0 0;animation:s4-pen .8s ease-in-out infinite alternate}
+.s4-pen2{animation-delay:-.4s}
+@keyframes s4-pen{from{transform:skewY(-9deg) scaleX(1)}to{transform:skewY(9deg) scaleX(.82)}}
+.s4-bfd{animation:s4-bfd 7s ease-in-out infinite}
+@keyframes s4-bfd{0%,100%{transform:translate(0,0)}25%{transform:translate(22px,-6px)}50%{transform:translate(8px,10px)}75%{transform:translate(-18px,-2px)}}
+.s4-bf{animation:s4-bf .22s ease-in-out infinite alternate}
+@keyframes s4-bf{from{transform:scaleY(1)}to{transform:scaleY(.35)}}
+.s4-fwings{opacity:0;transform-box:fill-box;transform-origin:50% 60%}
+.s4-thumb,.s4-st,.s4-tw{opacity:0}
+.s4-tkf{opacity:0}
+.sc[data-s=idle] .s4-fperch{animation:s4-shift 2.8s ease-in-out infinite}
+@keyframes s4-shift{0%,100%{transform:translate(0,0) rotate(0)}22%{transform:translate(-1.2px,0) rotate(-4deg)}44%{transform:translate(1px,-1.2px) rotate(3deg)}66%{transform:translate(0,0) rotate(0)}}
+.sc[data-s=idle] .s4-hhead{animation:s4-nib .5s ease-in-out infinite alternate}
+@keyframes s4-nib{from{transform:rotate(-8deg)}to{transform:rotate(12deg)}}
+.sc[data-s=idle] .s4-hin{animation:s4-hbob 1s ease-in-out infinite alternate}
+@keyframes s4-hbob{from{transform:translateY(0)}to{transform:translateY(.8px)}}
+.s4-hhead{transform:rotate(6deg)}
+/* flight, shared */
+.sc[data-s=hit] .s4-fwings,.sc[data-s=miss] .s4-fwings{animation:s4-fvis var(--D) both}
+.sc[data-s=hit] .s4-fperch,.sc[data-s=miss] .s4-fperch{animation:s4-pvis var(--D) both}
+.sc[data-s=hit] .s4-fwings{opacity:0}.sc[data-s=miss] .s4-fwings{opacity:0}
+.sc[data-s=hit] .s4-hhead,.sc[data-s=miss] .s4-hhead{animation:s4-nib .5s ease-in-out infinite alternate}
+
+/* hit */
+@keyframes s4-fvis{0%,8%{opacity:0}9%,80%{opacity:1}81%,100%{opacity:0}}
+.sc[data-s=hit] .s4-falcon{transform:translate(0,0);animation:s4-fal-hit var(--D) linear both}
+@keyframes s4-fal-hit{0%,8%{transform:translate(0,0)}13%{transform:translate(20px,-30px)}19%{transform:translate(62px,-54px)}24%{transform:translate(104px,-68px)}29%{transform:translate(138px,-52px)}33%{transform:translate(108px,-32px)}35%{transform:translate(84px,-30px)}37%{transform:translate(84px,-24px);animation-timing-function:ease-in}44%{transform:translate(88px,34px)}50%{transform:translate(80px,26px)}58%{transform:translate(50px,0)}66%{transform:translate(30px,-14px)}74%{transform:translate(14px,-12px)}80%{transform:translate(2px,-1px)}84%,100%{transform:translate(0,0)}}
+.sc[data-s=hit] .s4-fbody{animation:s4-fb-hit var(--D) both}
+@keyframes s4-fb-hit{0%,8%{transform:rotate(0) scale(1,1)}12%{transform:rotate(-35deg) scale(1,1)}20%{transform:rotate(-12deg) scale(1,1)}26%{transform:rotate(30deg) scale(1,1)}29%{transform:rotate(60deg) scale(1,1)}30%{transform:rotate(8deg) scale(-1,1)}34%{transform:rotate(10deg) scale(-1,1)}35%{transform:rotate(-4deg) scale(1,1)}36%{transform:rotate(65deg) scale(1,1)}44%{transform:rotate(70deg) scale(1,1)}45%{transform:rotate(-30deg) scale(-1,1)}60%{transform:rotate(-12deg) scale(-1,1)}76%{transform:rotate(-6deg) scale(-1,1)}80%{transform:rotate(0) scale(-1,1)}81%,100%{transform:rotate(0) scale(1,1)}}
+.sc[data-s=hit] .s4-fwings{animation:s4-fvis var(--D) both}
+@keyframes s4-pvis{0%,8%{opacity:1}9%,80%{opacity:0}81%,100%{opacity:1}}
+.sc[data-s=hit] .s4-fwings text{animation:none}
+.sc[data-s=hit] .s4-tkf{opacity:1;transform:rotate(-8deg);animation:s4-tkf-hit var(--D) both}
+@keyframes s4-tkf-hit{0%,43%{opacity:0;transform:rotate(-30deg) scale(0)}46%{opacity:1;transform:rotate(0) scale(1.25)}52%,100%{opacity:1;transform:rotate(-8deg) scale(1)}}
+.sc[data-s=hit] .s4-hribbon{opacity:0;animation:s4-rib var(--D) both}
+@keyframes s4-rib{0%,43%{opacity:1}44%,100%{opacity:0}}
+.sc[data-s=hit] .s4-hare{transform:translate(250px,0);animation:s4-hare-hit var(--D) both}
+@keyframes s4-hare-hit{0%,45%{transform:translate(0,0);animation-timing-function:ease-out}50%{transform:translate(28px,-16px)}54%{transform:translate(56px,0)}58%{transform:translate(86px,-16px)}62%{transform:translate(116px,0)}66%{transform:translate(146px,-16px)}70%{transform:translate(176px,0)}74%{transform:translate(206px,-16px)}80%,100%{transform:translate(250px,0)}}
+.sc[data-s=hit] .s4-bu .s4-st{animation:s4-burst var(--D) both}
+@keyframes s4-burst{0%,44.0%{opacity:0;transform:translate(0,0) scale(.2)}46.0%{opacity:1;transform:translate(calc(var(--dx)*.3),calc(var(--dy)*.3)) scale(1)}58.0%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1)}}
+.sc[data-s=hit] .s4-tw{opacity:1;animation:s4-tw-in var(--D) both}
+@keyframes s4-tw-in{0%,82%{opacity:0}92%,100%{opacity:1}}
+
+/* miss */
+.sc[data-s=miss] .s4-falcon{transform:translate(204px,-39px);animation:s4-fal-miss var(--D) linear both}
+@keyframes s4-fal-miss{0%,8%{transform:translate(0,0)}13%{transform:translate(20px,-30px)}20%{transform:translate(62px,-52px)}26%{transform:translate(84px,-46px)}29%{transform:translate(90px,-36px)}32%{transform:translate(96px,-52px)}36%{transform:translate(112px,-34px)}40%{transform:translate(126px,-56px)}46%{transform:translate(150px,-52px)}54%{transform:translate(178px,-44px)}62%{transform:translate(198px,-44px)}68%{transform:translate(204px,-39px)}100%{transform:translate(204px,-39px)}}
+.sc[data-s=miss] .s4-fbody{transform:scale(-1,1);animation:s4-fb-miss var(--D) both}
+@keyframes s4-fb-miss{0%,8%{transform:rotate(0) scale(1,1)}12%{transform:rotate(-35deg)}20%{transform:rotate(-10deg)}26%{transform:rotate(20deg)}30%{transform:rotate(-20deg)}35%{transform:rotate(25deg)}40%{transform:rotate(-20deg)}50%{transform:rotate(-4deg)}62%{transform:rotate(8deg)}67%{transform:rotate(22deg) scale(1,1)}69%{transform:rotate(0) scale(1,1)}71%,100%{transform:rotate(0) scale(-1,1)}}
+.sc[data-s=miss] .s4-fwings{animation:s4-fvis-m var(--D) both}
+.sc[data-s=miss] .s4-fperch{animation:s4-pvis-m var(--D) both}
+@keyframes s4-fvis-m{0%,8%{opacity:0}9%,68%{opacity:1}69%,100%{opacity:0}}
+@keyframes s4-pvis-m{0%,8%{opacity:1}9%,68%{opacity:0}69%,100%{opacity:1}}
+.sc[data-s=miss] .s4-hare{transform:rotate(38deg);animation:s4-hare-miss var(--D) both}
+@keyframes s4-hare-miss{0%,54%{transform:rotate(0)}64%,100%{transform:rotate(38deg)}}
+.sc[data-s=miss] .s4-thumb{opacity:1;animation:s4-thumb var(--D) both}
+@keyframes s4-thumb{0%,62%{opacity:0}66%,100%{opacity:1}}
+.sc[data-s=miss] .s4-thumbi{animation:s4-wig .2s ease-in-out infinite alternate}
+@keyframes s4-wig{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.sc[data-s=miss] .s4-hhead{animation:none;transform:rotate(-6deg)}
+.s4-fwings path:first-child,.s4-fwings path:nth-child(2){animation:s4-wf .18s ease-in-out infinite alternate}
+@keyframes s4-wf{from{transform:scaleY(1)}to{transform:scaleY(.4)}}
+.s4-fwings path:first-child,.s4-fwings path:nth-child(2){transform-box:fill-box;transform-origin:50% 100%}
+
+/* ---- scene 5: the ice age (Dara) ---- */
+.s5-fl{animation:s5-fall linear infinite}
+@keyframes s5-fall{from{transform:translate(0,0)}50%{transform:translate(6px,100px)}to{transform:translate(-2px,200px)}}
+.s5-dwrap{transform-box:view-box;transform-origin:64px 148px}
+.s5-spr{transform:rotate(-6deg)}
+.s5-head{animation:s5-chew .42s ease-in-out infinite alternate}
+@keyframes s5-chew{from{transform:translate(0,0)}to{transform:translate(0,1.6px)}}
+.s5-trunk{animation:s5-trunk 1.8s ease-in-out infinite alternate}
+@keyframes s5-trunk{from{transform:rotate(-5deg)}to{transform:rotate(8deg)}}
+.s5-puff,.s5-st,.s5-mound,.s5-tw{opacity:0}
+.s5-puff circle{transform-box:fill-box;transform-origin:50% 50%}
+.sc[data-s=idle] .s5-dwrap{animation:s5-tip 2.8s ease-in-out infinite}
+.sc[data-s=idle] .s5-spr{animation:s5-tip-s 2.8s ease-in-out infinite}
+@keyframes s5-tip{0%,100%{transform:translate(0,0)}50%{transform:translate(8px,-1.5px)}}
+@keyframes s5-tip-s{0%,100%{transform:translate(0,0) rotate(-6deg)}50%{transform:translate(8px,-1.5px) rotate(-6deg)}}
+.sc[data-s=idle] .s5-dwrap{animation-name:s5-tip}
+
+/* hit */
+.sc[data-s=hit] .s5-dwrap{animation:s5-dw-hit var(--D) both}
+@keyframes s5-dw-hit{0%{transform:rotate(0) translate(0,0)}10%,14%{transform:rotate(-7deg) translate(0,0)}19%{transform:rotate(6deg) translate(0,0)}24%,74%{transform:rotate(0) translate(0,0)}80%{transform:rotate(0) translate(0,-8px)}85%{transform:rotate(0) translate(0,0)}91%{transform:rotate(0) translate(0,-8px)}96%,100%{transform:rotate(0) translate(0,0)}}
+.sc[data-s=hit] .s5-spr{transform:rotate(10.1deg);animation:s5-spr-hit var(--D) both}
+@keyframes s5-spr-hit{0%{transform:rotate(-6deg)}12%,14%{transform:rotate(-34deg)}19%,100%{transform:rotate(10.1deg)}}
+.sc[data-s=hit] .s5-fly{transform:translateX(70.6px);opacity:0;animation:s5-fly-hit var(--D) both}
+@keyframes s5-fly-hit{0%,19%{transform:translateX(0);opacity:1}42%{transform:translateX(70.6px);opacity:1}42.5%,100%{transform:translateX(70.6px);opacity:0}}
+.sc[data-s=hit] .s5-mam{transform:translate(0,-44px) scale(1,-1) translate(0,44px);animation:s5-mam-hit var(--D) both}
+@keyframes s5-mam-hit{0%,42%{transform:translate(0,-44px) scale(1,1) translate(0,44px)}44%{transform:translate(-3px,-44px) scale(1,1.04) translate(0,44px)}48%{transform:translate(0,-44px) scale(1,1.05) translate(0,44px)}51%{transform:translate(0,-44px) scale(1,0) translate(0,44px)}57%{transform:translate(0,-44px) scale(1,-1.1) translate(0,44px)}60%{transform:translate(0,-44px) scale(1,-.95) translate(0,44px)}62%,100%{transform:translate(0,-44px) scale(1,-1) translate(0,44px)}}
+.sc[data-s=hit] .s5-mamin{transform:translate(0,-44px) scale(0) translate(0,44px);animation:s5-mamin-hit var(--D) both}
+@keyframes s5-mamin-hit{0%,64%{transform:translate(0,-44px) scale(1) translate(0,44px)}74%,100%{transform:translate(0,-44px) scale(0) translate(0,44px)}}
+.sc[data-s=hit] .s5-puff{animation:s5-puff var(--D) both}
+@keyframes s5-puff{0%,55%{opacity:0;transform:scale(.3)}60%{opacity:1;transform:scale(1)}78%,100%{opacity:0;transform:scale(1.35) translateY(-6px)}}
+.sc[data-s=hit] .s5-bu .s5-st{animation:s5-burst var(--D) both}
+@keyframes s5-burst{0%,56.0%{opacity:0;transform:translate(0,0) scale(.2)}58.0%{opacity:1;transform:translate(calc(var(--dx)*.3),calc(var(--dy)*.3)) scale(1)}74.0%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1)}}
+.sc[data-s=hit] .s5-tk{opacity:1;transform:rotate(-6deg);animation:s5-tk-hit var(--D) both}
+@keyframes s5-tk-hit{0%,68%{opacity:0;transform:rotate(-30deg) scale(0)}76%{opacity:1;transform:rotate(0) scale(1.25)}84%,100%{opacity:1;transform:rotate(-6deg) scale(1)}}
+.sc[data-s=hit] .s5-mound{opacity:1;animation:s5-mound var(--D) both}
+@keyframes s5-mound{0%,70%{opacity:0;transform:scale(.4)}80%,100%{opacity:1;transform:scale(1)}}
+.sc[data-s=hit] .s5-tw{opacity:1;animation:s5-tw-in var(--D) both}
+@keyframes s5-tw-in{0%,84%{opacity:0}94%,100%{opacity:1}}
+.sc[data-s=hit] .s5-trunk,.sc[data-s=hit] .s5-head{animation:none}
+
+/* miss */
+.sc[data-s=miss] .s5-dwrap{transform:translate(-190px,0) rotate(-10deg);animation:s5-dw-miss var(--D) both}
+@keyframes s5-dw-miss{0%{transform:rotate(0) translate(0,0)}10%,14%{transform:rotate(-7deg) translate(0,0)}19%{transform:rotate(6deg) translate(0,0)}24%,44%{transform:rotate(0) translate(0,0)}48%{transform:rotate(-12deg) translate(-12px,-5px)}54%{transform:rotate(-12deg) translate(-40px,0)}60%{transform:rotate(-12deg) translate(-70px,-5px)}66%{transform:rotate(-12deg) translate(-100px,0)}72%{transform:rotate(-12deg) translate(-130px,-5px)}78%{transform:rotate(-12deg) translate(-160px,0)}88%,100%{transform:rotate(-10deg) translate(-190px,0)}}
+.sc[data-s=miss] .s5-spr{transform:rotate(14.9deg);animation:s5-spr-miss var(--D) both}
+@keyframes s5-spr-miss{0%{transform:rotate(-6deg)}12%,14%{transform:rotate(-34deg)}19%,100%{transform:rotate(14.9deg)}}
+.sc[data-s=miss] .s5-fly{transform:translateX(31px);animation:s5-fly-miss var(--D) both}
+@keyframes s5-fly-miss{0%,19%{transform:translateX(0)}34%,100%{transform:translateX(31px)}}
+.sc[data-s=miss] .s5-trunk{transform:rotate(-2deg);animation:s5-trunk-miss var(--D) both}
+@keyframes s5-trunk-miss{0%,22%{transform:rotate(-4deg)}34%,41%{transform:rotate(84deg)}42%{transform:rotate(90deg)}48%{transform:rotate(60deg)}58%,100%{transform:rotate(-2deg)}}
+.sc[data-s=miss] .s5-sp1{transform:translate(-10px,46px) rotate(-80deg);animation:s5-sp1-miss var(--D) both}
+@keyframes s5-sp1-miss{0%,40%{transform:translate(0,0) rotate(0)}41%{transform:translate(2px,-3px) rotate(6deg)}56%,100%{transform:translate(-10px,46px) rotate(-80deg)}}
+.sc[data-s=miss] .s5-sp2{transform:translate(14px,52px) rotate(70deg);animation:s5-sp2-miss var(--D) both}
+@keyframes s5-sp2-miss{0%,40%{transform:translate(0,0) rotate(0)}41%{transform:translate(-2px,-4px) rotate(-8deg)}58%,100%{transform:translate(14px,52px) rotate(70deg)}}
+.sc[data-s=miss] .s5-head{animation:s5-chew .42s ease-in-out infinite alternate}
+.sc[data-s=hit] .s5-tagm{opacity:0;animation:s5-tagm var(--D) both}
+@keyframes s5-tagm{0%,43%{opacity:1}48%,100%{opacity:0}}
+
+
+</style>
+</head>
+<body id="top">
+<svg style="display:none" aria-hidden="true"><symbol id="ball" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="18" ry="28" fill="currentColor"/><path d="M18 16q1-3 4-3t4 3q-1 2-4 2t-4-2M20 26q1-3 4-3t4 3q-1 2-4 2t-4-2M18 36q1-3 4-3t4 3q-1 2-4 2t-4-2" fill="white" opacity="0.9"/></symbol>
+<symbol id="tkt" viewBox="0 0 52 26"><path d="M3 2H49V9a4 4 0 0 0 0 8V24H3V17a4 4 0 0 0 0-8Z" fill="#FFC629" stroke="#2a1f16" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 5H46V8.4a6.2 6.2 0 0 0 0 9.2V21H6V17.6a6.2 6.2 0 0 0 0-9.2Z" fill="none" stroke="#B9821A" stroke-width=".9" stroke-dasharray="2 1.4"/><text x="26" y="13.2" text-anchor="middle" font-family="Staatliches,Impact,sans-serif" font-size="9.6" fill="#14211B" letter-spacing=".4">PLAYOFF</text><text x="26" y="20" text-anchor="middle" font-family="Staatliches,Impact,sans-serif" font-size="7" fill="#14211B" letter-spacing="1">TICKET</text></symbol>
+<symbol id="star" viewBox="-6 -6 12 12"><path d="M0-5.5L1.6-1.7 5.6-1.4 2.6 1.2 3.5 5.2 0 3-3.5 5.2-2.6 1.2-5.6-1.4-1.6-1.7Z" fill="#FFE066" stroke="#2a1f16" stroke-width="1" stroke-linejoin="round"/></symbol></svg>
+<div class="hero">
+<div class="wrap">
+<div class="hero-goalpost">
+<svg aria-hidden="true" viewBox="0 0 80 140">
+<line x1="40" y1="140" x2="40" y2="10" stroke="currentColor" stroke-width="3" fill="none"/>
+<line x1="2" y1="140" x2="78" y2="140" stroke="currentColor" stroke-width="3" fill="none"/>
+<line x1="40" y1="10" x2="40" y2="2" stroke="currentColor" stroke-width="2" fill="none"/>
+</svg>
+</div>
+<p class="hero-meta">Dont tell your motha · After Week 13 · 2026 Season · 10-Team PPR</p>
+<h1>IN THE HUNT</h1>
+<p class="hero-intro paragraph">One regular-season week left, two playoff places still open, and five hunters after them. Jack, Gorvel, Tom and Dano are already mounted on the wall, and Ian's season is closed. Everyone else gets a hunt to match their odds: a game drive for the team that has all but bagged it, and a mammoth and a pointed stick for the team that needs a miracle.</p>
+<div class="hero-run">
+<button type="button" class="run-btn" id="hero-run" data-run="hero"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="3" fill="currentColor"/><path d="M16 1v7M16 24v7M1 16h7M24 16h7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>RUN WEEK 14</button>
+<p class="run-note">Each press plays one random Week 14 from the same model as the odds, right here in your browser. It's a toy, not a prediction: press it enough times and the tally settles on the odds.</p>
+</div>
+</div>
+</div>
+<div class="endzone-hatch" aria-hidden="true">
+<div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div>
+</div>
+<nav class="nav" aria-label="Sections">
+<div class="wrap">
+<ul class="nav-list">
+<li><a href="#trophy" class="nav-link">Trophy Room</a></li>
+<li><a href="#hunters" class="nav-link">The Hunters</a></li>
+<li id="nav-run" hidden><a href="#this-run" class="nav-link">This Run</a></li>
+<li><a href="#how" class="nav-link">How It's Scored</a></li>
+</ul>
+</div>
+</nav>
+<main>
+<section id="trophy" class="sec wrap">
+<h2 class="sec-head"><svg class="ball-marker" aria-hidden="true" viewBox="0 0 48 48"><use href="#ball"></use></svg>THE TROPHY ROOM</h2>
+<div class="tr-list"><div class="tr-row"><svg class="tr-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="6" fill="#7a4d24" stroke="#2a1f16" stroke-width="2"/><rect x="7" y="7" width="34" height="34" rx="3" fill="#a8743a"/><path d="M16 13h16v7a8 8 0 0 1-16 0z" fill="#FFC629" stroke="#2a1f16" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 15h-4.5a4.5 4.5 0 0 0 5 6.5M32 15h4.5a4.5 4.5 0 0 1-5 6.5" fill="none" stroke="#2a1f16" stroke-width="1.8" stroke-linecap="round"/><rect x="22" y="28" width="4" height="5" fill="#FFC629" stroke="#2a1f16" stroke-width="1.5"/><rect x="16" y="33" width="16" height="5" rx="1.2" fill="#FFC629" stroke="#2a1f16" stroke-width="1.6"/><path d="M24 14.5l1.6 3.3 3.6.5-2.6 2.5.6 3.5-3.2-1.7-3.2 1.7.6-3.5-2.6-2.5 3.6-.5z" fill="#fff6c8" stroke="#2a1f16" stroke-width="1" stroke-linejoin="round"/></svg><div><h3 class="tr-title">GORVEL · 11-2 · BYE CLINCHED</h3><p class="tr-text">Beat Jack in Week 14 and the 1 seed is Gorvel's.</p></div></div><div class="tr-row"><svg class="tr-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="6" fill="#7a4d24" stroke="#2a1f16" stroke-width="2"/><rect x="7" y="7" width="34" height="34" rx="3" fill="#a8743a"/><path d="M16 13h16v7a8 8 0 0 1-16 0z" fill="#FFC629" stroke="#2a1f16" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 15h-4.5a4.5 4.5 0 0 0 5 6.5M32 15h4.5a4.5 4.5 0 0 1-5 6.5" fill="none" stroke="#2a1f16" stroke-width="1.8" stroke-linecap="round"/><rect x="22" y="28" width="4" height="5" fill="#FFC629" stroke="#2a1f16" stroke-width="1.5"/><rect x="16" y="33" width="16" height="5" rx="1.2" fill="#FFC629" stroke="#2a1f16" stroke-width="1.6"/><path d="M24 14.5l1.6 3.3 3.6.5-2.6 2.5.6 3.5-3.2-1.7-3.2 1.7.6-3.5-2.6-2.5 3.6-.5z" fill="#fff6c8" stroke="#2a1f16" stroke-width="1" stroke-linejoin="round"/></svg><div><h3 class="tr-title">JACK · 10-3 · BYE CLINCHED</h3><p class="tr-text">Beat Gorvel by more than 0.14 and the 1 seed is Jack's. After 13 weeks they are 0.14 points apart: Gorvel 1837.46, Jack 1837.32.</p></div></div><div class="tr-row"><svg class="tr-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="6" fill="#7a4d24" stroke="#2a1f16" stroke-width="2"/><rect x="7" y="7" width="34" height="34" rx="3" fill="#a8743a"/><path d="M16 13h16v7a8 8 0 0 1-16 0z" fill="#D9DEE3" stroke="#2a1f16" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 15h-4.5a4.5 4.5 0 0 0 5 6.5M32 15h4.5a4.5 4.5 0 0 1-5 6.5" fill="none" stroke="#2a1f16" stroke-width="1.8" stroke-linecap="round"/><rect x="22" y="28" width="4" height="5" fill="#D9DEE3" stroke="#2a1f16" stroke-width="1.5"/><rect x="16" y="33" width="16" height="5" rx="1.2" fill="#D9DEE3" stroke="#2a1f16" stroke-width="1.6"/></svg><div><h3 class="tr-title">TOM · 8-5 · IN</h3><p class="tr-text">Tom is the 3 seed in 85.6% of the simulations. Dano gets it by beating Hegs on a day Tom loses to Conor, or by matching Tom's result and outscoring Tom by more than 193.68.</p></div></div><div class="tr-row"><svg class="tr-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="6" fill="#7a4d24" stroke="#2a1f16" stroke-width="2"/><rect x="7" y="7" width="34" height="34" rx="3" fill="#a8743a"/><path d="M16 13h16v7a8 8 0 0 1-16 0z" fill="#D9DEE3" stroke="#2a1f16" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 15h-4.5a4.5 4.5 0 0 0 5 6.5M32 15h4.5a4.5 4.5 0 0 1-5 6.5" fill="none" stroke="#2a1f16" stroke-width="1.8" stroke-linecap="round"/><rect x="22" y="28" width="4" height="5" fill="#D9DEE3" stroke="#2a1f16" stroke-width="1.5"/><rect x="16" y="33" width="16" height="5" rx="1.2" fill="#D9DEE3" stroke="#2a1f16" stroke-width="1.6"/></svg><div><h3 class="tr-title">DANO · 8-5 · IN</h3><p class="tr-text">In, with the ninth-most points in the league (1433.42) and an all-play record of 38-79.</p></div></div></div><h3 class="tr-sub">OUT OF SEASON</h3><div class="tr-list"><div class="tr-row"><svg class="tr-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 3l4 9M34 3l-4 9" stroke="#2a1f16" stroke-width="2" stroke-linecap="round"/><rect x="3" y="11" width="42" height="28" rx="4" fill="#B3261E" stroke="#2a1f16" stroke-width="2"/><rect x="6.5" y="14.5" width="35" height="21" rx="2" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 2"/><text x="24" y="30.5" text-anchor="middle" font-family="Staatliches,Impact,sans-serif" font-size="13" fill="#fff" letter-spacing=".5">CLOSED</text></svg><div><h3 class="tr-title out">IAN · 2-11 · OUT</h3><p class="tr-text">Eliminated, and last place is clinched: with one week left, nobody can finish below Ian.</p></div></div></div>
+</section>
+<section id="hunters" class="sec wrap">
+<h2 class="sec-head"><svg class="ball-marker" aria-hidden="true" viewBox="0 0 48 48"><use href="#ball"></use></svg>THE HUNTERS</h2>
+<div class="hunt-grid">
+<article class="hcard sc" id="card-hegs" data-nick="Hegs" data-s="idle">
+<p class="kick">THE SAFARI</p>
+<h3 class="hl">SAFARI, SO GOOD</h3>
+<div class="scene">
+<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="The Safari: a golden savanna at sunset. A lion sleeps under an acacia tree, wearing a 5 SEED tag on its tail. A green safari jeep with HEGS on the door idles nearby, its passenger in a pith helmet scanning with binoculars.">
+<defs><linearGradient id="s1sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee8a3a"/><stop offset=".55" stop-color="#ffc766"/><stop offset="1" stop-color="#ffe9a6"/></linearGradient></defs>
+<rect width="320" height="124" fill="url(#s1sky)"/>
+<circle cx="238" cy="106" r="36" fill="#fff0b0" opacity=".4"/>
+<circle cx="238" cy="106" r="23" fill="#fff7d0"/>
+<path d="M0 118Q40 102 92 113T172 109T250 113T320 107V126H0Z" fill="#d68a3c"/>
+<!-- distant giraffe -->
+<g transform="translate(290,119)" fill="#9b6224" stroke="#2a1f16" stroke-width="1" stroke-linejoin="round"><path d="M-9-4Q-9-11-1-11H7Q12-11 12-5V-3H-9Z"/><path d="M7-10L13-30 17-29 12-9Z"/><ellipse cx="17" cy="-31" rx="4.6" ry="2.7" transform="rotate(-20 17 -31)"/><path d="M-7-3V6M-3-3V6M6-3V6M10-3V6" stroke-width="1.6"/><path d="M-9-8Q-13-6-12-1" fill="none"/></g>
+<rect y="122" width="320" height="58" fill="#dca64a"/>
+<rect y="150" width="320" height="30" fill="#c98e36"/>
+<g stroke="#b57a28" stroke-width="1.2" stroke-linecap="round" fill="none"><path d="M20 160l2-5M24 160l-1-5M120 168l2-5M124 168l-1-5M150 158l2-5M300 166l2-5M304 166l-1-5M12 172l2-5M232 170l2-5"/></g>
+<g class="s1-shim" fill="none" stroke="#fff" stroke-width="1.2" opacity=".5"><path d="M-20 123q10-3 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0"/><path d="M-30 129q10 3 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0" opacity=".6"/></g>
+<!-- acacia -->
+<ellipse cx="62" cy="142" rx="44" ry="5" fill="#2a1f16" opacity=".18"/>
+<path class="o" fill="#6b4423" d="M59 140C59 124 56 112 51 98L58 96C62 108 66 122 69 140Z"/>
+<path class="ol" d="M57 100L36 93M62 97L88 91"/>
+<ellipse class="o" cx="38" cy="92" rx="25" ry="7" fill="#5d7824"/>
+<ellipse class="o" cx="90" cy="91" rx="24" ry="7" fill="#5d7824"/>
+<ellipse class="o" cx="62" cy="86" rx="38" ry="10" fill="#6f8a2e"/>
+<ellipse cx="62" cy="82" rx="26" ry="4" fill="#8aa83c"/>
+<!-- jeep: back layer (seats, guide, Hegs) -->
+<g class="s1-jb">
+<path class="ol" stroke-width="2.2" d="M182 126V102H238V126"/>
+<rect class="o" x="180" y="108" width="6" height="20" fill="#7a5230"/><rect class="o" x="180" y="123" width="26" height="6" fill="#8e6238"/>
+<rect class="o" x="224" y="112" width="5" height="16" fill="#7a5230"/><rect class="o" x="222" y="123" width="20" height="6" fill="#8e6238"/>
+<g><rect class="o" x="234" y="116" width="8" height="12" fill="#6a8f4a"/><circle class="o" cx="238" cy="111" r="4.6" fill="#e9b88a"/><ellipse class="o" cx="238" cy="107.4" rx="8.5" ry="2.1" fill="#b99a5b"/><path class="o" d="M233 107.4Q233 101 238 101Q243 101 243 107.4Z" fill="#c9ab6a"/></g>
+<path class="ol" d="M246 124L248 116" stroke-width="2"/>
+</g>
+<!-- lion -->
+<g transform="translate(60,134)"><g class="s1-lion">
+<g class="s1-tailg" transform="translate(-27,-13)"><path class="ol" d="M8 15C0 14-1 7 0 0" stroke-width="1.6" transform="translate(0,0)"/><circle class="o" r="3.2" fill="#a8591d"/>
+<g class="s1-tag"><path class="ol" d="M0 -3L-1 -9" stroke-width="1"/><g transform="rotate(-10 0 -9)"><rect class="o" x="-17" y="-22" width="34" height="13" rx="2" fill="#fffbe6"/><text x="0" y="-12" font-size="11.5" fill="#14211B">5 SEED</text></g></g></g>
+<g class="s1-breath">
+<ellipse class="o" cx="0" cy="0" rx="20" ry="9" fill="#e2a343"/><ellipse class="o" cx="-10" cy="6" rx="8" ry="4.5" fill="#d6962f"/>
+</g>
+<ellipse class="o" cx="14" cy="8" rx="8" ry="3.3" fill="#efbd62"/>
+<g class="s1-head" transform="translate(22,-3)">
+<circle class="o" r="12.5" fill="#a8591d"/><circle class="o" cx="-6" cy="-10" r="3" fill="#a8591d"/><circle class="o" cx="8" cy="-10" r="3" fill="#a8591d"/>
+<circle class="o" cx="1.5" cy="1" r="8.4" fill="#efbd62"/>
+<ellipse class="o" cx="2" cy="5.5" rx="5" ry="3.4" fill="#f8dc98"/>
+<path class="o" d="M-0.6 2.6h5.2l-2.6 3z" fill="#4a2a1a"/>
+<g class="s1-eyec"><path class="ol" d="M-4.5 -2.2q2.2 2.2 4.4 0M3.6 -2.2q2.2 2.2 4.4 0"/></g>
+<g class="s1-eyeo"><circle class="o" cx="-2.3" cy="-2" r="2.3" fill="#fff"/><circle class="o" cx="5.8" cy="-2" r="2.3" fill="#fff"/><circle cx="-1.7" cy="-2" r="1" fill="#2a1f16"/><circle cx="6.4" cy="-2" r="1" fill="#2a1f16"/></g>
+<ellipse class="s1-mouth o" cx="2" cy="8.4" rx="3.6" ry="3" fill="#8b2a2a"/>
+</g>
+<g class="s1-z" fill="#fff" stroke="#2a1f16" stroke-width=".7"><text class="s1-z1" x="44" y="-14" font-size="10">z</text><text class="s1-z2" x="50" y="-24" font-size="13">Z</text><text class="s1-z3" x="58" y="-36" font-size="16">Z</text></g>
+</g></g>
+<!-- jeep: front layer -->
+<g class="s1-jf">
+<path class="o" fill="#3f8a52" d="M176 127H244L248 121H268Q274 121 274 127V141Q274 145 270 145H180Q176 145 176 141Z"/>
+<rect x="214" y="130" width="26" height="14" rx="2" fill="none" stroke="#25562f" stroke-width="1.3"/>
+<text x="227" y="141" font-size="12.5" fill="#fff" stroke="#14211B" stroke-width=".6" paint-order="stroke">HEGS</text>
+<path d="M244 127L250 108L252.5 108L248 127Z" fill="#bfe3ee" stroke="#2a1f16" stroke-width="1.2" stroke-linejoin="round"/>
+<circle class="o" cx="272" cy="130" r="3" fill="#ffe27a"/><rect class="o" x="270" y="139" width="7" height="4" rx="1" fill="#9aa09a"/>
+<circle cx="194" cy="146" r="12" fill="#1f2a24"/><circle cx="256" cy="146" r="12" fill="#1f2a24"/>
+<g transform="translate(194,147)"><g class="s1-wh"><circle class="o" r="10" fill="#2b2b2b"/><circle r="4.5" fill="#c4cbcc" stroke="#2a1f16" stroke-width="1"/><path d="M-4.5 0H4.5M0-4.5V4.5" stroke="#2a1f16" stroke-width="1.2"/></g></g>
+<g transform="translate(256,147)"><g class="s1-wh"><circle class="o" r="10" fill="#2b2b2b"/><circle r="4.5" fill="#c4cbcc" stroke="#2a1f16" stroke-width="1"/><path d="M-4.5 0H4.5M0-4.5V4.5" stroke="#2a1f16" stroke-width="1.2"/></g></g>
+</g>
+<!-- Hegs, in the jeep, in front of the lion -->
+<g class="s1-jb2">
+<rect class="o" x="207" y="101" width="12" height="27" fill="#d2b068"/><rect x="209" y="108" width="4" height="4" fill="none" stroke="#2a1f16" stroke-width=".9"/>
+<circle class="o" cx="213" cy="93" r="5.6" fill="#f0c39a"/>
+<ellipse class="o" cx="213" cy="90.5" rx="10.5" ry="2.5" fill="#e0d09a"/><path class="o" d="M205.4 90.5Q205.4 80.4 213 80.4Q220.6 80.4 220.6 90.5Z" fill="#efe3b8"/>
+<g class="s1-bino"><path class="ol" stroke="#d2b068" stroke-width="4.2" d="M217 105L223 97"/><rect class="o" x="220" y="92.5" width="4.6" height="7" rx="1" fill="#33383a"/><rect class="o" x="225.8" y="92.5" width="4.6" height="7" rx="1" fill="#33383a"/><circle cx="222.3" cy="92.5" r="1.6" fill="#8fd0e8" stroke="#2a1f16" stroke-width=".7"/><circle cx="228.1" cy="92.5" r="1.6" fill="#8fd0e8" stroke="#2a1f16" stroke-width=".7"/></g>
+</g>
+<!-- dust, bubble, burst, ticket -->
+<g class="s1-dust" fill="#f3d9a0" stroke="#2a1f16" stroke-width="1"><circle class="s1-d1" cx="172" cy="142" r="7"/><circle class="s1-d2" cx="164" cy="146" r="9"/><circle class="s1-d3" cx="156" cy="142" r="6"/></g>
+<g class="s1-roar" transform="translate(92,92)"><g class="s1-roarin"><path class="o" fill="#FFE066" d="M0-17L5-10 13-14 11-5 20-2 12 3 16 11 7 9 3 18-2 10-10 15-9 6-18 2-10-3-14-11-5-9Z"/><text y="4" font-size="13" fill="#B3261E">ROAR!</text></g></g>
+<g transform="translate(206,86)"><g class="s1-bu"><g class="s1-st" style="--dx:-30px;--dy:-14px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:30px;--dy:-18px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:-14px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:16px;--dy:-38px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:-38px;--dy:6px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:40px;--dy:4px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g></g></g>
+<g transform="translate(206,62)"><g class="tk s1-tk"><use href="#tkt" x="-26" y="-13" width="52" height="26"/></g></g>
+<g class="s1-tw"><use href="#star" x="168" y="52" width="9" height="9"/><use href="#star" x="240" y="48" width="8" height="8"/><use href="#star" x="236" y="80" width="7" height="7"/></g>
+</svg>
+
+<div class="ov" aria-hidden="true"></div>
+</div>
+<p class="mgr">Hegs <span>· TheHegs · 6-7 · 1681.14 PF</span></p>
+<div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:100.00%"></span></span><span class="gl-val">>99.9%</span></div>
+<p class="gl-sub">Week 14 v Dano: win in, lose &gt;99.9% · After Week 12: 97.7%</p>
+<h4 class="lab">WHAT IT TAKES</h4>
+<p class="txt">Beat Dano and the 5 seed is Hegs's. Lose, and Hegs is still in unless two chasers finish 6-8 with more points: they start 108.42 (Jake), 116.74 (Conor), 143.08 (Scody) and 159.72 (Dara) behind. Hegs made it in all 100,000 simulations.</p>
+<h4 class="lab">LAST WEEK</h4>
+<p class="txt">Lost to Tom 88.06 to 81.52. All six players on Hegs's bench scored 0.00 between them, so there was nobody to blame and nobody to call. The guide is doing the driving; Hegs just has to stay in the Land Rover.</p>
+<div class="stamp" aria-hidden="true"></div>
+</article>
+<article class="hcard sc" id="card-jake" data-nick="Jake" data-s="idle">
+<p class="kick">THE BOWHUNTER</p>
+<h3 class="hl">THE BUCK STOPS HERE</h3>
+<div class="scene">
+<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="The Bowhunter: a misty dawn in an American forest. A hunter in camo and an orange JAKE cap stands in a tree stand with a compound bow, and a buck with a 6 SEED tag on its antlers grazes in the clearing. A second, empty tree stand across the clearing flies a SCODY flag.">
+<defs><linearGradient id="s2sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c8e2"/><stop offset=".6" stop-color="#f3d9cb"/><stop offset="1" stop-color="#fbe6cf"/></linearGradient><linearGradient id="s2gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9bd76"/><stop offset="1" stop-color="#7d9852"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#s2sky)"/>
+<circle cx="196" cy="66" r="19" fill="#fff4dc" opacity=".95"/>
+<path fill="#8fa2b9" d="M2 88L10 60L18 88ZM0 105L10 77L20 105ZM-2 122L10 94L22 122ZM8.5 122V115H11.5V122ZM32 83L40 52L48 83ZM30 103L40 71L50 103ZM28 122L40 91L52 122ZM38.5 122V114H41.5V122ZM64 90L72 64L80 90ZM62 106L72 80L82 106ZM60 122L72 96L84 122ZM70.5 122V115H73.5V122ZM97 81L105 48L113 81ZM95 101L105 69L115 101ZM93 122L105 89L117 122ZM103.5 122V113H106.5V122ZM132 85L140 56L148 85ZM130 104L140 74L150 104ZM128 122L140 93L152 122ZM138.5 122V114H141.5V122ZM170 89L178 62L186 89ZM168 105L178 79L188 105ZM166 122L178 95L190 122ZM176.5 122V115H179.5V122ZM204 82L212 50L220 82ZM202 102L212 70L222 102ZM200 122L212 90L224 122ZM210.5 122V113H213.5V122ZM238 86L246 58L254 86ZM236 104L246 76L256 104ZM234 122L246 94L258 122ZM244.5 122V114H247.5V122ZM274 83L282 52L290 83ZM272 103L282 71L292 103ZM270 122L282 91L294 122ZM280.5 122V114H283.5V122ZM304 89L312 62L320 89ZM302 105L312 79L322 105ZM300 122L312 95L324 122ZM310.5 122V115H313.5V122Z"/>
+<rect y="104" width="320" height="22" fill="#c9d6e4" opacity=".55"/>
+<path fill="#6a8499" d="M-15 79L-4 42L7 79ZM-18 103L-4 65L10 103ZM-21 126L-4 89L13 126ZM-5.5 126V116H-2.5V126ZM41 84L52 50L63 84ZM38 105L52 71L66 105ZM35 126L52 92L69 126ZM50.5 126V117H53.5V126ZM107 77L118 38L129 77ZM104 102L118 62L132 102ZM101 126L118 87L135 126ZM116.5 126V115H119.5V126ZM157 86L168 54L179 86ZM154 106L168 74L182 106ZM151 126L168 94L185 126ZM166.5 126V117H169.5V126ZM221 82L232 46L243 82ZM218 104L232 68L246 104ZM215 126L232 90L249 126ZM230.5 126V116H233.5V126ZM289 83L300 48L311 83ZM286 104L300 70L314 104ZM283 126L300 91L317 126ZM298.5 126V117H301.5V126Z"/>
+<rect y="118" width="320" height="62" fill="url(#s2gr)"/>
+<path d="M0 118Q80 112 160 118T320 116V124H0Z" fill="#94ad66"/>
+<g class="s2-mist1"><ellipse cx="90" cy="112" rx="110" ry="8" fill="#fff" opacity=".42"/><ellipse cx="250" cy="120" rx="90" ry="6" fill="#fff" opacity=".35"/></g>
+<!-- SCODY's empty stand across the clearing -->
+<g>
+<path class="o" fill="#4e3820" d="M276 52H288V128H276Z"/>
+<path class="o" fill="#2f5b3c" d="M282 28L296 62H268ZM282 44L300 78H264Z"/>
+<rect class="o" x="258" y="84" width="48" height="5" fill="#9b7242"/>
+<path class="ol" d="M262 89L274 108M302 89L290 108M258 84V72M306 84V72M258 72H306"/>
+<path class="ol" d="M270 128L264 96M276 128L270 96M266 118H273M268 108H275"/>
+<path class="ol" stroke-width="1.6" d="M258 84V54"/>
+<g transform="translate(258,55)"><g class="s2-flag"><path class="o" fill="#2d5fa8" d="M0 0H-32V13H0Z"/><text x="-16" y="10.6" font-size="10.4" fill="#fff">SCODY</text></g></g>
+</g>
+<!-- Jake's stand -->
+<path class="o" fill="#4e3820" d="M22 24H38V160H22Z"/>
+<path class="ol" stroke-width="1.2" d="M26 40L26 150M33 30L33 140" opacity=".5"/>
+<path class="o" fill="#2f5b3c" d="M30 0L52 34H8ZM30 16L58 56H2Z"/>
+<rect class="o" x="12" y="96" width="68" height="6" fill="#9b7242"/>
+<path class="ol" d="M26 124L14 102M34 124L46 102M14 96V82M78 96V84M14 82H46"/>
+<path class="ol" d="M12 100L4 154M20 102L12 154M5 118H18M7 134H15"/>
+<!-- buck -->
+<g transform="translate(206,136) scale(1.25)"><g class="s2-buck"><g class="s2-buckflip">
+<path class="ol" stroke-width="2.2" d="M-9 8V22M-3 8V22M7 8V22M13 8V22" stroke="#7a4a22"/>
+<g class="s2-tail" transform="translate(-17,-5)"><path class="o" fill="#fff" d="M0 3Q-6-2-8 5Q-4 7 0 3Z"/></g>
+<ellipse class="o" cx="0" cy="0" rx="18" ry="9" fill="#a56a35"/><ellipse cx="0" cy="5" rx="13" ry="3.4" fill="#d4a56e"/>
+<g transform="translate(13,-3)"><g class="s2-head">
+<path class="o" fill="#a56a35" d="M-3-5L13-4L13 4L-3 7Z"/>
+<ellipse class="o" cx="19" cy="0" rx="8.5" ry="4.8" fill="#b57a40"/><circle cx="26.6" cy="1" r="1.7" fill="#2a1f16"/>
+<ellipse class="o" cx="13.5" cy="-5" rx="2.2" ry="4.2" fill="#a56a35" transform="rotate(-24 13.5 -5)"/>
+<circle class="o" cx="20.5" cy="-1.8" r="1.9" fill="#fff"/><circle class="s2-pupil" cx="21.2" cy="-1.8" r=".95" fill="#2a1f16"/>
+<path class="ol" stroke-width="3.6" stroke="#2a1f16" d="M16-5L14-17M14-12L8-17M15.5-9L21-13M17.5-5L22-16M20-12L26-14"/>
+<path fill="none" stroke="#efe0b4" stroke-width="1.6" stroke-linecap="round" d="M16-5L14-17M14-12L8-17M15.5-9L21-13M17.5-5L22-16M20-12L26-14"/>
+<g transform="translate(8,-17)"><g class="s2-tagc"><path class="ol" stroke-width="1" d="M0 0V3"/><rect class="o" x="-17" y="3" width="34" height="13" rx="2" fill="#fffbe6"/><text x="0" y="13.4" font-size="11.5" fill="#14211B">6 SEED</text></g></g>
+</g></g>
+</g></g></g>
+<!-- arrow stuck in the tree (miss) and bow assembly -->
+<g transform="translate(60,64)"><g class="s2-aim">
+<g class="s2-dtube"><path class="ol" stroke="#5d6b38" stroke-width="5" d="M0 0L14 2" vector-effect="non-scaling-stroke"/></g>
+<g transform="translate(14,2)"><g class="s2-str"><path class="ol" stroke-width="1.3" vector-effect="non-scaling-stroke" d="M0-24L-16 0L0 24"/></g></g>
+<g class="s2-hand"><circle class="o" cx="14" cy="2" r="3.2" fill="#e9b88a"/></g>
+<g transform="translate(44,2)"><g class="s2-fly"><g class="s2-quiv"><path class="o" stroke-width="1.1" fill="#cfd5d9" d="M0 0L-5-2.6V2.6Z"/><path class="ol" stroke-width="1.5" d="M-5 0H-30"/><path class="o" stroke-width=".9" fill="#ff7a1a" d="M-24 0L-30-3.4H-27L-20 0L-27 3.4H-30Z"/></g></g></g>
+<path class="o" stroke-width="2" fill="none" d="M14-22Q38 2 14 26" stroke="#2b2f33"/>
+<rect class="o" x="21" y="-6" width="5" height="16" rx="2" fill="#3a3f44"/>
+<circle class="o" cx="14" cy="-22" r="2.6" fill="#555b61"/><circle class="o" cx="14" cy="26" r="2.6" fill="#555b61"/>
+<path class="ol" stroke="#5d6b38" stroke-width="5" d="M2 0L22 2"/>
+<circle class="o" cx="23" cy="3" r="3.1" fill="#e9b88a"/>
+</g></g>
+<!-- Jake -->
+<g class="s2-jake">
+<rect class="o" x="51" y="80" width="6" height="16" fill="#5d6b38"/><rect class="o" x="58.5" y="80" width="6" height="16" fill="#5d6b38"/>
+<rect class="o" x="50" y="94" width="8.5" height="3.5" rx="1" fill="#3a2a1c"/><rect class="o" x="58" y="94" width="8.5" height="3.5" rx="1" fill="#3a2a1c"/>
+<path class="o" fill="#5d6b38" d="M49 59Q56 55 64 59L66 82H47Z"/>
+<g fill="#3f4a25"><ellipse cx="53" cy="66" rx="3.2" ry="2.2"/><ellipse cx="60" cy="73" rx="3.6" ry="2.4"/><ellipse cx="52" cy="77" rx="2.6" ry="2"/></g><g fill="#8a9a52"><ellipse cx="58" cy="64" rx="2.4" ry="1.8"/><ellipse cx="54" cy="72" rx="2.2" ry="1.7"/></g>
+<circle class="o" cx="56" cy="51" r="6.2" fill="#e9b88a"/>
+<path class="o" fill="#ff7a1a" d="M48.6 49Q48.6 38.6 56 38.6Q63.4 38.6 63.4 49Z"/><path class="o" fill="#e8660a" d="M62 49Q69 48.6 70 50.6Q64 51.4 62 49Z"/>
+<text x="56" y="47.2" font-size="8.2" fill="#fff" stroke="#8a3a00" stroke-width=".5" paint-order="stroke">JAKE</text>
+</g>
+<!-- mist, dust, bursts -->
+<g class="s2-mist2"><ellipse cx="200" cy="140" rx="120" ry="7" fill="#fff" opacity=".28"/></g>
+<g transform="translate(190,128)"><g class="s2-bu"><g class="s2-st" style="--dx:-30px;--dy:-14px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s2-st" style="--dx:28px;--dy:-18px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s2-st" style="--dx:-12px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s2-st" style="--dx:18px;--dy:-36px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s2-st" style="--dx:-38px;--dy:6px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s2-st" style="--dx:40px;--dy:4px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g></g></g>
+<g transform="translate(206,116)"><g class="tk s2-tk"><use href="#tkt" x="-26" y="-13" width="52" height="26"/></g></g>
+<g class="s2-tw"><use href="#star" x="160" y="96" width="9" height="9"/><use href="#star" x="236" y="92" width="8" height="8"/><use href="#star" x="232" y="132" width="7" height="7"/></g>
+<g class="s2-leaf"><path class="o" fill="#d98a2b" d="M0 0Q4-5 8 0Q4 5 0 0Z"/></g>
+</svg>
+
+<div class="ov" aria-hidden="true"></div>
+</div>
+<p class="mgr">Jake <span>· X Gon’ Gibbs It To Ya · 5-8 · 1572.72 PF</span></p>
+<div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:42.68%"></span></span><span class="gl-val">42.7%</span></div>
+<p class="gl-sub">Week 14 v Scody: win 80.9%, lose out · After Week 12: 21.1%</p>
+<h4 class="lab">WHAT IT TAKES</h4>
+<p class="txt">Beat Scody. Then Jake is in unless Conor beats Tom and outscores Jake by more than 8.32, or Dara beats Ian and outscores Jake by more than 51.30.</p>
+<h4 class="lab">LAST WEEK</h4>
+<p class="txt">Lost to Jack 158.98 to 128.62, and Ja'Marr Chase, traded away by Jake in Week 5, scored 30.20 of Jack's points. Jake set the best possible lineup (0.00 left on the bench) and still lost by 30.36. Now Jake is up a tree at dawn, bow drawn, with Scody in the next tree over.</p>
+<div class="stamp" aria-hidden="true"></div>
+</article>
+<article class="hcard sc" id="card-conor" data-nick="Conor" data-s="idle">
+<p class="kick">THE DUCK HUNT</p>
+<h3 class="hl">WHAT THE DUCK</h3>
+<div class="scene">
+<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="The Duck Hunt: an autumn marsh. A hunter in waders and a CONOR cap stands by a wooden blind with a shotgun, a golden retriever sits beside the water, and decoys bob on the pond. A pickup truck on the far bank carries crates stencilled 37.10. A V of ducks crosses the sky, the lead duck wearing a 6 SEED tag.">
+<defs><linearGradient id="s3sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7d2da"/><stop offset="1" stop-color="#f6e4bf"/></linearGradient><linearGradient id="s3wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7aa9ad"/><stop offset="1" stop-color="#4d7c86"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#s3sky)"/>
+<ellipse cx="240" cy="30" rx="30" ry="7" fill="#fff" opacity=".6"/><ellipse cx="60" cy="22" rx="24" ry="6" fill="#fff" opacity=".5"/>
+<circle cx="-6" cy="85" r="12" fill="#e08a2e"/><circle cx="8" cy="85" r="13" fill="#a85a24"/><circle cx="21" cy="94" r="15" fill="#a85a24"/><circle cx="37" cy="91" r="15" fill="#c2462a"/><circle cx="56" cy="86" r="15" fill="#a85a24"/><circle cx="74" cy="92" r="16" fill="#c2462a"/><circle cx="88" cy="86" r="17" fill="#a85a24"/><circle cx="100" cy="93" r="16" fill="#c2462a"/><circle cx="112" cy="94" r="13" fill="#e8b43a"/><circle cx="131" cy="88" r="15" fill="#8f7a2e"/><circle cx="149" cy="85" r="14" fill="#a85a24"/><circle cx="163" cy="93" r="13" fill="#d9772b"/><circle cx="177" cy="91" r="14" fill="#e8b43a"/><circle cx="195" cy="84" r="17" fill="#e8b43a"/><circle cx="213" cy="88" r="15" fill="#e08a2e"/><circle cx="230" cy="85" r="15" fill="#a85a24"/><circle cx="245" cy="84" r="13" fill="#d9772b"/><circle cx="261" cy="84" r="15" fill="#8f7a2e"/><circle cx="275" cy="89" r="16" fill="#e08a2e"/><circle cx="288" cy="84" r="16" fill="#c2462a"/><circle cx="304" cy="93" r="13" fill="#d9772b"/><circle cx="323" cy="84" r="17" fill="#a85a24"/>
+<rect y="98" width="320" height="10" fill="#9b7a43"/>
+<rect y="106" width="320" height="74" fill="url(#s3wt)"/>
+<g class="s3-rip" fill="none" stroke="#fff" stroke-width="1.1" opacity=".55" stroke-linecap="round"><path d="M110 118q8-3 16 0M150 126q8-3 16 0M196 120q8-3 16 0"/><path d="M132 150q8-3 16 0M176 156q8-3 16 0" opacity=".7"/></g>
+<!-- far shore with truck -->
+<path class="o" fill="#a8864b" d="M186 180L192 136Q250 126 322 132V180Z"/>
+<g>
+<path class="o" fill="#b83a2a" d="M200 120H252V142H200Z"/>
+<path class="o" fill="#c4442f" d="M252 142V114H280L290 124H306Q314 124 314 130V142Z"/>
+<path class="o" fill="#cfe6ee" d="M256 117H278L286 125H256Z"/>
+<rect class="o" x="204" y="107" width="22" height="14" fill="#c9a46a"/><rect class="o" x="228" y="107" width="22" height="14" fill="#d3b074"/>
+<path class="ol" stroke-width="1" d="M204 114H226M228 114H250M215 107V121M239 107V121" opacity=".5"/>
+<text x="215" y="119" font-size="9.4" fill="#4a2f12">37.10</text><text x="239" y="119" font-size="9.4" fill="#4a2f12">37.10</text>
+<circle class="o" cx="219" cy="145" r="10" fill="#2b2b2b"/><circle cx="219" cy="145" r="4" fill="#bfc5c7"/><circle class="o" cx="289" cy="145" r="10" fill="#2b2b2b"/><circle cx="289" cy="145" r="4" fill="#bfc5c7"/>
+<rect class="o" x="310" y="134" width="6" height="4" rx="1" fill="#ffe27a"/>
+</g>
+<!-- near bank, blind, reeds -->
+<path class="o" fill="#9b7a43" d="M0 120H96Q118 122 128 138Q136 156 140 180H0Z"/>
+<path d="M0 148H110M0 164H120" stroke="#8a6b3b" stroke-width="2" opacity=".5"/>
+<g>
+<path class="o" fill="#7a5a34" d="M10 120V86H88V120Z"/>
+<path class="o" fill="#5d4426" d="M4 86L49 66 94 86Z"/>
+<path class="ol" stroke="#4a3a20" stroke-width="1" d="M22 86V120M34 86V120M46 86V120M58 86V120M70 86V120M80 86V120" opacity=".6"/>
+<rect class="o" x="28" y="92" width="44" height="28" fill="#2a2018"/>
+<g stroke="#2a1f16" stroke-width=".9"><path fill="#6f7a3a" d="M8 84l6-8 4 8 6-9 4 9 6-8 4 8 6-9 4 9 6-8 4 8 6-9 4 9 6-8 4 8V88H8Z"/></g>
+</g>
+<!-- reeds, back -->
+<g class="s3-reeds"><path class="ol" stroke="#6d7a2f" stroke-width="1.6" d="M104 124V92M110 126V84M116 124V96"/><g fill="#6b3f1e" stroke="#2a1f16" stroke-width=".9"><rect x="102" y="86" width="4" height="10" rx="2"/><rect x="108" y="78" width="4" height="10" rx="2"/><rect x="114" y="90" width="4" height="10" rx="2"/></g></g>
+<g transform="translate(150,132)"><g class="s3-dec" style="animation-delay:0s"><ellipse class="o" cx="0" cy="0" rx="8.6" ry="3.8" fill="#8a6338"/><circle class="o" cx="7.6" cy="-4" r="3.3" fill="#2f7a4a"/><path class="o" d="M10.4-4.2L14-3.4 10.6-2.6Z" fill="#f2b21c"/><path d="M-6 1H6" stroke="#5c4024" stroke-width="1"/></g><ellipse cx="0" cy="3.2" rx="11" ry="1.6" fill="#fff" opacity=".4"/></g><g transform="translate(176,142)"><g class="s3-dec" style="animation-delay:-0.7s"><ellipse class="o" cx="0" cy="0" rx="8.6" ry="3.8" fill="#8a6338"/><circle class="o" cx="7.6" cy="-4" r="3.3" fill="#2f7a4a"/><path class="o" d="M10.4-4.2L14-3.4 10.6-2.6Z" fill="#f2b21c"/><path d="M-6 1H6" stroke="#5c4024" stroke-width="1"/></g><ellipse cx="0" cy="3.2" rx="11" ry="1.6" fill="#fff" opacity=".4"/></g><g transform="translate(130,152)"><g class="s3-dec" style="animation-delay:-1.3s"><ellipse class="o" cx="0" cy="0" rx="8.6" ry="3.8" fill="#8a6338"/><circle class="o" cx="7.6" cy="-4" r="3.3" fill="#2f7a4a"/><path class="o" d="M10.4-4.2L14-3.4 10.6-2.6Z" fill="#f2b21c"/><path d="M-6 1H6" stroke="#5c4024" stroke-width="1"/></g><ellipse cx="0" cy="3.2" rx="11" ry="1.6" fill="#fff" opacity=".4"/></g>
+<!-- ducks -->
+<g transform="translate(-40,46)">
+<g class="s3-flock"><g transform="translate(-23,-13) scale(1.1)"><ellipse class="o" cx="0" cy="0" rx="8.4" ry="3.8" fill="#7a5632"/><circle class="o" cx="8.6" cy="-1.6" r="3.2" fill="#2f7a4a"/><path class="o" d="M11.4-1.8L15.5-0.8 11.6 0.2Z" fill="#f2b21c"/><circle cx="9.4" cy="-2.4" r=".7" fill="#fff"/><path d="M5.6 1.4V-0.4" stroke="#fff" stroke-width="1.2"/><path class="o" d="M-8 0L-13-2 -9 1.4Z" fill="#5c4024"/><g class="s3-wing"><path class="o" d="M-3-2L-7-11 2-3.6Z" fill="#9a7447"/></g></g><g transform="translate(-23,13) scale(1.1)"><ellipse class="o" cx="0" cy="0" rx="8.4" ry="3.8" fill="#7a5632"/><circle class="o" cx="8.6" cy="-1.6" r="3.2" fill="#2f7a4a"/><path class="o" d="M11.4-1.8L15.5-0.8 11.6 0.2Z" fill="#f2b21c"/><circle cx="9.4" cy="-2.4" r=".7" fill="#fff"/><path d="M5.6 1.4V-0.4" stroke="#fff" stroke-width="1.2"/><path class="o" d="M-8 0L-13-2 -9 1.4Z" fill="#5c4024"/><g class="s3-wing"><path class="o" d="M-3-2L-7-11 2-3.6Z" fill="#9a7447"/></g></g><g transform="translate(-46,-26) scale(1.1)"><ellipse class="o" cx="0" cy="0" rx="8.4" ry="3.8" fill="#7a5632"/><circle class="o" cx="8.6" cy="-1.6" r="3.2" fill="#2f7a4a"/><path class="o" d="M11.4-1.8L15.5-0.8 11.6 0.2Z" fill="#f2b21c"/><circle cx="9.4" cy="-2.4" r=".7" fill="#fff"/><path d="M5.6 1.4V-0.4" stroke="#fff" stroke-width="1.2"/><path class="o" d="M-8 0L-13-2 -9 1.4Z" fill="#5c4024"/><g class="s3-wing"><path class="o" d="M-3-2L-7-11 2-3.6Z" fill="#9a7447"/></g></g><g transform="translate(-46,26) scale(1.1)"><ellipse class="o" cx="0" cy="0" rx="8.4" ry="3.8" fill="#7a5632"/><circle class="o" cx="8.6" cy="-1.6" r="3.2" fill="#2f7a4a"/><path class="o" d="M11.4-1.8L15.5-0.8 11.6 0.2Z" fill="#f2b21c"/><circle cx="9.4" cy="-2.4" r=".7" fill="#fff"/><path d="M5.6 1.4V-0.4" stroke="#fff" stroke-width="1.2"/><path class="o" d="M-8 0L-13-2 -9 1.4Z" fill="#5c4024"/><g class="s3-wing"><path class="o" d="M-3-2L-7-11 2-3.6Z" fill="#9a7447"/></g></g></g>
+<g class="s3-lead"><g class="s3-leadspin"><g transform="scale(1.1)"><ellipse class="o" cx="0" cy="0" rx="8.4" ry="3.8" fill="#7a5632"/><circle class="o" cx="8.6" cy="-1.6" r="3.2" fill="#2f7a4a"/><path class="o" d="M11.4-1.8L15.5-0.8 11.6 0.2Z" fill="#f2b21c"/><circle cx="9.4" cy="-2.4" r=".7" fill="#fff"/><path d="M5.6 1.4V-0.4" stroke="#fff" stroke-width="1.2"/><path class="o" d="M-8 0L-13-2 -9 1.4Z" fill="#5c4024"/><g class="s3-wing"><path class="o" d="M-3-2L-7-11 2-3.6Z" fill="#9a7447"/></g></g><g class="s3-dtag"><path class="ol" stroke-width="1" d="M1 3V8"/><rect class="o" x="-16" y="8" width="34" height="13" rx="2" fill="#fffbe6"/><text x="1" y="18.4" font-size="11.5" fill="#14211B">6 SEED</text></g></g></g>
+</g>
+<!-- feather (miss) -->
+<g class="s3-feather"><g transform="scale(1.5)"><path class="o" fill="#fff" d="M0 0Q6-3 12 0Q6 3 0 0Z"/><path d="M0 0H12" stroke="#2a1f16" stroke-width=".8"/></g></g>
+<!-- Conor -->
+<g class="s3-conor">
+<rect class="o" x="44" y="138" width="8.5" height="5" rx="1.5" fill="#3a2a1c"/><rect class="o" x="54" y="138" width="8.5" height="5" rx="1.5" fill="#3a2a1c"/>
+<rect class="o" x="45" y="112" width="7" height="27" fill="#6b7236"/><rect class="o" x="54" y="112" width="7" height="27" fill="#6b7236"/>
+<path class="o" fill="#6b7236" d="M43 94H65L67 116H41Z"/><path class="ol" stroke-width="1" d="M46 94V86M62 94V86"/>
+<path class="o" fill="#b99b5b" d="M44 84Q54 80 64 84L65 96H43Z"/>
+<circle class="o" cx="54" cy="76" r="6.3" fill="#e9b88a"/>
+<path class="o" fill="#254a7a" d="M47.2 74Q47.2 64 54 64Q60.8 64 60.8 74Z"/><path class="o" fill="#1d3b63" d="M60 74Q68 73.4 69.4 75.8Q63 76.6 60 74Z"/>
+<text x="54" y="71.8" font-size="7.4" fill="#fff">CONOR</text>
+<path class="ol" stroke="#b99b5b" stroke-width="4.4" d="M60 90L72 84M52 94L58 88"/>
+<g transform="translate(58,90) rotate(-38)"><g class="s3-gun"><rect class="o" x="-9" y="-2.6" width="13" height="5.4" rx="1.5" fill="#7a4a22"/><rect class="o" x="4" y="-1.8" width="42" height="3.6" rx="1" fill="#3a3f44"/></g></g>
+<circle class="o" cx="71" cy="84" r="2.6" fill="#e9b88a"/>
+</g>
+<!-- dog -->
+<g transform="translate(112,148)"><g class="s3-dog"><g class="s3-dogin">
+<g transform="translate(-12,-6)"><g class="s3-tail"><path class="o" fill="#d9a441" d="M0 4Q-8-2-6-12Q-2-6 3-2Z"/></g></g>
+<g class="s3-dbody"><ellipse class="o" cx="-1" cy="-9" rx="11" ry="9" fill="#d9a441" transform="rotate(-18 -1 -9)"/><ellipse class="o" cx="-6" cy="-2" rx="7.4" ry="4.6" fill="#c8922f"/><rect class="o" x="6" y="-8" width="4.6" height="9" rx="2" fill="#d9a441"/><ellipse class="o" cx="8.6" cy="0.5" rx="4.6" ry="2.2" fill="#e8b85a"/></g>
+<g transform="translate(9,-20)"><g class="s3-dhead"><circle class="o" r="7.2" fill="#d9a441"/><ellipse class="o" cx="7" cy="2.6" rx="5.2" ry="3.4" fill="#e8b85a"/><circle cx="11" cy="1.4" r="1.7" fill="#2a1f16"/><ellipse class="o" cx="-2.4" cy="1" rx="3.2" ry="6" fill="#b9812a" transform="rotate(10 -2.4 1)"/><circle class="s3-eye" cx="3.2" cy="-1.8" r="1.3" fill="#2a1f16"/><path class="s3-tng" d="M8 5.6q1.6 4 3.4 0" fill="#e87a8a" stroke="#2a1f16" stroke-width=".8"/>
+<g class="s3-paws"><ellipse class="o" cx="3" cy="-1" rx="4.6" ry="3" fill="#e8b85a"/><ellipse class="o" cx="8.5" cy="-1" rx="3.6" ry="2.6" fill="#e8b85a"/></g></g></g>
+<g class="s3-tkd" transform="translate(20,-22)"><g class="tk s3-tkdi"><use href="#tkt" x="-18" y="-9" width="36" height="18"/></g></g>
+</g></g></g>
+<!-- ticket on the water, splash, bang, burst -->
+<g transform="translate(166,126)"><g class="tk s3-tkw"><use href="#tkt" x="-26" y="-13" width="52" height="26"/></g></g>
+<g transform="translate(166,126)"><g class="s3-splash" fill="#fff" stroke="#2a1f16" stroke-width=".8"><circle cx="-10" cy="-6" r="2.4"/><circle cx="0" cy="-12" r="3"/><circle cx="11" cy="-6" r="2.4"/><circle cx="-16" cy="2" r="1.8"/><circle cx="16" cy="2" r="1.8"/></g></g>
+<g transform="translate(166,112)"><g class="s3-bu"><g class="s3-st" style="--dx:-30px;--dy:-14px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s3-st" style="--dx:30px;--dy:-18px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s3-st" style="--dx:-12px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s3-st" style="--dx:18px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s3-st" style="--dx:-38px;--dy:6px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s3-st" style="--dx:40px;--dy:4px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g></g></g>
+<g transform="translate(112,44)"><g class="s3-bang"><path class="o" fill="#FFE066" d="M0-18L6-10 15-15 13-5 23-2 14 3 19 12 8 9 4 19-1 10-10 16-9 6-20 3-11-3-15-12-5-9Z"/><text y="5" font-size="14" fill="#B3261E">BANG!</text></g></g>
+<g class="s3-tw"><use href="#star" x="104" y="104" width="9" height="9"/><use href="#star" x="122" y="120" width="8" height="8"/><use href="#star" x="84" y="94" width="7" height="7"/></g>
+</svg>
+<div class="ov" aria-hidden="true"></div>
+</div>
+<p class="mgr">Conor <span>· The Dawg Pound Dropouts · 5-8 · 1564.40 PF</span></p>
+<div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:27.30%"></span></span><span class="gl-val">27.3%</span></div>
+<p class="gl-sub">Week 14 v Tom: win 60.4%, lose out · After Week 12: 43.9%</p>
+<h4 class="lab">WHAT IT TAKES</h4>
+<p class="txt">Beat Tom, then finish with more points than whichever of Jake and Scody wins: Conor starts 8.32 behind Jake and 26.34 ahead of Scody. If Dara beats Ian, Dara must not outscore Conor by more than 42.98.</p>
+<h4 class="lab">LAST WEEK</h4>
+<p class="txt">Lost to Scody 117.92 to 85.70 with Carnell Tate (31.70) and Khalil Shakir (20.00) on the bench. Conor's best legal lineup scored 122.80, enough to beat Scody. That's 37.10 points the dog fetched and Conor left in the truck, the most anyone left this week. Start them and Conor is 6-7, not 5-8.</p>
+<div class="stamp" aria-hidden="true"></div>
+</article>
+<article class="hcard sc" id="card-scody" data-nick="Scody" data-s="idle">
+<p class="kick">THE ROYAL HUNT</p>
+<h3 class="hl">TALON SHOW</h3>
+<div class="scene">
+<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="The Royal Hunt: a medieval meadow below a castle with fluttering pennants. A noble in a blue tunic and a crown-style cap reading SCODY holds a hooded falcon on a leather glove, and a hare grazes nearby with a 6 SEED tag tied on a ribbon.">
+<defs><linearGradient id="s4sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fc0ee"/><stop offset="1" stop-color="#e4f3ff"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#s4sky)"/>
+<g class="s4-cl"><ellipse cx="70" cy="26" rx="22" ry="7" fill="#fff"/><ellipse cx="86" cy="22" rx="14" ry="7" fill="#fff"/><ellipse cx="190" cy="40" rx="24" ry="7" fill="#fff" opacity=".9"/><ellipse cx="206" cy="36" rx="14" ry="6" fill="#fff" opacity=".9"/></g>
+<path fill="#8fc07c" d="M0 118Q50 96 110 112T210 104T320 112V130H0Z"/>
+<ellipse class="o" cx="262" cy="128" rx="92" ry="34" fill="#6aa84a"/>
+<!-- castle -->
+<g>
+<path class="o" fill="#c3bdb0" d="M232 76H280V122H232Z"/><path class="o" fill="#b3ad9f" d="M216 64H236V122H216Z"/><path class="o" fill="#b3ad9f" d="M276 56H302V122H276Z"/>
+<path fill="#c3bdb0" stroke="#2a1f16" stroke-width="1.1" stroke-linejoin="round" d="M232.0 76h5.3v-5h-5.3ZM242.7 76h5.3v-5h-5.3ZM253.3 76h5.3v-5h-5.3ZM264.0 76h5.3v-5h-5.3ZM274.7 76h5.3v-5h-5.3Z"/>
+<path fill="#b3ad9f" stroke="#2a1f16" stroke-width="1.1" stroke-linejoin="round" d="M216.0 64h4.0v-5h-4.0ZM224.0 64h4.0v-5h-4.0ZM232.0 64h4.0v-5h-4.0ZM276.0 56h5.2v-5h-5.2ZM286.4 56h5.2v-5h-5.2ZM296.8 56h5.2v-5h-5.2Z"/>
+<path class="o" fill="#3a2f2a" d="M246 122V106Q256 96 266 106V122Z"/>
+<path class="ol" d="M224 80V90M290 74V84M256 84V92" stroke-width="2.2"/>
+<path class="ol" stroke-width="1" d="M232 90H280M232 100H280" opacity=".35"/>
+<path class="ol" stroke-width="1.6" d="M226 59V40M256 71V50"/>
+<g transform="translate(226,41)"><g class="s4-pen"><path class="o" fill="#c0392b" d="M0 0L18 4 0 8Z"/></g></g>
+<g transform="translate(256,51)"><g class="s4-pen s4-pen2"><path class="o" fill="#e8b82e" d="M0 0L18 4 0 8Z"/></g></g>
+</g>
+<rect y="128" width="320" height="52" fill="#7fc05a"/>
+<path fill="#6eb04c" d="M0 150Q80 140 160 150T320 148V180H0Z"/>
+<circle cx="134" cy="156" r="1.5" fill="#c9a3ff"/><circle cx="18" cy="163" r="1.5" fill="#ffe066"/><circle cx="30" cy="144" r="1.5" fill="#fff"/><circle cx="194" cy="164" r="1.5" fill="#ffe066"/><circle cx="198" cy="168" r="1.5" fill="#fff"/><circle cx="297" cy="149" r="1.5" fill="#fff"/><circle cx="114" cy="160" r="1.5" fill="#ff9fb5"/><circle cx="97" cy="158" r="1.5" fill="#ffe066"/><circle cx="40" cy="142" r="1.5" fill="#c9a3ff"/><circle cx="231" cy="142" r="1.5" fill="#ffe066"/><circle cx="4" cy="134" r="1.5" fill="#ffe066"/><circle cx="114" cy="144" r="1.5" fill="#ffe066"/><circle cx="152" cy="154" r="1.5" fill="#ffe066"/><circle cx="280" cy="174" r="1.5" fill="#ffe066"/><circle cx="97" cy="146" r="1.5" fill="#fff"/><circle cx="156" cy="135" r="1.5" fill="#ff9fb5"/><circle cx="216" cy="144" r="1.5" fill="#ffe066"/><circle cx="139" cy="138" r="1.5" fill="#ff9fb5"/><circle cx="158" cy="172" r="1.5" fill="#c9a3ff"/><circle cx="5" cy="172" r="1.5" fill="#ff9fb5"/><circle cx="37" cy="153" r="1.5" fill="#ff9fb5"/><circle cx="160" cy="164" r="1.5" fill="#ff9fb5"/><circle cx="98" cy="164" r="1.5" fill="#fff"/><circle cx="94" cy="137" r="1.5" fill="#ff9fb5"/><circle cx="15" cy="156" r="1.5" fill="#fff"/><circle cx="13" cy="169" r="1.5" fill="#fff"/><circle cx="191" cy="158" r="1.5" fill="#c9a3ff"/><circle cx="8" cy="162" r="1.5" fill="#fff"/><circle cx="96" cy="173" r="1.5" fill="#ffe066"/><circle cx="64" cy="149" r="1.5" fill="#fff"/><circle cx="180" cy="166" r="1.5" fill="#ff9fb5"/><circle cx="272" cy="150" r="1.5" fill="#fff"/><circle cx="59" cy="171" r="1.5" fill="#ff9fb5"/><circle cx="155" cy="136" r="1.5" fill="#fff"/>
+<!-- butterfly -->
+<g transform="translate(170,52)"><g class="s4-bfd"><g class="s4-bf"><path class="o" fill="#ff9f43" d="M0 0Q-8-8-7 1Q-6 6 0 2Z"/><path class="o" fill="#ff7a1a" d="M0 0Q8-8 7 1Q6 6 0 2Z"/></g></g></g>
+<!-- hare -->
+<g transform="translate(176,148)"><g class="s4-hare"><g class="s4-hin">
+<ellipse class="o" cx="6" cy="-3" rx="7" ry="4.2" fill="#b98c5f"/>
+<ellipse class="o" cx="0" cy="-9" rx="12" ry="8.5" fill="#c9a073"/><ellipse cx="-2" cy="-5" rx="8" ry="3.6" fill="#ead3b0"/>
+<circle class="o" cx="11.5" cy="-9" r="3.6" fill="#fff"/>
+<ellipse class="o" cx="-8" cy="-2" rx="4.4" ry="2.3" fill="#c9a073"/>
+<g transform="translate(-10,-13)"><g class="s4-hhead">
+<ellipse class="o" cx="2.4" cy="-10" rx="2.6" ry="9" fill="#c9a073" transform="rotate(14 2.4 -10)"/><ellipse class="o" cx="-2.6" cy="-10" rx="2.6" ry="9" fill="#b98c5f" transform="rotate(-10 -2.6 -10)"/>
+<ellipse class="o" cx="0" cy="0" rx="7.2" ry="6" fill="#c9a073"/><circle class="o" cx="-4.8" cy="1.6" r="1.7" fill="#d96a7a"/><circle cx="-1.8" cy="-1.6" r="1.4" fill="#2a1f16"/><circle cx="-1.4" cy="-2" r=".5" fill="#fff"/>
+<path class="ol" stroke-width=".8" d="M-6 2.4L-12 1M-6 3L-12 4.4"/>
+<path class="o" fill="#c0392b" d="M-1 5L7 3 8 7 0 9Z"/>
+<g class="s4-thumb" transform="translate(-9,2)"><g class="s4-thumbi"><ellipse class="o" cx="0" cy="0" rx="3.4" ry="2.4" fill="#e0b88a"/><path class="ol" stroke-width="1" d="M-3 -1.4L-6 -3.6M-3 0L-6.4 -1M-2.4 1.4L-5.6 1.6"/></g></g>
+</g></g>
+<g class="s4-hribbon"><path class="ol" stroke-width="1" d="M-6 -3V3"/><g class="s4-htag"><rect class="o" x="-23" y="3" width="34" height="13" rx="2" fill="#fffbe6"/><text x="-6" y="13.4" font-size="11.5" fill="#14211B">6 SEED</text></g></g>
+</g></g></g>
+<!-- Scody -->
+<g class="s4-scody">
+<rect class="o" x="36" y="142" width="11" height="6" rx="2" fill="#5d3a1c"/><rect class="o" x="48" y="142" width="11" height="6" rx="2" fill="#5d3a1c"/>
+<rect class="o" x="38" y="130" width="8" height="14" fill="#3f6e53"/><rect class="o" x="49" y="130" width="8" height="14" fill="#3f6e53"/>
+<path class="o" fill="#2d5fa8" d="M32 110Q47 104 62 110L66 134H28Z"/><rect class="o" x="28" y="130" width="38" height="4" fill="#e8b82e"/><rect class="o" x="31" y="119" width="32" height="4" fill="#6b3f1e"/><rect class="o" x="44" y="118" width="6" height="6" fill="#e8b82e"/>
+<path class="ol" stroke="#2d5fa8" stroke-width="6" d="M36 113L30 128"/><circle class="o" cx="30" cy="129" r="3" fill="#e9b88a"/>
+<circle class="o" cx="47" cy="97" r="6.8" fill="#e9b88a"/><circle cx="50" cy="96" r="1" fill="#2a1f16"/><path class="ol" stroke-width="1" d="M49 100q2 1.4 4 0"/>
+<path class="o" fill="#8e2a3a" d="M39.6 95Q39.6 83 47 83Q54.4 83 54.4 95Z"/>
+<path class="o" fill="#e8b82e" d="M38.6 84L40.8 76 44 82 47 74 50 82 53.2 76 55.4 84Z"/>
+<rect class="o" x="37" y="93" width="20" height="7.4" rx="1.5" fill="#e8b82e"/>
+<text x="47" y="99.1" font-size="7" fill="#4a2f00">SCODY</text>
+<path class="ol" stroke="#2d5fa8" stroke-width="6" d="M60 112L76 103"/>
+<rect class="o" x="74" y="96" width="9" height="11" rx="2" fill="#8a5a2b" transform="rotate(-20 78 101)"/><path class="ol" stroke-width="1" d="M75 105L83 102" opacity=".6"/>
+</g>
+<!-- falcon -->
+<g transform="translate(84,94)"><g class="s4-falcon"><g class="s4-fbody"><g class="s4-fperch">
+<path class="o" fill="#6a4a2a" d="M-3 -1L-10 11 -1 8Z"/>
+<ellipse class="o" cx="0" cy="-8" rx="6" ry="9.5" fill="#7a5a3a"/><ellipse cx="1.8" cy="-7" rx="3.2" ry="6.4" fill="#ecdcbc"/><path class="o" fill="#5e432a" d="M-5 -14Q-9 -6-5 4Q-1 -2-2 -12Z"/>
+<circle class="o" cx="3" cy="-18" r="4.6" fill="#a23a2a"/><path class="o" fill="#e8b82e" d="M2 -22L5 -27 5.6 -21.6Z"/>
+<path class="ol" stroke-width="1.2" d="M-1 0V3M2 0V3"/>
+</g>
+<g class="s4-fwings"><path class="o" fill="#6a4a2a" d="M-3 -9L-22 -22Q-16 -8 -5 -3Z"/><path class="o" fill="#7a5a3a" d="M3 -9L22 -22Q16 -8 5 -3Z"/><ellipse class="o" cx="0" cy="-7" rx="4.4" ry="6.6" fill="#7a5a3a" transform="rotate(90 0 -7)"/><ellipse cx="0" cy="-6" rx="2.6" ry="4.4" fill="#ecdcbc" transform="rotate(90 0 -6)"/><circle class="o" cx="6" cy="-7" r="3.4" fill="#a23a2a"/><path class="o" fill="#6a4a2a" d="M-4 -7L-12 -5 -4 -3Z"/></g>
+</g>
+<g transform="translate(8,10)"><g class="tk s4-tkf"><use href="#tkt" x="-21" y="-10.5" width="42" height="21"/></g></g></g></g>
+<!-- hare thumbs nose label none; stars -->
+<g transform="translate(176,126)"><g class="s4-bu"><g class="s4-st" style="--dx:-30px;--dy:-14px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s4-st" style="--dx:30px;--dy:-18px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s4-st" style="--dx:-12px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s4-st" style="--dx:18px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s4-st" style="--dx:-38px;--dy:6px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s4-st" style="--dx:40px;--dy:4px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g></g></g>
+<g class="s4-tw"><use href="#star" x="100" y="72" width="9" height="9"/><use href="#star" x="40" y="62" width="8" height="8"/><use href="#star" x="112" y="104" width="7" height="7"/></g>
+</svg>
+<div class="ov" aria-hidden="true"></div>
+</div>
+<p class="mgr">Scody <span>· Lombardeez Nutz · 5-8 · 1538.06 PF</span></p>
+<div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:25.55%"></span></span><span class="gl-val">25.5%</span></div>
+<p class="gl-sub">Week 14 v Jake: win 54.1%, lose out · After Week 12: 4.3%</p>
+<h4 class="lab">WHAT IT TAKES</h4>
+<p class="txt">Beat Jake. Then Scody needs Conor to lose to Tom, or to outscore Conor by more than 26.34. If Dara beats Ian, Dara must not outscore Scody by more than 16.64.</p>
+<h4 class="lab">LAST WEEK</h4>
+<p class="txt">Beat Conor 117.92 to 85.70. Tyler Allgeier, picked up as a free agent on Friday, scored 22.80, the most of anyone Scody started. Saquon Barkley's 25.80 sat on the bench and it didn't matter. The falcon is up, and the quarry is the same one Jake is aiming at.</p>
+<div class="stamp" aria-hidden="true"></div>
+</article>
+<article class="hcard sc" id="card-dara" data-nick="Dara" data-s="idle">
+<p class="kick">THE ICE AGE</p>
+<h3 class="hl">MAMMOTH TASK</h3>
+<div class="scene">
+<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="The Ice Age: snowy tundra under a pale sky with ice mountains and falling snow. A hunter in furs with a DARA tag on the fur holds a spear and tiptoes towards a woolly mammoth that chews calmly, a 6 SEED tag hanging from its tusk.">
+<defs><linearGradient id="s5sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd7ee"/><stop offset="1" stop-color="#f1f7fc"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#s5sky)"/>
+<circle cx="60" cy="40" r="16" fill="#fff" opacity=".85"/><circle cx="60" cy="40" r="26" fill="#fff" opacity=".3"/>
+<path class="o" fill="#9cc2e2" d="M120 112L170 52 196 78 226 40 272 92 300 66 330 112Z"/>
+<path fill="#fff" stroke="#2a1f16" stroke-width="1.2" stroke-linejoin="round" d="M170 52L158 70 168 66 176 74 184 66 196 78 186 62Z M226 40L212 64 222 60 230 70 238 60 252 66 244 54Z M300 66L290 82 298 78 306 86 314 78 322 82Z"/>
+<path class="o" fill="#b8d6ee" d="M-10 112L30 68 52 92 84 58 126 112Z"/>
+<path fill="#fff" stroke="#2a1f16" stroke-width="1.2" stroke-linejoin="round" d="M84 58L72 76 82 72 90 80 98 70 108 80 98 66Z M30 68L20 82 28 80 36 86 44 78 50 86 44 76Z"/>
+<rect y="112" width="320" height="68" fill="#f3f8fc"/>
+<path fill="#dbe8f4" d="M0 124Q60 114 130 124T260 120T320 122V132Q250 126 190 132T70 130T0 132Z"/>
+<path fill="#e6eff8" d="M0 150Q80 140 170 150T320 148V180H0Z"/>
+<path fill="#d3e2f0" d="M0 168Q90 160 190 168T320 166V180H0Z"/>
+<!-- mammoth -->
+<g transform="translate(232,150)"><g class="s5-mam"><g class="s5-mamin">
+<g fill="#5a3320" stroke="#2a1f16" stroke-width="1.4" stroke-linejoin="round"><rect x="-34" y="-30" width="15" height="30" rx="5"/><rect x="26" y="-30" width="15" height="30" rx="5"/></g>
+<path class="o" fill="#7b4a30" d="M-50 -46Q-52 -78 -10 -84Q36 -88 52 -62Q60 -44 48 -26H-40Q-50 -30 -50 -46Z"/>
+<path class="o" fill="#6a3e27" d="M-48 -22 L-43 -10 L-38 -22 L-33 -10 L-28 -22 L-23 -10 L-18 -22 L-13 -10 L-8 -22 L-3 -10 L2 -22 L7 -10 L12 -22 L17 -10 L22 -22 L27 -10 L32 -22 L37 -10 L42 -22 L47 -10 L52 -22 Z"/>
+<g fill="#7b4a30" stroke="#2a1f16" stroke-width="1.4" stroke-linejoin="round"><rect x="-18" y="-30" width="16" height="30" rx="5"/><rect x="14" y="-30" width="16" height="30" rx="5"/></g>
+<g fill="#d9c9a6" stroke="#2a1f16" stroke-width="1"><rect x="-18" y="-4" width="16" height="4" rx="2"/><rect x="14" y="-4" width="16" height="4" rx="2"/><rect x="-34" y="-4" width="15" height="4" rx="2"/><rect x="26" y="-4" width="15" height="4" rx="2"/></g>
+<path class="o" fill="#6a3e27" d="M50 -50Q64 -48 62 -34 56 -38 48 -36Z"/>
+<g class="s5-head"><path class="o" fill="#7b4a30" d="M-26 -50Q-28 -86 -52 -86Q-76 -84 -78 -58Q-78 -40 -62 -38Q-40 -34 -26 -50Z"/>
+<path fill="#6a3e27" stroke="#2a1f16" stroke-width="1.2" stroke-linejoin="round" d="M-70 -80L-62 -92 -56 -82 -48 -94 -42 -82 -34 -88 -36 -74Z"/>
+<ellipse class="o" cx="-36" cy="-56" rx="8" ry="12" fill="#6a3e27"/>
+<circle cx="-62" cy="-58" r="3.4" fill="#fff" stroke="#2a1f16" stroke-width="1.2"/><circle class="s5-pup" cx="-63" cy="-57.6" r="1.5" fill="#2a1f16"/><path class="ol" stroke-width="1.6" d="M-67 -63L-57 -61"/></g>
+<g transform="translate(-68,-46)"><g class="s5-trunk"><path class="o" fill="#8a5638" d="M0 0C-6 10 -9 22 -5 34L3 33C1 22 3 10 8 0Z"/><path class="ol" stroke-width=".9" d="M-3 8H3M-5 16H2M-5 24H1" opacity=".5"/></g></g>
+<g><path class="ol" stroke-width="7.6" d="M-64 -48C-86 -42 -96 -22 -84 -8"/><path fill="none" stroke="#fff3d6" stroke-width="4.8" stroke-linecap="round" d="M-64 -48C-86 -42 -96 -22 -84 -8"/>
+<path class="ol" stroke-width="7.6" d="M-56 -46C-76 -42 -84 -26 -76 -12"/><path fill="none" stroke="#f3e6c4" stroke-width="4.8" stroke-linecap="round" d="M-56 -46C-76 -42 -84 -26 -76 -12"/></g>
+<g class="s5-tagm"><path class="ol" stroke-width="1" d="M-84 -8V-3"/><rect class="o" x="-101" y="-3" width="34" height="13" rx="2" fill="#fffbe6"/><text x="-84" y="7.4" font-size="11.5" fill="#14211B">6 SEED</text></g>
+</g></g></g>
+<!-- Dara -->
+<g class="s5-dwrap">
+<rect class="o" x="54" y="142" width="11" height="6" rx="2.5" fill="#6b5340"/><rect class="o" x="66" y="142" width="11" height="6" rx="2.5" fill="#6b5340"/>
+<rect class="o" x="56" y="128" width="7.5" height="15" fill="#8a6a4a"/><rect class="o" x="67" y="128" width="7.5" height="15" fill="#8a6a4a"/>
+<path class="o" fill="#a47c52" d="M50 105Q64 99 78 105L82 130 78 126 74 132 70 127 66 133 62 127 58 132 54 126 48 131Z"/>
+<g fill="#7d5c3a"><ellipse cx="55" cy="122" rx="3" ry="2"/><ellipse cx="75" cy="118" rx="3.4" ry="2.2"/></g>
+<g transform="rotate(-4 65 113)"><rect class="o" x="54" y="107" width="22" height="12" rx="2" fill="#efe2c2"/><text x="65" y="116.4" font-size="9.2" fill="#3b2a18">DARA</text></g>
+<ellipse class="o" cx="64" cy="103" rx="12" ry="4.2" fill="#6b5340"/>
+<path class="ol" stroke="#a47c52" stroke-width="5.4" d="M54 108L46 118"/><circle class="o" cx="45" cy="119" r="3" fill="#e9b88a"/>
+<circle class="o" cx="64" cy="92" r="7.4" fill="#e9b88a"/>
+<path class="o" fill="#2f2118" d="M56 92Q55 80 64 80Q73 80 72 92Q68 86 64 86Q60 86 56 92Z"/><path class="o" fill="#2f2118" d="M56.4 90Q52 98 54.5 106Q57 100 58.5 93Z"/>
+<circle cx="67.4" cy="92" r="1.1" fill="#2a1f16"/><path class="ol" stroke-width="1.1" d="M65 88.6L69.6 89.6M66.4 96q1.8 1 3.4 0"/>
+<g transform="translate(74,106)"><g class="s5-arm"><path class="ol" stroke="#a47c52" stroke-width="5.6" d="M0 0L14 -12"/><circle class="o" cx="14.6" cy="-12.4" r="3.2" fill="#e9b88a"/></g></g>
+</g>
+<!-- spear -->
+<g transform="translate(88.6,93.6)"><g class="s5-spr"><g class="s5-fly">
+<g class="s5-sp1"><path class="ol" stroke="#8b5a2b" stroke-width="2.6" d="M-26 0H10"/><path class="ol" stroke="#d9c9a6" stroke-width="1.2" d="M-8 -1.6L-4 1.6M-3 -1.6L1 1.6"/></g>
+<g class="s5-sp2"><path class="ol" stroke="#8b5a2b" stroke-width="2.6" d="M10 0H25"/><path class="o" fill="#9aa0a6" d="M24 -3.4L33 0 24 3.4Z"/></g>
+</g></g></g>
+<!-- snow puffs, stars, ticket -->
+<g transform="translate(232,128)"><g class="s5-mound"><ellipse class="o" cx="0" cy="22" rx="40" ry="8" fill="#fff"/><circle class="o" cx="-26" cy="18" r="8" fill="#fff"/><circle class="o" cx="26" cy="18" r="9" fill="#fff"/></g></g>
+<g transform="translate(232,110)"><g class="s5-puff" fill="#fff" stroke="#2a1f16" stroke-width="1.2"><circle class="s5-pf1" cx="-34" cy="26" r="13"/><circle class="s5-pf2" cx="0" cy="30" r="16"/><circle class="s5-pf3" cx="34" cy="26" r="13"/><circle class="s5-pf4" cx="-16" cy="8" r="10"/><circle class="s5-pf5" cx="18" cy="6" r="11"/></g></g>
+<g transform="translate(232,92)"><g class="s5-bu"><g class="s5-st" style="--dx:-34px;--dy:-14px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s5-st" style="--dx:34px;--dy:-18px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s5-st" style="--dx:-12px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s5-st" style="--dx:18px;--dy:-36px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s5-st" style="--dx:-44px;--dy:8px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s5-st" style="--dx:46px;--dy:6px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g></g></g>
+<g transform="translate(232,126)"><g class="tk s5-tk"><use href="#tkt" x="-26" y="-13" width="52" height="26"/></g></g>
+<g class="s5-tw"><use href="#star" x="186" y="96" width="9" height="9"/><use href="#star" x="272" y="92" width="8" height="8"/><use href="#star" x="196" y="140" width="7" height="7"/></g>
+<g class="s5-snow"><circle class="s5-fl" cx="235" cy="-6" r="2.2" fill="#fff" style="animation-duration:4.7s;animation-delay:-4.0s"/><circle class="s5-fl" cx="101" cy="-6" r="1.4" fill="#fff" style="animation-duration:5.9s;animation-delay:-2.8s"/><circle class="s5-fl" cx="99" cy="-6" r="1.1" fill="#fff" style="animation-duration:4.7s;animation-delay:-0.7s"/><circle class="s5-fl" cx="279" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.2s;animation-delay:-2.0s"/><circle class="s5-fl" cx="235" cy="-6" r="1.4" fill="#fff" style="animation-duration:5.3s;animation-delay:-4.4s"/><circle class="s5-fl" cx="36" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.3s;animation-delay:-2.9s"/><circle class="s5-fl" cx="311" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.8s;animation-delay:-1.9s"/><circle class="s5-fl" cx="306" cy="-6" r="1.4" fill="#fff" style="animation-duration:4.9s;animation-delay:-3.1s"/><circle class="s5-fl" cx="259" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.4s;animation-delay:-2.5s"/><circle class="s5-fl" cx="146" cy="-6" r="2.2" fill="#fff" style="animation-duration:6.5s;animation-delay:-6.5s"/><circle class="s5-fl" cx="46" cy="-6" r="1.8" fill="#fff" style="animation-duration:4.2s;animation-delay:-1.0s"/><circle class="s5-fl" cx="151" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.4s;animation-delay:-2.6s"/><circle class="s5-fl" cx="209" cy="-6" r="1.1" fill="#fff" style="animation-duration:6.0s;animation-delay:-2.3s"/><circle class="s5-fl" cx="12" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.9s;animation-delay:-3.6s"/><circle class="s5-fl" cx="30" cy="-6" r="2.2" fill="#fff" style="animation-duration:4.4s;animation-delay:-3.1s"/><circle class="s5-fl" cx="218" cy="-6" r="1.1" fill="#fff" style="animation-duration:5.1s;animation-delay:-1.0s"/><circle class="s5-fl" cx="142" cy="-6" r="1.8" fill="#fff" style="animation-duration:3.5s;animation-delay:-1.2s"/><circle class="s5-fl" cx="213" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.6s;animation-delay:-2.6s"/><circle class="s5-fl" cx="9" cy="-6" r="1.1" fill="#fff" style="animation-duration:4.7s;animation-delay:-2.3s"/><circle class="s5-fl" cx="290" cy="-6" r="1.4" fill="#fff" style="animation-duration:4.7s;animation-delay:-0.9s"/><circle class="s5-fl" cx="71" cy="-6" r="2.2" fill="#fff" style="animation-duration:5.3s;animation-delay:-0.6s"/><circle class="s5-fl" cx="219" cy="-6" r="1.4" fill="#fff" style="animation-duration:3.2s;animation-delay:-2.8s"/><circle class="s5-fl" cx="307" cy="-6" r="1.8" fill="#fff" style="animation-duration:6.5s;animation-delay:-0.1s"/><circle class="s5-fl" cx="99" cy="-6" r="2.2" fill="#fff" style="animation-duration:6.5s;animation-delay:-3.9s"/><circle class="s5-fl" cx="299" cy="-6" r="1.1" fill="#fff" style="animation-duration:3.3s;animation-delay:-0.5s"/><circle class="s5-fl" cx="230" cy="-6" r="1.8" fill="#fff" style="animation-duration:3.2s;animation-delay:-2.0s"/></g>
+</svg>
+<div class="ov" aria-hidden="true"></div>
+</div>
+<p class="mgr">Dara <span>· D'Andre Spliff · 5-8 · 1521.42 PF</span></p>
+<div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:4.47%"></span></span><span class="gl-val">4.5%</span></div>
+<p class="gl-sub">Week 14 v Ian: win 7.5%, lose out · After Week 12: 44.0%</p>
+<h4 class="lab">WHAT IT TAKES</h4>
+<p class="txt">Beat Ian, then outscore whoever wins Jake v Scody by more than 51.30 (Jake) or 16.64 (Scody). If Conor beats Tom, outscore Conor by more than 42.98 as well.</p>
+<h4 class="lab">LAST WEEK</h4>
+<p class="txt">Lost to Dano 102.88 to 68.90, the lowest score of the week. Jayden Daniels started and scored 0.40 while Ladd McConkey sat on the bench with 18.20. Dara is now going after a mammoth with a pointed stick, and the mammoth has seen the scoreboard.</p>
+<div class="stamp" aria-hidden="true"></div>
+</article>
+
+</div>
+</section>
+<section id="this-run" class="sec wrap" hidden>
+<h2 class="sec-head"><svg class="ball-marker" aria-hidden="true" viewBox="0 0 48 48"><use href="#ball"></use></svg>THIS RUN</h2>
+<div class="board">
+<span class="board-tag">SIMULATED WEEK 14 SCORES</span>
+<ul class="games" id="games"></ul>
+<p class="run-result" id="run-result"></p>
+<p class="run-tally" id="run-tally"></p>
+<button type="button" class="run-btn" data-run="board"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="3" fill="currentColor"/><path d="M16 1v7M16 24v7M1 16h7M24 16h7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>RUN WEEK 14</button>
+</div>
+</section>
+<section id="how" class="sec wrap how">
+<h2 class="sec-head"><svg class="ball-marker" aria-hidden="true" viewBox="0 0 48 48"><use href="#ball"></use></svg>HOW THE HUNT IS SCORED</h2>
+<p>The odds come from 100,000 simulated Week 14s. Each team's score is drawn from a normal curve centred on its season average, pulled three weeks' worth towards the league average of 123.09, with a spread of 23.89. The top six make the playoffs, with ties broken on points for. Every "clinched", "in" and "out" on this page was also checked exactly against all 32 ways the five Week 14 games can go. In 100,000 simulations Hegs never missed, so the real fight is four teams for one place. The model knows nothing about injuries or byes: Arizona and Dallas sit out Week 14, which takes Tyler Allgeier and Trey McBride from Scody and Dak Prescott from Hegs. The WHAT IT TAKES lines for Jake, Conor, Scody and Dara assume Hegs stays in the top six. Hegs only drops out by losing to Dano while at least two 5-8 teams win and pass Hegs on points, and then the two of them with the most points are in.</p>
+</section>
+</main>
+<footer class="foot">
+<nav class="foot-nav" aria-label="Review weeks">
+<a class="foot-link" href="../week-13/">← WEEK 13</a>
+<a class="foot-link" href="../">ALL WEEKS</a>
+</nav>
+<p class="foot-meta">Compiled from the Sleeper API · League 1389724530838114304 · After Week 13, 2026 season</p>
+<a href="#top" class="top-btn">TOP</a>
+</footer>
+<div class="runbar" id="runbar"><button type="button" class="run-btn" data-run="bar"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="3" fill="currentColor"/><path d="M16 1v7M16 24v7M1 16h7M24 16h7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>RUN WEEK 14</button><span class="rb-count">RUNS <b id="bar-count">0</b></span></div>
+<div class="sr-only" id="live" aria-live="polite"></div>
+<script type="application/json" id="hunt-data">
+{
+ "n": 100000,
+ "sigma": 23.89,
+ "leagueMean": 123.09,
+ "shrinkWeeks": 3,
+ "playoffTeams": 6,
+ "teams": {
+  "Jack": {
+   "mu": 137.91,
+   "wins": 10,
+   "pf": 1837.32
+  },
+  "Gorvel": {
+   "mu": 137.92,
+   "wins": 11,
+   "pf": 1837.46
+  },
+  "Ian": {
+   "mu": 109.87,
+   "wins": 2,
+   "pf": 1388.6
+  },
+  "Hegs": {
+   "mu": 128.15,
+   "wins": 6,
+   "pf": 1681.14
+  },
+  "Scody": {
+   "mu": 119.21,
+   "wins": 5,
+   "pf": 1538.06
+  },
+  "Conor": {
+   "mu": 120.85,
+   "wins": 5,
+   "pf": 1564.4
+  },
+  "Dano": {
+   "mu": 112.67,
+   "wins": 8,
+   "pf": 1433.42
+  },
+  "Dara": {
+   "mu": 118.17,
+   "wins": 5,
+   "pf": 1521.42
+  },
+  "Tom": {
+   "mu": 124.77,
+   "wins": 8,
+   "pf": 1627.1
+  },
+  "Jake": {
+   "mu": 121.37,
+   "wins": 5,
+   "pf": 1572.72
+  }
+ },
+ "schedule": [
+  [
+   "Jack",
+   "Gorvel"
+  ],
+  [
+   "Ian",
+   "Dara"
+  ],
+  [
+   "Hegs",
+   "Dano"
+  ],
+  [
+   "Scody",
+   "Jake"
+  ],
+  [
+   "Conor",
+   "Tom"
+  ]
+ ],
+ "hunters": [
+  "Hegs",
+  "Jake",
+  "Conor",
+  "Scody",
+  "Dara"
+ ]
+}
+</script>
+<script id="hunt-model">
+/* One Week 14, drawn from the same model as the odds (road_to_glory.py): each team scores mu + sigma * N(0,1);
+   standings sort on wins, then points for (season + Week 14); the top six are in. */
+(function (root) {
+  function gauss(rand) {
+    var u = 0;
+    while (u === 0) u = rand();
+    var v = rand();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  }
+  function make(D) {
+    var nicks = Object.keys(D.teams);
+    function week(rand) {
+      var score = {}, wins = {}, pf = {};
+      nicks.forEach(function (n) { wins[n] = D.teams[n].wins; pf[n] = D.teams[n].pf; });
+      D.schedule.forEach(function (g) {
+        var a = g[0], b = g[1];
+        score[a] = D.teams[a].mu + D.sigma * gauss(rand);
+        score[b] = D.teams[b].mu + D.sigma * gauss(rand);
+        pf[a] += score[a]; pf[b] += score[b];
+        wins[score[a] > score[b] ? a : b] += 1;
+      });
+      var order = nicks.slice().sort(function (x, y) { return (wins[y] - wins[x]) || (pf[y] - pf[x]); });
+      var inn = {};
+      order.slice(0, D.playoffTeams).forEach(function (n) { inn[n] = true; });
+      return { score: score, wins: wins, pf: pf, order: order, inn: inn };
+    }
+    return { week: week };
+  }
+  root.HuntModel = { make: make, gauss: gauss };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script id="hunt-app">
+(function () {
+  var D = JSON.parse(document.getElementById('hunt-data').textContent);
+  var model = window.HuntModel.make(D);
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var q = new URLSearchParams(location.search);
+  var demo = q.get('demo');
+  var cards = [].slice.call(document.querySelectorAll('.hcard'));
+  var live = document.getElementById('live');
+  var board = document.getElementById('this-run');
+  var runs = 0;
+  var tally = {};
+  D.hunters.forEach(function (h) { tally[h] = 0; });
+  function f2(x) { return x.toFixed(2); }
+
+  /* scenes: pause idle loops off screen, and play a pending hit or miss when a card scrolls into view */
+  function setState(card, s) {
+    card.dataset.s = 'idle';
+    void card.offsetWidth;
+    card.dataset.s = s;
+  }
+  function stampText(card, s) {
+    var inn = s === 'hit';
+    var t = inn ? 'BAGGED: IN' : 'GOT AWAY: OUT';
+    card.querySelector('.ov').textContent = t;
+    card.querySelector('.ov').className = 'ov ' + (inn ? 'in' : 'out');
+    var st = card.querySelector('.stamp');
+    st.className = 'stamp ' + (inn ? 'in' : 'out');
+    st.innerHTML = '<b></b>';
+    st.firstChild.textContent = t;
+  }
+  var io = null;
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var c = e.target.closest('.hcard');
+        c._vis = e.isIntersecting;
+        c.classList.toggle('off', !e.isIntersecting);
+        if (e.isIntersecting && c._pending) { var p = c._pending; c._pending = null; setState(c, p); }
+      });
+    }, { threshold: 0.35 });
+    cards.forEach(function (c) { c._vis = false; c.classList.add('off'); io.observe(c.querySelector('.scene')); });
+  }
+  function playCard(card, s) {
+    stampText(card, s);
+    if (reduce || !io) { card.dataset.s = s; return; }
+    if (card._vis) { card._pending = null; setState(card, s); } else { card._pending = s; }
+  }
+
+  /* run */
+  function run(fromHero) {
+    var w = model.week(Math.random);
+    runs += 1;
+    var inHunters = D.hunters.filter(function (h) { return w.inn[h]; });
+    D.hunters.forEach(function (h, i) {
+      var s = w.inn[h] ? 'hit' : 'miss';
+      if (w.inn[h]) tally[h] += 1;
+      playCard(cards[i], s);
+    });
+    // scoreboard
+    var ul = document.getElementById('games');
+    ul.innerHTML = '';
+    D.schedule.forEach(function (g) {
+      var a = g[0], b = g[1], aw = w.score[a] > w.score[b];
+      var li = document.createElement('li');
+      function side(n, win, cls) {
+        var s = document.createElement('span');
+        s.className = cls + ' ' + (win ? 'w' : 'lo');
+        return s;
+      }
+      var l = side(a, aw, 'l'), r = side(b, !aw, 'r'), v = document.createElement('span');
+      l.innerHTML = ''; r.innerHTML = '';
+      l.appendChild(document.createTextNode(a + ' '));
+      var ln = document.createElement('span'); ln.className = 'n'; ln.textContent = f2(w.score[a]); l.appendChild(ln);
+      var rn = document.createElement('span'); rn.className = 'n'; rn.textContent = f2(w.score[b]);
+      r.appendChild(rn); r.appendChild(document.createTextNode(' ' + b));
+      v.className = 'v'; v.textContent = 'v';
+      li.appendChild(l); li.appendChild(v); li.appendChild(r);
+      ul.appendChild(li);
+    });
+    var res = 'This run: ' + inHunters.join(' and ') + ' take the last two places.';
+    document.getElementById('run-result').textContent = res;
+    var tl = D.hunters.map(function (h) { return h + ' ' + tally[h]; }).join(', ');
+    document.getElementById('run-tally').textContent = 'Your hunts so far (' + runs + ' run' + (runs === 1 ? '' : 's') + '): ' + tl + '.';
+    document.getElementById('bar-count').textContent = runs;
+    board.hidden = false;
+    document.getElementById('nav-run').hidden = false;
+    live.textContent = 'Run ' + runs + '. ' + res;
+    if (fromHero) {
+      var t = document.getElementById('hunters');
+      if (t && t.scrollIntoView) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+  }
+  [].forEach.call(document.querySelectorAll('[data-run]'), function (b) {
+    b.addEventListener('click', function () { run(b.getAttribute('data-run') === 'hero'); });
+  });
+
+  /* sticky bar on phones once the hero button has scrolled away */
+  var bar = document.getElementById('runbar'), heroBtn = document.getElementById('hero-run');
+  if (bar && heroBtn && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      var gone = !es[0].isIntersecting && es[0].boundingClientRect.top < 0;
+      bar.classList.toggle('show', gone);
+      document.body.classList.toggle('has-bar', gone);
+    }).observe(heroBtn);
+  }
+
+  /* review hooks: ?demo=hit|miss|idle forces every card to that end frame; &t=1.4 freezes it 1.4 s in */
+  if (demo === 'hit' || demo === 'miss') {
+    cards.forEach(function (c) {
+      stampText(c, demo); c.dataset.s = demo; c.classList.remove('off');
+      if (q.get('t') !== null) { c.classList.add('seek'); c.style.setProperty('--t', q.get('t') + 's'); } else c.classList.add('end');
+    });
+    if (io) cards.forEach(function (c) { io.unobserve(c.querySelector('.scene')); });
+  } else if (demo === 'idle' && q.get('t') !== null) {
+    cards.forEach(function (c) { c.classList.remove('off'); c.classList.add('seek'); c.style.setProperty('--t', q.get('t') + 's'); });
+    if (io) cards.forEach(function (c) { io.unobserve(c.querySelector('.scene')); });
+  }
+  window.__hunt = { run: run, model: model, cards: cards };
+})();
+
+</script>
+</body>
+</html>

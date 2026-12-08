@@ -131,8 +131,15 @@ for r in NICK:
     need(f"{NICK[r]} {ordn(rank[(1, r)])} → {ordn(rank[(N, r)])}")
     assert f'aria-label="{NICK[r]}: {", ".join(ordn(rank[(w, r)]) for w in M)} after weeks 1 to {N}"' in dash, NICK[r]
 mv = {r: rank[(1, r)] - rank[(N, r)] for r in NICK}
-up, down = max(NICK, key=lambda r: mv[r]), min(NICK, key=lambda r: mv[r])
-need(f"{NICK[up]} has climbed from {ordn(rank[(1, up)])} to {ordn(rank[(N, up)])}"); need(f"{NICK[down]} has fallen from {ordn(rank[(1, down)])} to {ordn(rank[(N, down)])}.")
+ups = sorted(NICK[r] for r in NICK if mv[r] == max(mv.values())); downs = sorted(NICK[r] for r in NICK if mv[r] == min(mv.values()))
+def _mv_need(names, verb):
+    rs = [RIDN[n] for n in names]
+    if len(rs) == 1:
+        r = rs[0]; need(f"{NICK[r]} has {verb} from {ordn(rank[(1, r)])} to {ordn(rank[(N, r)])}")
+    else:
+        parts = [f"{NICK[r]} ({ordn(rank[(1, r)])} to {ordn(rank[(N, r)])})" for r in rs]
+        need(f"{', '.join(parts[:-1])} and {parts[-1]} have each {verb} {abs(mv[rs[0]])} places")
+_mv_need(ups, 'climbed'); _mv_need(downs, 'fallen')
 # the numbers table
 for r in NICK:
     need(f"{W[r]}-{N - W[r]} {f2(PF[r])} {f2(PA[r])} {AP[r]}-{9 * N - AP[r]} {LUCK[r]:+.2f} {f2(LEFT[r])} {PERF[r]} {ADDS[r]} {TRADES[r]} {' '.join(str(rank[(w, r)]) for w in M)}")

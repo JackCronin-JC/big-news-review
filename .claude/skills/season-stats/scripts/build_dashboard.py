@@ -141,10 +141,20 @@ def mini(t):
             f'{ghosts}<polyline class="bm-line" points="{pts}"/>{dots}'
             f'<text class="bm-lab" x="16" y="15" text-anchor="end">1</text><text class="bm-lab" x="16" y="91" text-anchor="end">10</text></svg></figure>')
 bump_html = ''.join(mini(t) for t in by_rank)
-moves = sorted(T.values(), key=lambda t: t['weeks'][0]['rank'] - t['weeks'][-1]['rank'])
-climb, fall = moves[-1], moves[0]
-bump_txt = (f"Position after each week, top of the box is 1st. {climb['nick']} has climbed from {ordn(climb['weeks'][0]['rank'])} to {ordn(climb['weeks'][-1]['rank'])}"
-            + (", without signing a single player" if climb['adds'] == 0 else '') + f". {fall['nick']} has fallen from {ordn(fall['weeks'][0]['rank'])} to {ordn(fall['weeks'][-1]['rank'])}.")
+def _move(t): return t['weeks'][0]['rank'] - t['weeks'][-1]['rank']
+def _move_txt(group, verb, tail=''):
+    # one team: "X has climbed from 10th to 4th"; a tie names every team and its own span
+    if len(group) == 1:
+        t = group[0]
+        return f"{t['nick']} has {verb} from {ordn(t['weeks'][0]['rank'])} to {ordn(t['weeks'][-1]['rank'])}{tail}"
+    parts = [f"{t['nick']} ({ordn(t['weeks'][0]['rank'])} to {ordn(t['weeks'][-1]['rank'])})" for t in group]
+    return f"{', '.join(parts[:-1])} and {parts[-1]} have each {verb} {abs(_move(group[0]))} places"
+_top, _bot = max(_move(t) for t in T.values()), min(_move(t) for t in T.values())
+climbers = sorted((t for t in T.values() if _move(t) == _top), key=lambda t: t['nick'])
+fallers = sorted((t for t in T.values() if _move(t) == _bot), key=lambda t: t['nick'])
+bump_txt = ("Position after each week, top of the box is 1st. "
+            + _move_txt(climbers, 'climbed', ", without signing a single player" if len(climbers) == 1 and climbers[0]['adds'] == 0 else '')
+            + ". " + _move_txt(fallers, 'fallen') + ".")
 
 # ------------------------------------------------------------------ the numbers (table view for everything)
 num_rows = ''.join(

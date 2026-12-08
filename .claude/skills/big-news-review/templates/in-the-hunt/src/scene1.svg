@@ -1,0 +1,72 @@
+<svg class="scn" viewBox="0 0 320 180" role="img" aria-label="The Safari: a golden savanna at sunset. A lion sleeps under an acacia tree, wearing a 5 SEED tag on its tail. A green safari jeep with HEGS on the door idles nearby, its passenger in a pith helmet scanning with binoculars.">
+<defs><linearGradient id="s1sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee8a3a"/><stop offset=".55" stop-color="#ffc766"/><stop offset="1" stop-color="#ffe9a6"/></linearGradient></defs>
+<rect width="320" height="124" fill="url(#s1sky)"/>
+<circle cx="238" cy="106" r="36" fill="#fff0b0" opacity=".4"/>
+<circle cx="238" cy="106" r="23" fill="#fff7d0"/>
+<path d="M0 118Q40 102 92 113T172 109T250 113T320 107V126H0Z" fill="#d68a3c"/>
+<!-- distant giraffe -->
+<g transform="translate(290,119)" fill="#9b6224" stroke="#2a1f16" stroke-width="1" stroke-linejoin="round"><path d="M-9-4Q-9-11-1-11H7Q12-11 12-5V-3H-9Z"/><path d="M7-10L13-30 17-29 12-9Z"/><ellipse cx="17" cy="-31" rx="4.6" ry="2.7" transform="rotate(-20 17 -31)"/><path d="M-7-3V6M-3-3V6M6-3V6M10-3V6" stroke-width="1.6"/><path d="M-9-8Q-13-6-12-1" fill="none"/></g>
+<rect y="122" width="320" height="58" fill="#dca64a"/>
+<rect y="150" width="320" height="30" fill="#c98e36"/>
+<g stroke="#b57a28" stroke-width="1.2" stroke-linecap="round" fill="none"><path d="M20 160l2-5M24 160l-1-5M120 168l2-5M124 168l-1-5M150 158l2-5M300 166l2-5M304 166l-1-5M12 172l2-5M232 170l2-5"/></g>
+<g class="s1-shim" fill="none" stroke="#fff" stroke-width="1.2" opacity=".5"><path d="M-20 123q10-3 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0"/><path d="M-30 129q10 3 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0" opacity=".6"/></g>
+<!-- acacia -->
+<ellipse cx="62" cy="142" rx="44" ry="5" fill="#2a1f16" opacity=".18"/>
+<path class="o" fill="#6b4423" d="M59 140C59 124 56 112 51 98L58 96C62 108 66 122 69 140Z"/>
+<path class="ol" d="M57 100L36 93M62 97L88 91"/>
+<ellipse class="o" cx="38" cy="92" rx="25" ry="7" fill="#5d7824"/>
+<ellipse class="o" cx="90" cy="91" rx="24" ry="7" fill="#5d7824"/>
+<ellipse class="o" cx="62" cy="86" rx="38" ry="10" fill="#6f8a2e"/>
+<ellipse cx="62" cy="82" rx="26" ry="4" fill="#8aa83c"/>
+<!-- jeep: back layer (seats, guide, Hegs) -->
+<g class="s1-jb">
+<path class="ol" stroke-width="2.2" d="M182 126V102H238V126"/>
+<rect class="o" x="180" y="108" width="6" height="20" fill="#7a5230"/><rect class="o" x="180" y="123" width="26" height="6" fill="#8e6238"/>
+<rect class="o" x="224" y="112" width="5" height="16" fill="#7a5230"/><rect class="o" x="222" y="123" width="20" height="6" fill="#8e6238"/>
+<g><rect class="o" x="234" y="116" width="8" height="12" fill="#6a8f4a"/><circle class="o" cx="238" cy="111" r="4.6" fill="#e9b88a"/><ellipse class="o" cx="238" cy="107.4" rx="8.5" ry="2.1" fill="#b99a5b"/><path class="o" d="M233 107.4Q233 101 238 101Q243 101 243 107.4Z" fill="#c9ab6a"/></g>
+<path class="ol" d="M246 124L248 116" stroke-width="2"/>
+</g>
+<!-- lion -->
+<g transform="translate(60,134)"><g class="s1-lion">
+<g class="s1-tailg" transform="translate(-27,-13)"><path class="ol" d="M8 15C0 14-1 7 0 0" stroke-width="1.6" transform="translate(0,0)"/><circle class="o" r="3.2" fill="#a8591d"/>
+<g class="s1-tag"><path class="ol" d="M0 -3L-1 -9" stroke-width="1"/><g transform="rotate(-10 0 -9)"><rect class="o" x="-17" y="-22" width="34" height="13" rx="2" fill="#fffbe6"/><text x="0" y="-12" font-size="11.5" fill="#14211B">5 SEED</text></g></g></g>
+<g class="s1-breath">
+<ellipse class="o" cx="0" cy="0" rx="20" ry="9" fill="#e2a343"/><ellipse class="o" cx="-10" cy="6" rx="8" ry="4.5" fill="#d6962f"/>
+</g>
+<ellipse class="o" cx="14" cy="8" rx="8" ry="3.3" fill="#efbd62"/>
+<g class="s1-head" transform="translate(22,-3)">
+<circle class="o" r="12.5" fill="#a8591d"/><circle class="o" cx="-6" cy="-10" r="3" fill="#a8591d"/><circle class="o" cx="8" cy="-10" r="3" fill="#a8591d"/>
+<circle class="o" cx="1.5" cy="1" r="8.4" fill="#efbd62"/>
+<ellipse class="o" cx="2" cy="5.5" rx="5" ry="3.4" fill="#f8dc98"/>
+<path class="o" d="M-0.6 2.6h5.2l-2.6 3z" fill="#4a2a1a"/>
+<g class="s1-eyec"><path class="ol" d="M-4.5 -2.2q2.2 2.2 4.4 0M3.6 -2.2q2.2 2.2 4.4 0"/></g>
+<g class="s1-eyeo"><circle class="o" cx="-2.3" cy="-2" r="2.3" fill="#fff"/><circle class="o" cx="5.8" cy="-2" r="2.3" fill="#fff"/><circle cx="-1.7" cy="-2" r="1" fill="#2a1f16"/><circle cx="6.4" cy="-2" r="1" fill="#2a1f16"/></g>
+<ellipse class="s1-mouth o" cx="2" cy="8.4" rx="3.6" ry="3" fill="#8b2a2a"/>
+</g>
+<g class="s1-z" fill="#fff" stroke="#2a1f16" stroke-width=".7"><text class="s1-z1" x="44" y="-14" font-size="10">z</text><text class="s1-z2" x="50" y="-24" font-size="13">Z</text><text class="s1-z3" x="58" y="-36" font-size="16">Z</text></g>
+</g></g>
+<!-- jeep: front layer -->
+<g class="s1-jf">
+<path class="o" fill="#3f8a52" d="M176 127H244L248 121H268Q274 121 274 127V141Q274 145 270 145H180Q176 145 176 141Z"/>
+<rect x="214" y="130" width="26" height="14" rx="2" fill="none" stroke="#25562f" stroke-width="1.3"/>
+<text x="227" y="141" font-size="12.5" fill="#fff" stroke="#14211B" stroke-width=".6" paint-order="stroke">HEGS</text>
+<path d="M244 127L250 108L252.5 108L248 127Z" fill="#bfe3ee" stroke="#2a1f16" stroke-width="1.2" stroke-linejoin="round"/>
+<circle class="o" cx="272" cy="130" r="3" fill="#ffe27a"/><rect class="o" x="270" y="139" width="7" height="4" rx="1" fill="#9aa09a"/>
+<circle cx="194" cy="146" r="12" fill="#1f2a24"/><circle cx="256" cy="146" r="12" fill="#1f2a24"/>
+<g transform="translate(194,147)"><g class="s1-wh"><circle class="o" r="10" fill="#2b2b2b"/><circle r="4.5" fill="#c4cbcc" stroke="#2a1f16" stroke-width="1"/><path d="M-4.5 0H4.5M0-4.5V4.5" stroke="#2a1f16" stroke-width="1.2"/></g></g>
+<g transform="translate(256,147)"><g class="s1-wh"><circle class="o" r="10" fill="#2b2b2b"/><circle r="4.5" fill="#c4cbcc" stroke="#2a1f16" stroke-width="1"/><path d="M-4.5 0H4.5M0-4.5V4.5" stroke="#2a1f16" stroke-width="1.2"/></g></g>
+</g>
+<!-- Hegs, in the jeep, in front of the lion -->
+<g class="s1-jb2">
+<rect class="o" x="207" y="101" width="12" height="27" fill="#d2b068"/><rect x="209" y="108" width="4" height="4" fill="none" stroke="#2a1f16" stroke-width=".9"/>
+<circle class="o" cx="213" cy="93" r="5.6" fill="#f0c39a"/>
+<ellipse class="o" cx="213" cy="90.5" rx="10.5" ry="2.5" fill="#e0d09a"/><path class="o" d="M205.4 90.5Q205.4 80.4 213 80.4Q220.6 80.4 220.6 90.5Z" fill="#efe3b8"/>
+<g class="s1-bino"><path class="ol" stroke="#d2b068" stroke-width="4.2" d="M217 105L223 97"/><rect class="o" x="220" y="92.5" width="4.6" height="7" rx="1" fill="#33383a"/><rect class="o" x="225.8" y="92.5" width="4.6" height="7" rx="1" fill="#33383a"/><circle cx="222.3" cy="92.5" r="1.6" fill="#8fd0e8" stroke="#2a1f16" stroke-width=".7"/><circle cx="228.1" cy="92.5" r="1.6" fill="#8fd0e8" stroke="#2a1f16" stroke-width=".7"/></g>
+</g>
+<!-- dust, bubble, burst, ticket -->
+<g class="s1-dust" fill="#f3d9a0" stroke="#2a1f16" stroke-width="1"><circle class="s1-d1" cx="172" cy="142" r="7"/><circle class="s1-d2" cx="164" cy="146" r="9"/><circle class="s1-d3" cx="156" cy="142" r="6"/></g>
+<g class="s1-roar" transform="translate(92,92)"><g class="s1-roarin"><path class="o" fill="#FFE066" d="M0-17L5-10 13-14 11-5 20-2 12 3 16 11 7 9 3 18-2 10-10 15-9 6-18 2-10-3-14-11-5-9Z"/><text y="4" font-size="13" fill="#B3261E">ROAR!</text></g></g>
+<g transform="translate(206,86)"><g class="s1-bu"><g class="s1-st" style="--dx:-30px;--dy:-14px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:30px;--dy:-18px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:-14px;--dy:-34px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:16px;--dy:-38px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:-38px;--dy:6px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g><g class="s1-st" style="--dx:40px;--dy:4px"><use href="#star" x="-6" y="-6" width="12" height="12"/></g></g></g>
+<g transform="translate(206,62)"><g class="tk s1-tk"><use href="#tkt" x="-26" y="-13" width="52" height="26"/></g></g>
+<g class="s1-tw"><use href="#star" x="168" y="52" width="9" height="9"/><use href="#star" x="240" y="48" width="8" height="8"/><use href="#star" x="236" y="80" width="7" height="7"/></g>
+</svg>

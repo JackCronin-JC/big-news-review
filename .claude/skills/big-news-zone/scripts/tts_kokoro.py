@@ -15,6 +15,13 @@ from misaki import en
 from kokoro_onnx import Kokoro
 
 LEXICON = {
+    # Week 13 additions
+    "Jefferson": "ʤˈɛfəɹsən",
+    "Ladd": "lˈæd",
+    "Tate": "tˈAt",
+    "Shakir": "ʃəkˈɪɹ",               # shuh-KEER
+    "Khalil": "kɑlˈil",
+    "McConkey": "məkˈɑŋki",           # muh-KON-kee
     # Week 12 additions
     "Barkley": "bˈɑɹkli",
     "Chig": "ʧˈɪɡ",

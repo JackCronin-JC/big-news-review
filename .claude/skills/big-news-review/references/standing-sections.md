@@ -11,6 +11,7 @@ not copied from the last page.
 3. The bench chart (`#yards`)
 4. Lost episodes (inside `#stories`)
 5. Retired: Nobody's team
+6. In the Hunt (`in-the-hunt/`)
 
 ## 1. Trade Talk (`#deal`)
 
@@ -89,3 +90,20 @@ skipped week. The chips skip those weeks.
 From Week 8 to Week 9 the page carried "Nobody": the best legal lineup of players on no roster
 that week. The editor dropped it on 2026-12-03. Don't bring it back, and don't call back to it
 unless asked.
+
+## 6. In the Hunt (`in-the-hunt/`)
+
+A standalone page the editor asked for after Week 13: every team still in the playoff hunt gets
+an animated hunting scene matched to its odds (Week 13: Hegs on safari, Jake the bowhunter,
+Conor's duck hunt, Scody's royal falconry, Dara in the ice age), plus the Trophy Room (clinched),
+Out of Season (eliminated), and a RUN WEEK N+1 button that plays one draw of the Road to Glory
+model in the browser and makes each hunter bag the quarry or lose it.
+
+- Build: `templates/in-the-hunt/` (`src/` scenes, CSS and scripts; `build_hunt.py` generates the
+  model constants from `odds{N}.json`; `check_hunt.py` re-derives every claim; `sim_check.js`
+  runs the page's own model). `?demo=hit|miss|idle` freezes every scene for screenshots.
+- Hunters are original cartoons with the manager's name on them. No real person's likeness: the
+  editor asked for a bowhunter "like Joe Rogan" and got a generic camo bowhunter. No gore: a hit
+  turns the quarry into a playoff ticket.
+- The week page links to it from the nav and Road to Glory, and `index.html` carries a banner.
+  Whether it returns after the regular season is the editor's call.

@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big News Review — Week 13</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Dont tell your motha, Week 13: Dara&#x27;s 68.90 is the lowest score of the season, Tom wins with 88.06, Ja&#x27;Marr Chase scores 30.20 against Jake, Jack and Gorvel are 0.14 apart, plus Trade Talk, Road to Glory and the new In the Hunt page with one week to go.">
+<meta property="og:title" content="Big News Review — Week 13">
+<meta property="og:description" content="Dont tell your motha, Week 13: Dara&#x27;s 68.90 is the lowest score of the season, Tom wins with 88.06, Ja&#x27;Marr Chase scores 30.20 against Jake, Jack and Gorvel are 0.14 apart, plus Trade Talk, Road to Glory and the new In the Hunt page with one week to go.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E3B24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,400;0,600;0,700;1,400&family=Staatliches&display=swap">
+<style>
+:root{
+  --bg:#FBFBF7;
+  --surface:#FFFFFF;
+  --turf:#0E3B24;
+  --turf-2:#175C37;
+  --flag:#FFC629;
+  --on-flag:#14211B;
+  --pigskin:#8C4A24;
+  --ink:#14211B;
+  --ink-2:#5A6560;
+  --line:#D8DDD8;
+  --good:#175C37;
+  --mid:#B9821A;
+  --bad:#B3261E;
+  --target:#B9821A;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) {
+  --bg:#0C1410; --surface:#131E18; --turf:#48B87A; --turf-2:#2E8C55; --flag:#FFD14D;
+  --pigskin:#C87B44; --ink:#EAF1EC; --ink-2:#9BAAA1; --line:#25352C;
+  --good:#48B87A; --mid:#E0A83A; --bad:#FF6B5E; --target:#FFD14D;
+} }
+:root[data-theme="dark"]{
+  --bg:#0C1410; --surface:#131E18; --turf:#48B87A; --turf-2:#2E8C55; --flag:#FFD14D;
+  --pigskin:#C87B44; --ink:#EAF1EC; --ink-2:#9BAAA1; --line:#25352C;
+  --good:#48B87A; --mid:#E0A83A; --bad:#FF6B5E; --target:#FFD14D;
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
+h1,h2,h3,h4,h5,h6,.Staatliches{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;letter-spacing:.02em;text-transform:uppercase}
+h1{font-size:clamp(26px,7vw,40px);margin:.5em 0}
+h3{font-size:clamp(20px,5vw,28px);margin:.5em 0}
+.wrap{width:min(100%,1180px);margin-inline:auto;padding-inline:20px}
+.paragraph{max-width:62ch}
+.hero{position:relative;background:var(--turf);color:var(--surface);padding-block:1.75rem;background:var(--turf);background-image:repeating-linear-gradient(90deg,var(--turf) 0 60px,var(--turf-2) 60px 120px)}
+.hero-meta{font-size:14px;margin-bottom:.5em;opacity:.9}
+.hero h1{margin:0 0 .75rem}
+.hero-intro{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--surface)}
+.week-nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem}
+.week-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border:2px solid currentColor;border-radius:3px;color:inherit;text-decoration:none;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:14px;letter-spacing:.02em}
+@media (prefers-reduced-motion:no-preference){ .week-chip{transition:background-color .15s ease,color .15s ease} }
+.week-chip:hover,.week-chip[aria-current="page"]{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.week-chip:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.endzone-hatch{display:flex;gap:3px;padding:0 20px;height:10px;overflow:hidden}
+.endzone-tick{flex:1;height:100%;background:var(--flag);transform:skewX(-20deg);transform-origin:left}
+.nav{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:2px solid var(--turf);overflow-x:hidden}
+.nav-list{list-style:none;margin:0;padding:0;display:flex;white-space:nowrap}
+.nav-link{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding-inline:14px;text-decoration:none;color:var(--turf);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:14px}
+@media (prefers-reduced-motion:no-preference){ .nav-link{transition:background-color .15s ease} }
+.nav-link:hover{background-color:var(--flag);color:var(--on-flag)}
+@media (hover:hover){ .nav-link{text-decoration:underline;text-decoration-color:var(--flag)} }
+.nav-link:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.statstrip{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding-block:1.75rem}
+@media (min-width:820px){ .statstrip{grid-template-columns:repeat(4,1fr)} }
+.stattile{background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:12px}
+@media (prefers-reduced-motion:no-preference){ .stattile{transition:border-color .15s ease,transform .15s ease} }
+@media (hover:hover){ .stattile:hover{border-color:var(--turf);transform:translateY(-2px)} }
+.stat-num{font-size:clamp(30px,9vw,52px);line-height:1;font-variant-numeric:tabular-nums;color:var(--turf);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;letter-spacing:.02em}
+.stat-label{font-size:12px;color:var(--ink-2);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;letter-spacing:.02em;margin-top:4px}
+.stat-sub{font-size:13px;margin-top:4px;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;color:var(--ink-2)}
+.hashrule{display:flex;justify-content:space-between;padding-block:1.75rem;overflow:hidden}
+.hashtick{width:2px;height:10px;background:var(--line)}
+.hashtick.tall{height:14px;background:var(--turf)}
+#stars{padding-block:1.75rem}
+.star-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:.75rem;padding-block:1.25rem;border-bottom:1px solid var(--line)}
+.star-row:last-child{border-bottom:none}
+.badge{display:inline-grid;place-items:center;min-width:46px;padding:4px 8px;background:var(--turf);color:var(--surface);font-family:Staatliches;font-size:15px;border-radius:3px;margin-right:8px;clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%);padding-bottom:6px}
+.star-head{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(20px,5.5vw,26px);letter-spacing:.02em;margin:0}
+.star-team{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;color:var(--ink-2);margin-top:4px}
+.pill{padding:3px 9px;border-radius:3px;background:var(--turf);color:var(--surface);font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:16px;letter-spacing:.02em;font-variant-numeric:tabular-nums;margin-left:auto}
+.star-caption,.star-mgr{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.star-hl{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:18px;color:var(--pigskin);letter-spacing:.02em;margin:.5em 0 0}
+.star-mgr{margin-top:.5em}
+#stories{padding-block:1.75rem}
+.story-title{display:inline-block;padding:3px 8px;background:var(--flag);color:var(--on-flag);font-family:Staatliches;font-size:12px;letter-spacing:.02em;margin-bottom:.5em;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%);padding-right:28px}
+.story-head{font-size:clamp(20px,5vw,28px);color:var(--ink);margin:.5em 0}
+.story-caption{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;color:var(--ink);margin:0}
+.story-who{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:18px;color:var(--turf);margin-top:0.5em}
+.story-figs{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem;margin-top:.75rem}
+.fig-tile{background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:12px}
+.fig-num{font-size:clamp(24px,7vw,36px);font-family:Staatliches;color:var(--turf);font-variant-numeric:tabular-nums}
+.fig-label{font-size:12px;color:var(--ink-2);font-family:Staatliches;letter-spacing:.02em}
+.bench-list{list-style:none;margin:0;padding:0;font-size:13px;font-family:Chivo}
+.bench-item{display:flex;justify-content:space-between;margin-bottom:.25rem}
+.bench-item span:last-child{font-family:Staatliches;font-size:16px}
+.badbeat-num{font-size:clamp(64px,22vw,120px);font-family:Staatliches;color:var(--bad);line-height:.85;font-variant-numeric:tabular-nums;margin:.5em 0}
+@media (min-width:820px){ .badbeat-num{grid-column:1/-1} }
+#results{padding-block:1.75rem}
+.fix{border-bottom:1px solid var(--line)}
+.fix:last-child{border-bottom:none}
+.fix-row{display:grid;gap:.3rem;padding:10px 0}
+.fix-row.win{border-left:3px solid var(--flag)}
+.statstrip{width:min(100%,1180px);margin-inline:auto;padding-inline:20px}@media (min-width:900px){ .duo{width:min(100%,1180px);margin-inline:auto;padding-inline:20px} }
+.fix-row{font-family:Chivo,'Helvetica Neue',Arial,sans-serif}.fix-row.win{padding-left:10px}.tbl td:nth-child(3){white-space:nowrap}
+.fix-home,.fix-away{flex:1;display:flex;justify-content:space-between;align-items:center}
+.fix-score{font-family:Staatliches;font-size:20px;font-variant-numeric:tabular-nums}
+.fix-win{font-weight:700;color:var(--ink)}
+.fix-loss{color:var(--ink-2)}
+.final-chip{display:inline-flex;align-items:center;padding:2px 6px;border-radius:2px;background:var(--line);color:var(--ink-2);font-family:Staatliches;font-size:10px;letter-spacing:.02em;margin-left:8px}
+#table{padding-block:1.75rem}
+.scroll{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th,.tbl td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+.tbl th{font-family:Staatliches;font-size:14px;color:var(--ink-2);letter-spacing:.02em;border-bottom:2px solid var(--turf);text-transform:uppercase}
+.tbl td{font-size:15px;font-family:Chivo}
+.tbl-num{font-family:Staatliches;font-size:16px;font-variant-numeric:tabular-nums;text-align:right}
+.tbl-owner{font-size:12px;color:var(--ink-2);font-family:Chivo}
+.tbl-move{font-family:Staatliches;font-size:13px;font-variant-numeric:tabular-nums}
+.tbl-move.up{color:var(--good)}
+.tbl-move.down{color:var(--bad)}
+.tbl-move.flat{color:var(--ink-2)}
+.yard-desc{font-family:Staatliches;font-size:13px;font-family:Chivo;color:var(--ink-2);margin-bottom:1rem}
+#injuries{padding-block:1.75rem}
+.inj-row{display:flex;flex-direction:column;gap:.5rem;padding-block:1rem;border-bottom:1px solid var(--line)}
+.inj-row:last-child{border-bottom:none}
+.inj-chip{align-self:flex-start;padding:3px 8px;border-radius:3px;font-family:Staatliches;font-size:12px;letter-spacing:.02em}
+.inj-chip.serious{background:var(--bad);color:var(--surface)}
+.inj-chip.quar{background:var(--mid);color:var(--surface)}
+.inj-player{font-family:Staatliches;font-size:18px;letter-spacing:.02em}
+.inj-meta{font-size:13px;color:var(--ink-2);font-family:Chivo}
+.inj-quip{font-style:italic;font-size:13px;color:var(--ink-2);font-family:Chivo;margin-top:.25rem}
+#extra{padding-block:1.75rem}
+.side-note{margin-bottom:.75rem}
+.side-head{font-family:Staatliches;font-size:18px;color:var(--pigskin);letter-spacing:.02em;margin-bottom:.5em}
+.side-txt{font-family:Chivo;font-size:15px;color:var(--ink);line-height:1.6}
+.foot{padding-block:1.75rem;text-align:center}
+.foot-intro{font-family:Chivo;font-size:15px;font-style:italic;margin-bottom:.75rem}
+.foot-meta{font-size:12px;color:var(--ink-2);font-family:Chivo;margin-bottom:1rem}
+.foot-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:1rem}
+.foot-link{display:inline-flex;align-items:center;min-height:40px;padding:0 13px;border:2px solid var(--line);border-radius:3px;text-decoration:none;color:var(--turf);font-family:Staatliches;font-size:14px;letter-spacing:.02em}
+.foot-link:hover{border-color:var(--flag);background:var(--flag);color:var(--on-flag)}
+.foot-link:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.top-btn{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:var(--turf);color:var(--surface);font-family:Staatliches;font-size:16px;letter-spacing:.02em;border-radius:3px;padding:0 16px}
+.top-btn:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.sec-head{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(24px,6.5vw,34px);letter-spacing:.02em;color:var(--turf);margin:0 0 .75rem;display:flex;align-items:center;gap:8px}
+.ball-marker{width:18px;height:18px;display:inline-block}
+@media (hover:hover){ @media (prefers-reduced-motion:no-preference){ .star-row{transition:border-color .15s ease,transform .15s ease} } }
+@media (hover:hover){ @media (prefers-reduced-motion:no-preference){ .stattile:hover{border-color:var(--turf);transform:translateY(-2px)} } }
+@media (min-width:820px){ @media (hover:hover){ @media (prefers-reduced-motion:no-preference){ .star-row:hover{border-color:var(--turf);transform:translateY(-2px)} } } }
+@media (min-width:820px){ @media (hover:hover){ @media (prefers-reduced-motion:no-preference){ #stars .star-row:hover{border-color:var(--turf);transform:translateY(-2px)} } } }
+#table .duo-col{padding-bottom:20px}
+@media (min-width:900px){ .duo{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem} #results,#table{padding-bottom:0} }
+.gameball{display:inline-flex;align-items:center;padding:4px 8px;background:var(--flag);color:var(--on-flag);font-family:Staatliches;font-size:12px;letter-spacing:.02em;border:2px solid var(--on-flag);transform:rotate(-4deg);margin-left:12px}
+.penalty-flag{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin-right:8px}
+#stars .duo-col{padding-bottom:20px}
+.hero-goalpost{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:120px;height:200px;opacity:0.18;pointer-events:none}
+@media (max-width:819px){ .hero-goalpost{display:none} }
+@media (min-width:820px){
+  #stars{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 2rem;align-items:start}
+  #stars>.sec-head{grid-column:1/-1}
+  #stories{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 2rem;align-items:start}
+  #stories>.sec-head{grid-column:1/-1}
+  #stories>.story-block:has(.badbeat-num){grid-column:1/-1}
+  #injuries{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem 2rem;align-items:start}
+  #injuries>.sec-head,#injuries>.yard-desc{grid-column:1/-1}
+  #extra{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;align-items:start}
+  #extra>.sec-head{grid-column:1/-1}
+}
+@media (min-width:1100px){
+  #stars{grid-template-columns:repeat(3,1fr)}
+}
+.star-row{display:grid;grid-template-columns:auto 1fr auto;column-gap:.6rem;row-gap:.35rem;align-items:center}
+.star-row>.badge{grid-column:1;grid-row:1;margin:0}
+.star-row>.star-head{grid-column:2;grid-row:1;margin:0}
+.star-row>.pill{grid-column:3;grid-row:1;justify-self:end;margin:0}
+.star-row>.star-team{grid-column:1/-1;grid-row:2}
+.star-row>.star-hl{grid-column:1/-1;grid-row:3}
+.star-row>.star-caption{grid-column:1/-1;grid-row:4}
+.star-row>.star-mgr{grid-column:1/-1;grid-row:5}
+.big-split{grid-template-columns:1fr}@media (min-width:640px){ .big-split{grid-template-columns:repeat(2,1fr)} }.big-split .fig-label{margin-bottom:.5rem}.zone-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:2px solid var(--line);border-radius:4px}
+#yards{padding-block:1.75rem}
+.bc-lede{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:17px;font-weight:700;color:var(--ink);margin:0 0 .6rem;max-width:62ch}
+.bc-key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;list-style:none;margin:0 0 1rem;padding:0;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--ink-2)}
+.bc-key li{display:inline-flex;align-items:center;gap:7px}
+.bc-sw{display:inline-block;width:14px;height:14px;border-radius:3px}
+.bc-sw.scored,.sb-row.scored .sb-bar{background:var(--turf)}
+.bc-sw.bench,.sb-row.bench .sb-bar{background:color-mix(in srgb,var(--ink-2) 55%,transparent)}
+.bc-sw.best,.sb-row.best .sb-bar{background:var(--target)}
+.bc-grid{display:grid;gap:12px}
+@media (min-width:900px){ .bc-grid{grid-template-columns:repeat(2,1fr);gap:16px;align-items:start} }
+.sb{background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:12px 14px 10px}
+.sb.flip{border-left:6px solid var(--bad)}
+.sb-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:10px;margin-bottom:10px}
+.sb-res{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:3px;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:16px}
+.sb-res.w{background:var(--turf);color:var(--surface)}
+.sb-res.l{border:2px solid var(--line);color:var(--ink-2)}
+.sb-name{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:21px;line-height:1.05;letter-spacing:.02em;color:var(--ink)}
+.sb-team{display:block;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0;text-transform:none;color:var(--ink-2);line-height:1.3;margin-top:2px}
+.sb-left{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--ink-2);text-align:right;max-width:11em}
+.sb-row{display:grid;grid-template-columns:3.6rem minmax(0,1fr);align-items:center;column-gap:8px;margin-bottom:6px}
+.sb-lab{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:14px;letter-spacing:.02em;color:var(--ink-2)}
+.sb-track{display:flex;align-items:center;gap:8px}
+.sb-bar{display:block;height:20px;border-radius:0 4px 4px 0;flex:none}
+.sb-val{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sb-flag{margin:8px 0 2px;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:700;color:var(--ink)}
+.sb-flag::before{content:"";display:inline-block;width:10px;height:10px;margin-right:7px;border-radius:2px;background:var(--bad)}
+.bc-total{background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:14px}
+.bc-total .stat-label{margin:0}
+.bc-total-num{margin:4px 0 10px;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(40px,11vw,56px);line-height:1;color:var(--turf)}
+.bc-weeks{display:flex;list-style:none;margin:0;padding:0}
+.bc-weeks li{display:flex;flex-direction:column;align-items:center}
+.bc-wplot{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:76px;height:88px;border-bottom:1px solid var(--line)}
+.bc-wbar{display:block;width:24px;border-radius:4px 4px 0 0;background:color-mix(in srgb,var(--ink-2) 40%,transparent)}
+.bc-weeks li.now .bc-wbar{background:var(--turf)}
+.bc-wv{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:13px;color:var(--ink-2);margin-bottom:3px}
+.bc-weeks li.now .bc-wv{color:var(--ink)}
+.bc-wl{margin-top:5px;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:11px;color:var(--ink-2);white-space:nowrap}
+.bc-total-txt{margin:12px 0 0;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.5;font-style:italic;color:var(--ink-2)}
+
+#stories>.story-block.wide{grid-column:1/-1}
+#stories>.story-block.half{grid-column:auto}
+.deal{background:var(--surface);border:3px solid var(--flag);border-radius:4px;padding:16px}
+.deal-grid{display:grid;grid-template-columns:1fr;gap:.75rem;margin:.9rem 0 1rem}
+@media (min-width:640px){ .deal-grid{grid-template-columns:repeat(2,1fr)} }
+.deal-side{border:2px solid var(--line);border-radius:4px;padding:12px;background:var(--bg)}
+.deal-side .fig-label{margin-bottom:.5rem}
+.deal-total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--turf);margin-top:.5rem;padding-top:.4rem;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;letter-spacing:.02em}
+.deal-total span:first-child{font-size:12px;color:var(--ink-2)}
+.deal-total span:last-child{font-size:30px;line-height:1;color:var(--turf);font-variant-numeric:tabular-nums}
+.deal-verdict{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:.9rem 0}
+.deal-verdict .fig-tile{padding:10px 8px}
+.deal-verdict .fig-num{font-size:clamp(22px,6.5vw,36px)}
+.deal-verdict .fig-label{font-size:11px;line-height:1.3}
+@media (min-width:640px){ .deal-verdict{gap:.75rem} .deal-verdict .fig-tile{padding:12px} .deal-verdict .fig-label{font-size:12px} }
+@media (max-width:819px){ .deal,.rumour{margin-block:1.25rem} }
+.deal-other{margin-top:1rem;padding-top:1rem;border-top:2px dashed var(--line)}
+.deal .story-caption+.story-caption{margin-top:.75rem}
+.rumour-quote{margin:.75rem 0 1rem;padding:14px 16px;border-left:6px solid var(--bad);background:var(--surface);border-radius:0 4px 4px 0}
+.rumour-quote p{margin:0;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:clamp(22px,6vw,34px);line-height:1.15;letter-spacing:.02em;color:var(--ink)}
+.rumour-quote footer{margin-top:.5rem;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:14px;font-style:italic;color:var(--ink-2)}
+.bc-weeks.five{justify-content:space-between}
+.bc-weeks.five li{flex:1 1 0;min-width:0}
+.bc-weeks.five .bc-wplot{width:100%}
+
+.tt{margin:1rem 0}
+.tt .bc-key{margin-bottom:.6rem}
+.tt-week{border-top:2px solid var(--line);padding-top:.55rem;margin-top:.55rem}
+.tt-week.total{border-top:3px solid var(--turf)}
+.tt-wk{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 .4rem;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:16px;letter-spacing:.03em;color:var(--ink)}
+.tt-wk span{font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:13px;letter-spacing:0;color:var(--ink-2);text-align:right}
+.tt-tbl{width:100%;min-width:0}
+.tt-tbl td,.tt-tbl th{padding-left:6px;padding-right:6px}
+.tt-tbl td.tbl-num,.tt-tbl th.tbl-num{white-space:nowrap;text-align:right}
+.tt-tbl .tt-side td{font-weight:700;border-top:2px solid var(--turf)}
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.bc-weeks.eight .bc-wv{font-size:11px}
+.bc-weeks.eight .bc-wl{font-size:10px}
+.bc-weeks.eight .bc-wbar{width:18px}
+.tt-tbl td.nb-won{font-weight:700}
+.tt-tbl.tt-wide td,.tt-tbl.tt-wide th{padding-left:3px;padding-right:3px}
+.tt-tbl.tt-wide td:first-child{font-size:13px;line-height:1.25}
+.tt-tbl.tt-wide td.tbl-num{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:15px}
+.tt-tbl.tt-wide th{font-size:12px}
+@media (max-width:640px){ #stories .story-block{margin-bottom:1.75rem} }
+
+.bc-weeks.nine .bc-wv{font-size:10px}
+.bc-weeks.nine .bc-wl{font-size:9.5px}
+.bc-weeks.nine .bc-wbar{width:16px}
+#glory{padding-block:1.75rem}
+.gl-list{display:grid;gap:10px;margin-top:.25rem}
+@media (min-width:900px){ .gl-list{grid-template-columns:repeat(2,1fr);gap:12px 16px} }
+.gl{background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:10px 12px 9px}
+.gl-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.gl-name{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:21px;line-height:1.05;letter-spacing:.02em;color:var(--ink)}
+.gl-name .sb-team{display:inline;margin-left:6px}
+.gl-rec{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:17px;color:var(--ink-2);white-space:nowrap}
+.gl-track{display:flex;align-items:center;gap:8px;margin:7px 0 5px}
+.gl-rail{flex:1;min-width:0;height:22px;border-radius:4px;background:color-mix(in srgb,var(--line) 70%,transparent)}
+.gl-bar{display:block;height:100%;border-radius:4px;background:var(--turf)}
+.gl-val{flex:none;min-width:4.4em;text-align:right;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums}
+.gl-sub{margin:0;font-family:Chivo,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;color:var(--ink-2)}
+.gl-notes{display:grid;gap:.25rem 2rem;margin-top:1.25rem}
+@media (min-width:820px){ .gl-notes{grid-template-columns:repeat(2,1fr)} }
+
+.bc-weeks.twelve .bc-wv{font-size:8.5px;letter-spacing:-.02em}
+.bc-weeks.twelve .bc-wl{font-size:8.5px;white-space:nowrap}
+.bc-weeks.twelve .bc-wbar{width:12px}
+@media (min-width:700px){ .bc-weeks.twelve .bc-wv{font-size:10px} .bc-weeks.twelve .bc-wl{font-size:9.5px} .bc-weeks.twelve .bc-wbar{width:16px} }
+.gl.in .gl-bar{background:var(--turf)}
+.gl.out .gl-val{color:var(--ink-2)}
+.gl-tag{display:inline-block;margin-left:8px;padding:1px 6px;border-radius:3px;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:13px;letter-spacing:.04em;vertical-align:2px;background:var(--line);color:var(--ink)}
+.ledger-deal{font-size:13px;line-height:1.35}
+.ledger-deal b{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-weight:400;font-size:15px;letter-spacing:.02em}
+
+.bc-weeks.twelve .bc-wv{font-size:8.5px;letter-spacing:-.02em}
+.bc-weeks.twelve .bc-wl{font-size:8.5px;white-space:nowrap}
+.bc-weeks.twelve .bc-wbar{width:12px}
+.bc-weeks.thirteen .bc-wv{font-size:8px;letter-spacing:-.04em}
+.bc-weeks.thirteen .bc-wl{font-size:8px;letter-spacing:-.02em}
+.bc-weeks.thirteen .bc-wbar{width:11px}
+@media (min-width:700px){ .bc-weeks.twelve .bc-wv{font-size:10px} .bc-weeks.twelve .bc-wl{font-size:9.5px} .bc-weeks.twelve .bc-wbar{width:16px}
+  .bc-weeks.thirteen .bc-wv{font-size:10px;letter-spacing:-.02em} .bc-weeks.thirteen .bc-wl{font-size:9.5px;letter-spacing:0} .bc-weeks.thirteen .bc-wbar{width:16px} }
+.hunt-cta{border-left:4px solid var(--flag)}
+.gl.in .gl-bar{background:var(--turf)}
+.gl.out .gl-val{color:var(--ink-2)}
+.gl-tag{display:inline-block;margin-left:8px;padding:1px 6px;border-radius:3px;font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-size:13px;letter-spacing:.04em;vertical-align:2px;background:var(--line);color:var(--ink)}
+.ledger-deal{font-size:13px;line-height:1.35}
+.ledger-deal b{font-family:Staatliches,'Arial Narrow',Impact,sans-serif;font-weight:400;font-size:15px;letter-spacing:.02em}
+</style>
+</head>
+<body id="top">
+<svg style="display:none" aria-hidden="true"><symbol id="ball" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="18" ry="28" fill="currentColor"/><path d="M18 16q1-3 4-3t4 3q-1 2-4 2t-4-2M20 26q1-3 4-3t4 3q-1 2-4 2t-4-2M18 36q1-3 4-3t4 3q-1 2-4 2t-4-2" fill="white" opacity="0.9"/></symbol><symbol id="helmet" viewBox="0 0 32 32"><path d="M4 18q0-6 6-9t16-3q6 0 6 5v6q0 4-3 7t-8 3H9q-5 0-6-4z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 14h4M10 10h4M14 14h4M20 10h4" stroke="currentColor" stroke-width="1.5"/><path d="M18 20l4 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol></svg>
+<div class="hero">
+<div class="wrap">
+<div class="hero-goalpost">
+<svg aria-hidden="true" viewBox="0 0 80 140">
+<line x1="40" y1="140" x2="40" y2="10" stroke="currentColor" stroke-width="3" fill="none"/>
+<line x1="2" y1="140" x2="78" y2="140" stroke="currentColor" stroke-width="3" fill="none"/>
+<line x1="40" y1="10" x2="40" y2="2" stroke="currentColor" stroke-width="2" fill="none"/>
+</svg>
+</div>
+<p class="hero-meta">Dont tell your motha · Week 13 · 2026 Season · 10-Team PPR</p>
+<h1>CHASE SCENE</h1>
+<p class="hero-intro paragraph">Week 13 was the lowest-scoring week of the season: the league averaged 108.41. Dara scored 68.90, the lowest score by anyone all season. Tom won with 88.06, the lowest winning score of the season, with a kicker on −1.00. Jack beat Jake 158.98 to 128.62 in the first meeting since the trade, and Ja'Marr Chase, Jake's old receiver, scored 30.20 of it. Jake lost and Jake's playoff chance doubled. Conor left Carnell Tate on the bench for the second week running, and this time it cost a game. Dano clinched a playoff place with the ninth-most points in the league. Jack and Gorvel are 0.14 points apart after 13 weeks, and play each other for the 1 seed. One week left, two places, five teams in the hunt, and each of them now has a hunt of their own, with animals, on a new page: In the Hunt.</p>
+<nav class="week-nav" aria-label="Review weeks">
+<a class="week-chip" href="../week-1/">WEEK 1</a>
+<a class="week-chip" href="../week-2/">WEEK 2</a>
+<a class="week-chip" href="../week-3/">WEEK 3</a>
+<a class="week-chip" href="../week-4/">WEEK 4</a>
+<a class="week-chip" href="../week-5/">WEEK 5</a>
+<a class="week-chip" href="../week-6/">WEEK 6</a>
+<a class="week-chip" href="../week-8/">WEEK 8</a>
+<a class="week-chip" href="../week-9/">WEEK 9</a>
+<a class="week-chip" href="../week-12/">WEEK 12</a>
+<a class="week-chip" href="../week-13/" aria-current="page">WEEK 13</a>
+</nav>
+</div>
+<div class="endzone-hatch" aria-hidden="true">
+<div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div><div class="endzone-tick"></div>
+</div>
+</div>
+<nav class="nav">
+<div class="wrap">
+<ul class="nav-list">
+<li><a href="#stars" class="nav-link">Awards</a></li>
+<li><a href="#stories" class="nav-link">Stories</a></li>
+<li><a href="#deal" class="nav-link">Trade Talk</a></li>
+<li><a href="#glory" class="nav-link">Road to Glory</a></li>
+<li><a href="../in-the-hunt/" class="nav-link">In the Hunt</a></li>
+<li><a href="#results" class="nav-link">Results</a></li>
+<li><a href="#table" class="nav-link">Table</a></li>
+<li><a href="#yards" class="nav-link">Bench</a></li>
+<li><a href="#injuries" class="nav-link">Medical Bay</a></li>
+<li><a href="#extra" class="nav-link">Extra</a></li>
+<li><a href="#zone" class="nav-link">Video</a></li>
+</ul>
+</div>
+</nav>
+<div class="hashrule">
+<span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick tall"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick"></span><span class="hashtick tall"></span>
+</div>
+<div class="statstrip">
+<div class="stattile"><div class="stat-num">68.90</div><div class="stat-label">DARA'S TOTAL</div><div class="stat-sub">the lowest score by anyone all season</div></div>
+<div class="stattile"><div class="stat-num">88.06</div><div class="stat-label">TOM'S WINNING SCORE</div><div class="stat-sub">the lowest winning score of the season, kicker on −1.00</div></div>
+<div class="stattile"><div class="stat-num">30.20</div><div class="stat-label">CHASE v JAKE</div><div class="stat-sub">Jake's old receiver, in Jack's 30.36 win</div></div>
+<div class="stattile"><div class="stat-num">0.14</div><div class="stat-label">JACK v GORVEL</div><div class="stat-sub">points between them after 13 weeks, and they meet for the 1 seed</div></div>
+</div>
+<section id="stars" class="wrap">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>THE TEAM SHEET</h2>
+<div class="star-row">
+<div class="badge"><svg class="ball-marker" aria-hidden="true" style="width:16px;height:16px;color:var(--turf-2);margin-right:2px"><use href="#helmet"></use></svg>QB1</div>
+<div>
+<div class="star-head">Brock Purdy</div>
+<div class="star-team">SF · X Gon’ Gibbs It To Ya</div>
+<p class="star-hl">PURDY PLEASE</p>
+<p class="star-caption">25 of 34 for 308 yards and four touchdowns in San Francisco's 33-23 win in New York: 30.32, the best quarterback score anyone started. Jake had Caleb Williams on the bench with 21.16 and picked the right one. Jake picked the right everyone, in fact: Jake left 0.00 on the bench, and lost to Jack by 30.36. The best quarterback, the best possible lineup and nothing to show for it. That's not a fantasy team, that's a Greek tragedy.</p>
+<p class="star-mgr">Started by X Gon’ Gibbs It To Ya</p>
+</div>
+<div class="pill">30.32</div>
+</div>
+<div class="star-row">
+<div class="badge"><svg class="ball-marker" aria-hidden="true" style="width:16px;height:16px;color:var(--turf-2);margin-right:2px"><use href="#helmet"></use></svg>RB1</div>
+<div>
+<div class="star-head">Zach Charbonnet</div>
+<div class="star-team">SEA · 2001 New York Jets</div>
+<p class="star-hl">A GLASS OF CHARBONNET</p>
+<p class="star-caption">23 carries for 111 yards and two touchdowns, plus two catches for 14 yards, in Seattle's 36-10 win over Dallas on Monday night: 27.50, the best running back score anyone started. Charbonnet is the one Gorvel got from Tom for Trevor Lawrence in Week 10. Lawrence threw three interceptions in Jacksonville's 27-9 defeat in Chicago and scored 10.56 for Tom. For one week, Gorvel won a trade. Gorvel also won the game, by 15.18 over Ian: nine wins in a row.</p>
+<p class="star-mgr">Started by 2001 New York Jets</p>
+</div>
+<div class="pill">27.50</div>
+</div>
+<div class="star-row">
+<div class="badge"><svg class="ball-marker" aria-hidden="true" style="width:16px;height:16px;color:var(--turf-2);margin-right:2px"><use href="#helmet"></use></svg>WR1</div>
+<div>
+<div class="star-head">Justin Jefferson</div>
+<div class="star-team">MIN · KansasKeefKings</div>
+<p class="star-hl">JUSTIN TIME</p>
+<p class="star-caption">13 catches from 19 targets for 219 yards and a touchdown in Minnesota's 30-17 win over Carolina: 43.90, the best score anyone started this week, and the fourth-best by a receiver all season. Ja'Marr Chase added 30.20 in the other receiver slot: Jefferson and Chase scored 74.10 between them, against the team that used to own one of them. Jack's 158.98 was the top score of the week.</p>
+<p class="star-mgr">Started by KansasKeefKings</p>
+</div>
+<div class="pill">43.90</div>
+</div>
+<div class="star-row">
+<div class="badge"><svg class="ball-marker" aria-hidden="true" style="width:16px;height:16px;color:var(--turf-2);margin-right:2px"><use href="#helmet"></use></svg>TE1</div>
+<div>
+<div class="star-head">Isaiah Likely</div>
+<div class="star-team">NYG · danokeeffe</div>
+<p class="star-hl">A LIKELY STORY</p>
+<p class="star-caption">Seven catches from 11 targets for 57 yards and a touchdown in New York's 33-23 defeat to San Francisco, the same game as Purdy: 18.70, the best tight end score anyone started. Dano beat Dara by 33.98 and clinched a playoff place with the ninth-most points in the league. Dano in the playoffs: a likely story. It's true, though.</p>
+<p class="star-mgr">Started by danokeeffe</p>
+</div>
+<div class="pill">18.70</div>
+</div>
+<div class="star-row">
+<div class="badge"><svg class="ball-marker" aria-hidden="true" style="width:16px;height:16px;color:var(--turf-2);margin-right:2px"><use href="#helmet"></use></svg>K</div>
+<div>
+<div class="star-head">Will Reichard</div>
+<div class="star-team">MIN · Lombardeez Nutz</div>
+<p class="star-hl">THE REICHARD STUFF</p>
+<p class="star-caption">Three field goals from four, the longest from 45, and three extra points in Minnesota's 30-17 win over Carolina: 13.00, the best kicker score anyone started. Scody's kickers have scored 133.00 this season, the most in the league. The worst kicker score anyone started was Cam Little's −1.00, for Tom, who won anyway. Kicking is a funny old game.</p>
+<p class="star-mgr">Started by Lombardeez Nutz</p>
+</div>
+<div class="pill">13.00</div>
+</div>
+<div class="star-row">
+<div class="badge"><svg class="ball-marker" aria-hidden="true" style="width:16px;height:16px;color:var(--turf-2);margin-right:2px"><use href="#helmet"></use></svg>DEF</div>
+<div>
+<div class="star-head">Green Bay Packers</div>
+<div class="star-team">GB · Lombardeez Nutz</div>
+<p class="star-hl">LEADER OF THE PACK</p>
+<p class="star-caption">Four sacks, an interception and a fumble recovery in Green Bay's 33-20 win in New Orleans: 15.00, the best defence score anyone started. Scody signed Green Bay as a free agent on Wednesday morning, eight minutes after the waivers ran, Tyler Allgeier on Friday night and Andrei Iosivas on Sunday afternoon. Allgeier scored 22.80 and Iosivas 7.50. Scody's three new arrivals scored 45.30 between them, and Scody beat Conor by 32.22. Scody had lost four in a row. Scody has found the shops.</p>
+<p class="star-mgr">Started by Lombardeez Nutz</p>
+</div>
+<div class="pill">15.00</div>
+</div>
+</section>
+<section id="stories" class="wrap">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>THE BIG STORIES</h2>
+<div id="jake" class="story-block wide" style="scroll-margin-top:72px;">
+<span class="story-title">STORY OF THE WEEK</span>
+<div class="story-who">KansasKeefKings 158.98 · X Gon’ Gibbs It To Ya 128.62</div>
+<h3 class="story-head">JACK BEAT JAKE WITH JAKE'S RECEIVER</h3>
+<p class="story-caption">The first meeting since the trade, and it went the way Jake feared. Ja'Marr Chase, traded by Jake to Jack in Week 5, caught 12 of 23 targets for 172 yards against Jake: 30.20. Jack won by 30.36. Jake's two from the deal scored 14.30, all of it James Cook's, because Zay Flowers's Baltimore had a bye. Justin Jefferson added 43.90, the best score of the week, and Jack's 158.98 was the top score of the week. Jake did nothing wrong. Brock Purdy's 30.32 was the best quarterback score of the week, Caleb Williams was rightly on the bench, and Jake left 0.00 there. Jake's best possible lineup was Jake's lineup. It lost by 30.36. Jack is 2-0 against Jake this season, and would like that framed.</p>
+<p class="story-caption">And then the strangest thing. Jake lost, and Jake's playoff chance doubled: 21.1% after Week 12, 42.7% now, the best of the four 5-8 teams chasing the last place. Dara lost, Conor lost, and Jake has the most points of the four. Week 14 is Jake against Scody, and the loser is out. Jake has spent the season getting Jack's leftovers. This week Jake got lucky ones.</p>
+<div class="story-figs">
+<div class="fig-tile"><div class="fig-num">30.20</div><div class="fig-label">CHASE v JAKE</div></div>
+<div class="fig-tile"><div class="fig-num">0.00</div><div class="fig-label">LEFT ON JAKE'S BENCH</div></div>
+<div class="fig-tile"><div class="fig-num">42.7%</div><div class="fig-label">JAKE, AFTER LOSING</div></div>
+<div class="fig-tile"><div class="fig-num">2-0</div><div class="fig-label">JACK v JAKE THIS SEASON</div></div>
+</div>
+</div>
+<div class="story-block">
+<span class="story-title">THE WOODEN SPOON</span>
+<div class="story-who">D'Andre Spliff · DAndreSpliff</div>
+<h3 class="story-head">THE ICE AGE</h3>
+<p class="story-caption">68.90, the lowest score of Week 13 and the lowest score by anyone all season, below Dano's 75.96 from Week 3. Jayden Daniels started at quarterback, threw four passes, completed none, ran once for four yards, scored 0.40 and is now listed out with an ankle. Ladd McConkey scored 18.20 on Dara's bench while George Pickens (5.30) and Chris Olave (1.90) started. Tyler Warren, the tight end last week's footer told Dara to start, was on a bye. Dara lost to Dano by 33.98 and went from 44.0% to 4.5%. Dara's best possible lineup, 97.30, still loses to Dano's 102.88. Dara now needs a mammoth.</p><div class="story-figs">
+<div class="fig-tile"><div class="fig-num">68.90</div><div class="fig-label">TOTAL</div></div>
+<div class="fig-tile"><div class="fig-num">0.40</div><div class="fig-label">DANIELS, STARTED</div></div>
+<div class="fig-tile"><div class="fig-num">18.20</div><div class="fig-label">McCONKEY, BENCHED</div></div>
+<div class="fig-tile"><div class="fig-num">4.5%</div><div class="fig-label">PLAYOFF CHANCE</div></div>
+</div>
+</div>
+<div class="story-block">
+<span class="story-title">MANAGER OF THE WEEK (DEROGATORY)</span>
+<div class="story-who">The Dawg Pound Dropouts · conork29</div>
+<h3 class="story-head"><svg class="penalty-flag" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" fill="var(--flag)" transform="rotate(-12deg)"/></svg>TATE EXPECTATIONS</h3>
+<p class="story-caption">For the second week running Carnell Tate sat on Conor's bench: 23.10 in Week 12, and this week six catches for 187 yards and a touchdown, 31.70, the most anyone left on a bench this week. Tate's Tennessee beat Washington 27-20, and Conor started Washington's defence: 1.00. Khalil Shakir sat with Tate and scored 20.00. In the lineup instead: Amon-Ra St. Brown 12.10 and Kyren Williams 2.50, with Mike Gesicki on 2.20 at tight end. Conor lost to Scody by 32.22. Conor's best possible lineup scored 122.80, enough to beat Scody's 117.92. Conor left 37.10 on the bench, the most of the week, and it was the only bench that cost a game. Start Tate and Shakir and Conor is 6-7, not 5-8. Instead Conor has to beat Tom, and hope.</p><div class="story-figs">
+<div class="fig-tile"><div class="fig-num">31.70</div><div class="fig-label">TATE, BENCHED</div></div>
+<div class="fig-tile"><div class="fig-num">20.00</div><div class="fig-label">SHAKIR, BENCHED</div></div>
+<div class="fig-tile"><div class="fig-num">122.80</div><div class="fig-label">BEST LINEUP</div></div>
+<div class="fig-tile"><div class="fig-num">117.92</div><div class="fig-label">SCODY'S SCORE</div></div>
+</div>
+</div>
+<div class="story-block half">
+<span class="story-title">NOBODY HOME</span>
+<div class="story-who">TheHegs 81.52 · The Mighty Blues 88.06</div>
+<h3 class="story-head">THE BYE-BYE BENCH</h3>
+<p class="story-caption">Hegs lost to Tom by 6.54, and for once nobody can blame the bench, because the bench couldn't play. Five of Hegs's six bench players were on a bye: Brock Bowers, Ashton Jeanty and Michael Mayer (Las Vegas), Lamar Jackson (Baltimore) and Garrett Wilson (New York Jets). The sixth, Rachaad White, belongs to Washington, who did play, and White scored 0.00. The bench scored 0.00 in total, Hegs started the best lineup available, 81.52, and lost to the lowest winning score of the season. And yet Hegs is the safest of the five teams in the hunt, at &gt;99.9%, because Hegs has 1681.14 points, the third-most in the league.</p>
+</div>
+<div class="story-block half">
+<span class="story-title">THE TABLE DOESN'T LIE. IT JUST DOESN'T COUNT.</span>
+<div class="story-who">danokeeffe 102.88 · D'Andre Spliff 68.90</div>
+<h3 class="story-head">CLINCHED, SOMEHOW</h3>
+<p class="story-caption">Last week's footer said: Dano, win one game, just the one. Dano beat Dara by 33.98 and is in the playoffs, mathematically. Dano has 1433.42 points, the ninth-most in the league. Only Ian has fewer, and Ian has clinched last place. Hegs has 247.72 more and isn't in yet. Dano's all-play record, every team against every other team every week, is 38-79. Dano's real record is 8-5. Dano signed Sam Darnold on Thursday to stand in for the injured Drake Maye: 6.28. It did not matter. Nothing matters, for Dano. It's a gift.</p>
+</div>
+<div class="story-block half">
+<span class="story-title">THE LOWEST WINNING SCORE</span>
+<div class="story-who">The Mighty Blues 88.06 · TheHegs 81.52</div>
+<h3 class="story-head">MINUS ONE, PLUS ONE WIN</h3>
+<p class="story-caption">Tom won with 88.06, the lowest winning score of the season, 0.40 below Gorvel's 88.46 in Week 2. Tom's kicker, Cam Little, scored −1.00 in Jacksonville's 27-9 defeat in Chicago. Tom's two receiver slots went to Nico Collins (4.50) and Malik Nabers (4.70), 9.20 between them, while KC Concepcion Jr. had 17.40 on the bench. And the quarterback: on Wednesday Tom released Bryce Young and claimed Joe Milton, then started Lawrence, 10.56, over Milton, 9.80. Right by 0.76, for the first time since the trade. Tom is 8-5 and in.</p>
+</div>
+<div class="story-block half">
+<span class="story-title">THE KNOCKOUT IS SET</span>
+<div class="story-who">Lombardeez Nutz 117.92 · The Dawg Pound Dropouts 85.70</div>
+<h3 class="story-head">SCODY RETURNS FROM THE DEAD</h3>
+<p class="story-caption">After Week 12 Scody was 4-8, on 4.3%, and this page said Scody's December probably ended against Conor. Scody beat Conor by 32.22 with three players signed that week, Green Bay's defence (15.00), Tyler Allgeier (22.80) and Andrei Iosivas (7.50), and Saquon Barkley's 25.80 sitting on the bench. Scody is 5-8 and on 25.5%. Week 14 is Scody against Jake. The loser is out. The winner then has to watch Conor's game against Tom.</p>
+</div>
+<div class="story-block wide">
+<span class="story-title">THE HIGHEST-SCORING GAME</span>
+<div class="story-who">Arizona 39 · Philadelphia 38 · Sunday afternoon</div>
+<h3 class="story-head">SEVENTY-SEVEN, IN A WEEK OF NOTHING</h3>
+<p class="story-caption">Arizona beat Philadelphia 39-38, 77 points, the highest-scoring game of the week, in the week when the league averaged 108.41, the lowest of the season. Scody had three players in it: Tyler Allgeier, signed on Friday, 29 carries for 141 yards and a touchdown, 22.80, started; Trey McBride, 13.40, started; and Saquon Barkley, 13 carries for 100 yards and two touchdowns, 25.80, on the bench. DeVonta Smith scored 16.00 for Dano, and Joe Milton, Tom's new backup, 9.80 on Tom's bench. Four starters scored 30 or more this week, and two of them were Jack's.</p><div class="story-figs big-split">
+<div class="fig-tile"><div class="fig-label">THIRTY-POINT STARTERS</div>
+<ul class="bench-list">
+<li class="bench-item"><span>Justin Jefferson — Jack</span><span>43.90</span></li>
+<li class="bench-item"><span>Rome Odunze — Ian</span><span>30.90</span></li>
+<li class="bench-item"><span>Brock Purdy — Jake</span><span>30.32</span></li>
+<li class="bench-item"><span>Ja&#x27;Marr Chase — Jack</span><span>30.20</span></li>
+</ul>
+</div>
+<div class="fig-tile"><div class="fig-label">LEAGUE AVERAGE, BY WEEK</div>
+<ul class="bc-weeks five twelve thirteen" aria-label="League average score by week">
+<li><span class="bc-wplot"><span class="bc-wv">128.86</span><span class="bc-wbar" style="height:57px"></span></span><span class="bc-wl">WK 1</span></li><li><span class="bc-wplot"><span class="bc-wv">122.40</span><span class="bc-wbar" style="height:54px"></span></span><span class="bc-wl">WK 2</span></li><li><span class="bc-wplot"><span class="bc-wv">119.43</span><span class="bc-wbar" style="height:53px"></span></span><span class="bc-wl">WK 3</span></li><li><span class="bc-wplot"><span class="bc-wv">124.33</span><span class="bc-wbar" style="height:55px"></span></span><span class="bc-wl">WK 4</span></li><li><span class="bc-wplot"><span class="bc-wv">145.15</span><span class="bc-wbar" style="height:64px"></span></span><span class="bc-wl">WK 5</span></li><li><span class="bc-wplot"><span class="bc-wv">108.69</span><span class="bc-wbar" style="height:48px"></span></span><span class="bc-wl">WK 6</span></li><li><span class="bc-wplot"><span class="bc-wv">118.34</span><span class="bc-wbar" style="height:52px"></span></span><span class="bc-wl">WK 7</span></li><li><span class="bc-wplot"><span class="bc-wv">119.55</span><span class="bc-wbar" style="height:53px"></span></span><span class="bc-wl">WK 8</span></li><li><span class="bc-wplot"><span class="bc-wv">121.11</span><span class="bc-wbar" style="height:53px"></span></span><span class="bc-wl">WK 9</span></li><li><span class="bc-wplot"><span class="bc-wv">131.19</span><span class="bc-wbar" style="height:58px"></span></span><span class="bc-wl">WK 10</span></li><li><span class="bc-wplot"><span class="bc-wv">122.76</span><span class="bc-wbar" style="height:54px"></span></span><span class="bc-wl">WK 11</span></li><li><span class="bc-wplot"><span class="bc-wv">129.95</span><span class="bc-wbar" style="height:57px"></span></span><span class="bc-wl">WK 12</span></li><li class="now"><span class="bc-wplot"><span class="bc-wv">108.41</span><span class="bc-wbar" style="height:48px"></span></span><span class="bc-wl">WK 13</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="deal" class="wrap" style="scroll-margin-top:72px;">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>TRADE TALK</h2>
+<p class="bc-lede">The deadline has gone, and the four trades of the season keep scoring. Here they all are, each scored from the week it took effect: every point each player scored for the team that got them, started or benched.</p>
+<div class="story-block wide deal">
+<span class="story-title">THE LEDGER</span>
+<div class="story-who">Four trades · Gorvel in three of them · Gorvel still behind on all three</div>
+<h3 class="story-head">THE ART OF LOSING THE DEAL, SLOWLY</h3>
+<div class="scroll">
+<table class="tbl tt-tbl">
+<caption class="visually-hidden">Every trade this season, scored from the week it took effect to Week 13</caption>
+<thead><tr><th scope="col">THE DEAL, AND WHO GOT WHAT</th><th scope="col" class="tbl-num">PTS SINCE</th></tr></thead>
+<tbody>
+<tr class="tt-side"><td>WEEK 5 · DARA ⇄ GORVEL</td><td class="tbl-num">Dara +15.60</td></tr>
+<tr><td>Dara got Ladd McConkey, Tyler Warren</td><td class="tbl-num">113.50</td></tr>
+<tr><td>Gorvel got Terry McLaurin, Josh Downs</td><td class="tbl-num">97.90</td></tr>
+<tr class="tt-side"><td>WEEK 5 · JACK ⇄ JAKE</td><td class="tbl-num">Jack +108.40</td></tr>
+<tr><td>Jack got Ja&#x27;Marr Chase, Sam LaPorta, D&#x27;Andre Swift</td><td class="tbl-num">382.10</td></tr>
+<tr><td>Jake got James Cook, Zay Flowers</td><td class="tbl-num">273.70</td></tr>
+<tr class="tt-side"><td>WEEK 7 · DARA ⇄ GORVEL</td><td class="tbl-num">Dara +69.60</td></tr>
+<tr><td>Dara got George Pickens</td><td class="tbl-num">108.80</td></tr>
+<tr><td>Gorvel got Mike Evans</td><td class="tbl-num">39.20</td></tr>
+<tr class="tt-side"><td>WEEK 10 · TOM ⇄ GORVEL</td><td class="tbl-num">Tom +21.60</td></tr>
+<tr><td>Tom got Trevor Lawrence</td><td class="tbl-num">68.50</td></tr>
+<tr><td>Gorvel got Zach Charbonnet</td><td class="tbl-num">46.90</td></tr>
+<tr class="tt-side"><td>GORVEL, ALL THREE TRADES</td><td class="tbl-num">Gorvel −106.80</td></tr>
+</tbody>
+</table>
+</div>
+<p class="story-caption">For one week the trade machine ran backwards. Gorvel won two of Gorvel's three trades on the week: Charbonnet 27.50 against Lawrence 10.56, and Evans 9.40 against Pickens 5.30. Gorvel lost the third by 1.60, McConkey and Warren 18.20 against Downs 16.60. That's 19.44 back, and Gorvel is now −106.80 on all three, down from −126.24. Gorvel is still behind on every one of them, and is 9-0 since the first. Gorvel is losing the trades more slowly, and winning the games at the same speed.</p>
+<div class="deal-verdict">
+<div class="fig-tile"><div class="fig-num">−106.80</div><div class="fig-label">GORVEL'S TRADES, ON POINTS</div></div>
+<div class="fig-tile"><div class="fig-num">+19.44</div><div class="fig-label">GORVEL'S TRADES, THIS WEEK</div></div>
+<div class="fig-tile"><div class="fig-num">9-0</div><div class="fig-label">GORVEL SINCE THE FIRST ONE</div></div>
+</div>
+</div>
+<div class="story-block wide deal">
+<span class="story-title">THE TRADE TRACKER</span>
+<div class="story-who">KansasKeefKings ⇄ X Gon’ Gibbs It To Ya · Week 9 of the deal</div>
+<h3 class="story-head">THE GREATEST TRADE IN HISTORY PLAYED ITSELF. BIGLY.</h3>
+<p class="story-caption">Week 9 of the greatest trade in the history of trades, and the week the two sides finally met. Jack's three scored 39.00: Chase 30.20, LaPorta 5.30 on the bench, Swift 3.50. Jake's two scored 14.30: Cook 14.30, and Flowers 0.00, on a bye. Jack won the week by 24.70, after margins of 2.60, 4.40 and 2.60 in Weeks 10 to 12, and the lead is now 108.40.</p>
+<div class="tt" role="group" aria-label="Trade tracker: points by week, Jack's three against Jake's two">
+<ul class="bc-key"><li><span class="bc-sw scored"></span>Jack's three: Chase, LaPorta, Swift</li><li><span class="bc-sw best"></span>Jake's two: Cook, Flowers</li></ul>
+<div class="tt-week"><p class="tt-wk">WEEKS 5–9<span>Jack +82.90 · as of the Week 9 page</span></p><div class="sb-row scored"><span class="sb-lab">JACK</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.6336)"></span><span class="sb-val">228.10</span></span></div><div class="sb-row best"><span class="sb-lab">JAKE</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.4033)"></span><span class="sb-val">145.20</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 10<span>Jack +2.60 · Chase 37.10</span></p><div class="sb-row scored"><span class="sb-lab">JACK</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1103)"></span><span class="sb-val">39.70</span></span></div><div class="sb-row best"><span class="sb-lab">JAKE</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1031)"></span><span class="sb-val">37.10</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 11<span>Jake +4.40 · Chase 8.10</span></p><div class="sb-row scored"><span class="sb-lab">JACK</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0811)"></span><span class="sb-val">29.20</span></span></div><div class="sb-row best"><span class="sb-lab">JAKE</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0933)"></span><span class="sb-val">33.60</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 12<span>Jack +2.60 · Chase 2.50, Swift 29.20</span></p><div class="sb-row scored"><span class="sb-lab">JACK</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1281)"></span><span class="sb-val">46.10</span></span></div><div class="sb-row best"><span class="sb-lab">JAKE</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1208)"></span><span class="sb-val">43.50</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 13<span>Jack +24.70 · Chase 30.20, against Jake</span></p><div class="sb-row scored"><span class="sb-lab">JACK</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1083)"></span><span class="sb-val">39.00</span></span></div><div class="sb-row best"><span class="sb-lab">JAKE</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0397)"></span><span class="sb-val">14.30</span></span></div></div>
+<div class="tt-week total"><p class="tt-wk">SINCE THE DEAL<span>Jack +108.40</span></p><div class="sb-row scored"><span class="sb-lab">JACK</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 1.0614)"></span><span class="sb-val">382.10</span></span></div><div class="sb-row best"><span class="sb-lab">JAKE</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.7603)"></span><span class="sb-val">273.70</span></span></div></div>
+</div>
+<p class="story-caption">Since the deal: Jack 382.10, Jake 273.70. Per player, Jake is still ahead: Jake's two have averaged 136.85 each since the deal, Jack's three 127.37, a lead of 9.48, down from 15.33. Since the deal Jack is 7-2 and Jake 5-4, and one of Jack's seven came against Jake, with Jake's receiver. That one goes in the frame.</p>
+<div class="deal-verdict">
+<div class="fig-tile"><div class="fig-num">JACK</div><div class="fig-label">TOTAL POINTS, BY 108.40</div></div>
+<div class="fig-tile"><div class="fig-num">JAKE</div><div class="fig-label">POINTS PER PLAYER, BY 9.48</div></div>
+<div class="fig-tile"><div class="fig-num">JACK</div><div class="fig-label">WINS SINCE THE DEAL, 7-2 TO 5-4</div></div>
+</div>
+<div class="scroll">
+<table class="tbl tt-tbl tt-wide">
+<caption class="visually-hidden">Every traded player's points, by week</caption>
+<thead><tr><th scope="col">PLAYER</th><th scope="col" class="tbl-num">WK 5</th><th scope="col" class="tbl-num">WK 6</th><th scope="col" class="tbl-num">WK 7</th><th scope="col" class="tbl-num">WK 8</th><th scope="col" class="tbl-num">WK 9</th><th scope="col" class="tbl-num">WK 10</th><th scope="col" class="tbl-num">WK 11</th><th scope="col" class="tbl-num">WK 12</th><th scope="col" class="tbl-num">WK 13</th><th scope="col" class="tbl-num">TOTAL</th></tr></thead>
+<tbody>
+<tr><td>Ja&#x27;Marr Chase <span class="tbl-owner" style="display:inline">WR</span></td><td class="tbl-num">19.70</td><td class="tbl-num">0.00</td><td class="tbl-num">17.20</td><td class="tbl-num">32.10</td><td class="tbl-num">32.50</td><td class="tbl-num">37.10</td><td class="tbl-num">8.10</td><td class="tbl-num">2.50</td><td class="tbl-num">30.20</td><td class="tbl-num">179.40</td></tr>
+<tr><td>Sam LaPorta <span class="tbl-owner" style="display:inline">TE</span></td><td class="tbl-num">19.80</td><td class="tbl-num">0.00</td><td class="tbl-num">2.80</td><td class="tbl-num">6.50</td><td class="tbl-num">7.20</td><td class="tbl-num">2.60</td><td class="tbl-num">9.20</td><td class="tbl-num">14.40</td><td class="tbl-num">5.30</td><td class="tbl-num">67.80</td></tr>
+<tr><td>D&#x27;Andre Swift <span class="tbl-owner" style="display:inline">RB</span></td><td class="tbl-num">17.30</td><td class="tbl-num">23.00</td><td class="tbl-num">19.00</td><td class="tbl-num">27.90</td><td class="tbl-num">3.10</td><td class="tbl-num">0.00</td><td class="tbl-num">11.90</td><td class="tbl-num">29.20</td><td class="tbl-num">3.50</td><td class="tbl-num">134.90</td></tr>
+<tr class="tt-side"><td>JACK'S THREE</td><td class="tbl-num">56.80</td><td class="tbl-num">23.00</td><td class="tbl-num">39.00</td><td class="tbl-num">66.50</td><td class="tbl-num">42.80</td><td class="tbl-num">39.70</td><td class="tbl-num">29.20</td><td class="tbl-num">46.10</td><td class="tbl-num">39.00</td><td class="tbl-num">382.10</td></tr>
+<tr><td>James Cook <span class="tbl-owner" style="display:inline">RB</span></td><td class="tbl-num">23.80</td><td class="tbl-num">24.30</td><td class="tbl-num">0.00</td><td class="tbl-num">18.10</td><td class="tbl-num">17.70</td><td class="tbl-num">25.70</td><td class="tbl-num">17.20</td><td class="tbl-num">20.50</td><td class="tbl-num">14.30</td><td class="tbl-num">161.60</td></tr>
+<tr><td>Zay Flowers <span class="tbl-owner" style="display:inline">WR</span></td><td class="tbl-num">14.60</td><td class="tbl-num">12.70</td><td class="tbl-num">28.70</td><td class="tbl-num">0.00</td><td class="tbl-num">5.30</td><td class="tbl-num">11.40</td><td class="tbl-num">16.40</td><td class="tbl-num">23.00</td><td class="tbl-num">0.00</td><td class="tbl-num">112.10</td></tr>
+<tr class="tt-side"><td>JAKE'S TWO</td><td class="tbl-num">38.40</td><td class="tbl-num">37.00</td><td class="tbl-num">28.70</td><td class="tbl-num">18.10</td><td class="tbl-num">23.00</td><td class="tbl-num">37.10</td><td class="tbl-num">33.60</td><td class="tbl-num">43.50</td><td class="tbl-num">14.30</td><td class="tbl-num">273.70</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="story-block wide deal">
+<span class="story-title">THE OTHER TRADE</span>
+<div class="story-who">2001 New York Jets ⇄ D'Andre Spliff · Seven weeks in</div>
+<h3 class="story-head">EVANS WINS A WEEK</h3>
+<p class="story-caption">Mike Evans 9.40, George Pickens 5.30: for the first time in seven weeks, Evans outscored Pickens. Since the deal: Pickens 108.80, Evans 39.20, Dara by 69.60. Since the deal: Gorvel 7-0, Dara 2-5. Dara is winning the trade by 69.60 and is on 4.5% to make the playoffs.</p>
+<div class="tt" role="group" aria-label="The other trade: points by week, Pickens for Dara against Evans for Gorvel">
+<ul class="bc-key"><li><span class="bc-sw scored"></span>Dara got Pickens</li><li><span class="bc-sw best"></span>Gorvel got Evans</li></ul>
+<div class="tt-week"><p class="tt-wk">WEEKS 7–9<span>Dara +22.50 · as of the Week 9 page</span></p><div class="sb-row scored"><span class="sb-lab">PICKENS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.2045)"></span><span class="sb-val">22.50</span></span></div><div class="sb-row best"><span class="sb-lab">EVANS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0000)"></span><span class="sb-val">0.00</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 10<span>Dara +44.50 · Pickens 44.50, Evans 0.00</span></p><div class="sb-row scored"><span class="sb-lab">PICKENS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.4045)"></span><span class="sb-val">44.50</span></span></div><div class="sb-row best"><span class="sb-lab">EVANS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0000)"></span><span class="sb-val">0.00</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 11<span>Dara +0.90 · Evans scores for Gorvel at last</span></p><div class="sb-row scored"><span class="sb-lab">PICKENS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.2255)"></span><span class="sb-val">24.80</span></span></div><div class="sb-row best"><span class="sb-lab">EVANS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.2173)"></span><span class="sb-val">23.90</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 12<span>Dara +5.80 · both started</span></p><div class="sb-row scored"><span class="sb-lab">PICKENS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1064)"></span><span class="sb-val">11.70</span></span></div><div class="sb-row best"><span class="sb-lab">EVANS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0536)"></span><span class="sb-val">5.90</span></span></div></div>
+<div class="tt-week"><p class="tt-wk">WEEK 13<span>Gorvel +4.10 · Evans outscores Pickens, for once</span></p><div class="sb-row scored"><span class="sb-lab">PICKENS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0482)"></span><span class="sb-val">5.30</span></span></div><div class="sb-row best"><span class="sb-lab">EVANS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0855)"></span><span class="sb-val">9.40</span></span></div></div>
+<div class="tt-week total"><p class="tt-wk">SINCE THE DEAL<span>Dara +69.60</span></p><div class="sb-row scored"><span class="sb-lab">PICKENS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.9891)"></span><span class="sb-val">108.80</span></span></div><div class="sb-row best"><span class="sb-lab">EVANS</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.3564)"></span><span class="sb-val">39.20</span></span></div></div>
+</div>
+<div class="deal-verdict">
+<div class="fig-tile"><div class="fig-num">DARA</div><div class="fig-label">POINTS, BY 69.60</div></div>
+<div class="fig-tile"><div class="fig-num">GORVEL</div><div class="fig-label">GAMES SINCE, 7-0 TO 2-5</div></div>
+</div>
+</div>
+<div class="story-block wide deal">
+<span class="story-title">THE DEADLINE DEAL</span>
+<div class="story-who">2001 New York Jets ⇄ The Mighty Blues · Week 10</div>
+<h3 class="story-head">TOM FINALLY PICKS RIGHT, AND LOSES THE WEEK</h3>
+<p class="story-caption">The week Tom finally started the right quarterback, the trade went the other way. Charbonnet scored 27.50 for Gorvel, Lawrence 10.56 for Tom. Since the deal: Lawrence 68.50, Charbonnet 46.90, Tom by 21.60, down from 38.54. Tom solved the quarterback question by releasing one of the answers: Bryce Young went on Wednesday, Joe Milton came in, and Lawrence beat Milton by 0.76. Since the deal Gorvel is 4-0 and Tom 3-1.</p>
+<div class="scroll">
+<table class="tbl tt-tbl">
+<caption class="visually-hidden">Tom's quarterback choice in each week since the trade</caption>
+<thead><tr><th scope="col">WEEK</th><th scope="col">TOM STARTED</th><th scope="col">TOM BENCHED</th><th scope="col" class="tbl-num">WRONG BY</th></tr></thead>
+<tbody>
+<tr><td>WEEK 10</td><td>Bryce Young 8.10</td><td>Trevor Lawrence 27.78</td><td class="tbl-num">19.68</td></tr>
+<tr><td>WEEK 11</td><td>Trevor Lawrence 13.74</td><td>Bryce Young 15.96</td><td class="tbl-num">2.22</td></tr>
+<tr><td>WEEK 12</td><td>Trevor Lawrence 16.42</td><td>Bryce Young 21.16</td><td class="tbl-num">4.74</td></tr>
+<tr><td>WEEK 13</td><td>Trevor Lawrence 10.56</td><td>Joe Milton 9.80</td><td class="tbl-num">RIGHT</td></tr>
+<tr class="tt-side"><td>TOTAL</td><td></td><td></td><td class="tbl-num">26.64</td></tr>
+</tbody>
+</table>
+</div>
+<div class="deal-verdict">
+<div class="fig-tile"><div class="fig-num">TOM</div><div class="fig-label">POINTS, BY 21.60</div></div>
+<div class="fig-tile"><div class="fig-num">GORVEL</div><div class="fig-label">GAMES SINCE, 4-0 TO 3-1</div></div>
+<div class="fig-tile"><div class="fig-num">26.64</div><div class="fig-label">WHAT TOM'S QB PICKS COST, STILL</div></div>
+</div>
+</div>
+</section>
+<section id="glory" class="wrap" style="scroll-margin-top:72px;">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>ROAD TO GLORY</h2>
+<p class="bc-lede">One week left. Six playoff places. Jack, Gorvel, Tom and Dano have four of them, Ian is out, and five teams are chasing the last two: Hegs, all but certain, and four 5-8 teams fighting over one place. Here is everyone's chance, from 100,000 simulated Week 14s. Every "clinched", "in" and "out" below has also been checked exactly, against every one of the 32 ways the last five games can go.</p>
+<div class="story-block wide hunt-cta">
+<span class="story-title">NEW: IN THE HUNT</span>
+<div class="story-who">Five teams · Two places · Five hunts</div>
+<h3 class="story-head">EVERY TEAM IN THE HUNT, HUNTING</h3>
+<p class="story-caption">Hegs on safari, Jake in a tree stand with a bow, Conor in a duck blind, Scody with a falcon, and Dara in the ice age with a pointed stick and a mammoth to bring down. Each hunt matches the odds, and a button plays Week 14 out for all five at once.</p>
+<p class="story-caption"><a class="foot-link" href="../in-the-hunt/">GO TO IN THE HUNT →</a></p>
+</div>
+<div class="gl-list">
+<article class="gl in" data-nick="Gorvel" title="Gorvel: IN. Bye clinched · 1 seed: 50.3% · After Week 12: in"><div class="gl-head"><span class="gl-name">Gorvel<span class="sb-team">2001 New York Jets</span><span class="gl-tag">CLINCHED</span></span><span class="gl-rec">11-2</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:100.00%"></span></span><span class="gl-val">IN</span></div><p class="gl-sub">Bye clinched · 1 seed: 50.3% · After Week 12: in</p></article>
+<article class="gl in" data-nick="Jack" title="Jack: IN. Bye clinched · 1 seed: 49.7% · After Week 12: in"><div class="gl-head"><span class="gl-name">Jack<span class="sb-team">KansasKeefKings</span><span class="gl-tag">CLINCHED</span></span><span class="gl-rec">10-3</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:100.00%"></span></span><span class="gl-val">IN</span></div><p class="gl-sub">Bye clinched · 1 seed: 49.7% · After Week 12: in</p></article>
+<article class="gl" data-nick="Hegs" title="Hegs: &gt;99.9%. Week 14 v Dano: win in, lose &gt;99.9% · After Week 12: 97.7%"><div class="gl-head"><span class="gl-name">Hegs<span class="sb-team">TheHegs</span></span><span class="gl-rec">6-7</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:100.00%"></span></span><span class="gl-val">>99.9%</span></div><p class="gl-sub">Week 14 v Dano: win in, lose &gt;99.9% · After Week 12: 97.7%</p></article>
+<article class="gl in" data-nick="Tom" title="Tom: IN. 3 seed: 85.6% · 4 seed: 14.4% · After Week 12: 99.8%"><div class="gl-head"><span class="gl-name">Tom<span class="sb-team">The Mighty Blues</span><span class="gl-tag">CLINCHED</span></span><span class="gl-rec">8-5</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:100.00%"></span></span><span class="gl-val">IN</span></div><p class="gl-sub">3 seed: 85.6% · 4 seed: 14.4% · After Week 12: 99.8%</p></article>
+<article class="gl in" data-nick="Dano" title="Dano: IN. 3 seed: 14.4% · 4 seed: 85.6% · After Week 12: 89.2%"><div class="gl-head"><span class="gl-name">Dano<span class="sb-team">danokeeffe</span><span class="gl-tag">CLINCHED</span></span><span class="gl-rec">8-5</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:100.00%"></span></span><span class="gl-val">IN</span></div><p class="gl-sub">3 seed: 14.4% · 4 seed: 85.6% · After Week 12: 89.2%</p></article>
+<article class="gl" data-nick="Jake" title="Jake: 42.7%. Week 14 v Scody: win 80.9%, lose out · After Week 12: 21.1%"><div class="gl-head"><span class="gl-name">Jake<span class="sb-team">X Gon’ Gibbs It To Ya</span></span><span class="gl-rec">5-8</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:42.68%"></span></span><span class="gl-val">42.7%</span></div><p class="gl-sub">Week 14 v Scody: win 80.9%, lose out · After Week 12: 21.1%</p></article>
+<article class="gl" data-nick="Conor" title="Conor: 27.3%. Week 14 v Tom: win 60.4%, lose out · After Week 12: 43.9%"><div class="gl-head"><span class="gl-name">Conor<span class="sb-team">The Dawg Pound Dropouts</span></span><span class="gl-rec">5-8</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:27.30%"></span></span><span class="gl-val">27.3%</span></div><p class="gl-sub">Week 14 v Tom: win 60.4%, lose out · After Week 12: 43.9%</p></article>
+<article class="gl" data-nick="Scody" title="Scody: 25.5%. Week 14 v Jake: win 54.1%, lose out · After Week 12: 4.3%"><div class="gl-head"><span class="gl-name">Scody<span class="sb-team">Lombardeez Nutz</span></span><span class="gl-rec">5-8</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:25.55%"></span></span><span class="gl-val">25.5%</span></div><p class="gl-sub">Week 14 v Jake: win 54.1%, lose out · After Week 12: 4.3%</p></article>
+<article class="gl" data-nick="Dara" title="Dara: 4.5%. Week 14 v Ian: win 7.5%, lose out · After Week 12: 44.0%"><div class="gl-head"><span class="gl-name">Dara<span class="sb-team">D&#x27;Andre Spliff</span></span><span class="gl-rec">5-8</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:4.47%"></span></span><span class="gl-val">4.5%</span></div><p class="gl-sub">Week 14 v Ian: win 7.5%, lose out · After Week 12: 44.0%</p></article>
+<article class="gl out" data-nick="Ian" title="Ian: OUT. Last place clinched · After Week 12: out"><div class="gl-head"><span class="gl-name">Ian<span class="sb-team">RipSirNicolasChubb</span><span class="gl-tag">ELIMINATED</span></span><span class="gl-rec">2-11</span></div><div class="gl-track"><span class="gl-rail"><span class="gl-bar" style="width:0.00%"></span></span><span class="gl-val">OUT</span></div><p class="gl-sub">Last place clinched · After Week 12: out</p></article>
+</div>
+<h3 class="story-head" style="margin-top:1.5rem">WHAT EACH OF YOU NEEDS</h3>
+<div class="gl-notes">
+<div class="side-note"><p class="side-head">GORVEL</p><p class="side-txt">Bye clinched. Beat Jack and the 1 seed is Gorvel&#x27;s. Gorvel is top in 50.3% of the simulations.</p></div>
+<div class="side-note"><p class="side-head">JACK</p><p class="side-txt">Bye clinched. Beat Gorvel by more than 0.14 and the 1 seed is Jack&#x27;s, because after 13 weeks the two are 0.14 apart on points. Jack is top in 49.7% of the simulations.</p></div>
+<div class="side-note"><p class="side-head">TOM</p><p class="side-txt">In. Tom is the 3 seed in 85.6% of the simulations. Dano takes it by beating Hegs on a day Tom loses to Conor, or by matching Tom&#x27;s result and outscoring Tom by more than 193.68.</p></div>
+<div class="side-note"><p class="side-head">DANO</p><p class="side-txt">In, with the ninth-most points in the league. The 3 seed in 14.4% of the simulations, the 4 seed in the rest.</p></div>
+<div class="side-note"><p class="side-head">HEGS</p><p class="side-txt">Beat Dano and Hegs is in, mathematically. Lose, and Hegs is still in unless two of the 5-8 teams win and both finish with more points than Hegs, who starts at least 108.42 ahead of all four. In 100,000 simulations that never happened.</p></div>
+<div class="side-note"><p class="side-head">JAKE</p><p class="side-txt">Beat Scody and Jake is in unless Conor beats Tom and outscores Jake by more than 8.32, or Dara beats Ian and outscores Jake by more than 51.30: 80.9%. Lose, and Jake is out.</p></div>
+<div class="side-note"><p class="side-head">CONOR</p><p class="side-txt">Beat Tom, then have more points than whoever wins Jake v Scody: Conor starts 8.32 behind Jake and 26.34 ahead of Scody. If Dara beats Ian, Dara must not outscore Conor by more than 42.98. Win: 60.4%. Lose: out.</p></div>
+<div class="side-note"><p class="side-head">SCODY</p><p class="side-txt">Beat Jake, then hope Conor loses to Tom, or outscore Conor by more than 26.34. If Dara beats Ian, Dara must not outscore Scody by more than 16.64. Win: 54.1%. Lose: out. Scody was on 4.3% a week ago.</p></div>
+<div class="side-note"><p class="side-head">DARA</p><p class="side-txt">Beat Ian, then outscore whoever wins Jake v Scody by more than 51.30 (Jake) or 16.64 (Scody), and Conor by more than 42.98 if Conor wins. Win: 7.5%. Lose: out.</p></div>
+<div class="side-note"><p class="side-head">IAN</p><p class="side-txt">Out, and last place is clinched. Ian plays Dara, and can end Dara&#x27;s season.</p></div>
+</div>
+<p class="yard-desc" style="margin-top:.75rem">The lines for Jake, Conor, Scody and Dara assume Hegs stays in the top six. Hegs only drops out by losing to Dano while at least two 5-8 teams win and pass Hegs on points, and then the two of them with the most points are in.</p>
+<h3 class="story-head" style="margin-top:1.5rem">THE GAMES THAT MATTER</h3>
+<div class="gl-notes">
+<div class="side-note"><p class="side-head">THE KNOCKOUT: SCODY v JAKE</p><p class="side-txt">The loser is out. Jake wins and goes to 80.9%; Scody wins and goes to 54.1%. Either way, the winner then watches Conor.</p></div>
+<div class="side-note"><p class="side-head">THE 1 SEED: JACK v GORVEL</p><p class="side-txt">0.14 apart on points after 13 weeks. Gorvel wins and is the 1 seed; Jack has to win by more than 0.14. The loser is the 2 seed, which also comes with a bye, so this one is for pride.</p></div>
+<div class="side-note"><p class="side-head">THE SPOILER: CONOR v TOM</p><p class="side-txt">Conor wins and goes to 60.4%, and Jake drops to 31.8%. Tom wins and Conor is out, Jake goes to 51.6% and Scody to 41.0%. Tom is in either way, but a defeat lets Dano take the 3 seed if Dano beats Hegs.</p></div>
+<div class="side-note"><p class="side-head">THE KINGMAKER: IAN v DARA</p><p class="side-txt">Ian wins and Dara is out. Dara wins and goes to 7.5%, and needs a lot of points as well.</p></div>
+</div>
+<p class="yard-desc" style="margin-top:1rem">How it works: each team's Week 14 score is drawn at random around its season average so far, pulled three weeks' worth towards the league average of 123.09, with a typical week-to-week swing of 23.89 points, which is this league's own. Week 14 is played 100,000 times. The top six make the playoffs in Week 15, the top two get a bye, and ties go to points for, which is how Sleeper breaks them. The exact check ignores points altogether: a team has clinched only if it makes the top six in every one of the 32 results even when it loses every tie, and is out only if it misses in every one even when it wins every tie. The model knows nothing about injuries or byes: Arizona and Dallas sit out Week 14, which takes Tyler Allgeier and Trey McBride from Scody and Dak Prescott from Hegs.</p>
+</section>
+<div class="duo">
+<section id="results" class="duo-col">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>THE RESULTS</h2>
+<div class="fix">
+<div class="fix-row win"><div class="fix-home"><span class="fix-win">KansasKeefKings</span><span class="fix-score">158.98 <span class="final-chip">FINAL</span></span></div><div class="fix-away"><span class="fix-loss">X Gon’ Gibbs It To Ya</span><span class="fix-score">128.62 <span class="final-chip">FINAL</span></span></div></div>
+</div>
+<div class="fix">
+<div class="fix-row win"><div class="fix-home"><span class="fix-win">2001 New York Jets</span><span class="fix-score">133.34 <span class="final-chip">FINAL</span></span></div><div class="fix-away"><span class="fix-loss">RipSirNicolasChubb</span><span class="fix-score">118.16 <span class="final-chip">FINAL</span></span></div></div>
+</div>
+<div class="fix">
+<div class="fix-row win"><div class="fix-home"><span class="fix-win">Lombardeez Nutz</span><span class="fix-score">117.92 <span class="final-chip">FINAL</span></span></div><div class="fix-away"><span class="fix-loss">The Dawg Pound Dropouts</span><span class="fix-score">85.70 <span class="final-chip">FINAL</span></span></div></div>
+</div>
+<div class="fix">
+<div class="fix-row win"><div class="fix-home"><span class="fix-win">danokeeffe</span><span class="fix-score">102.88 <span class="final-chip">FINAL</span></span></div><div class="fix-away"><span class="fix-loss">D&#x27;Andre Spliff</span><span class="fix-score">68.90 <span class="final-chip">FINAL</span></span></div></div>
+</div>
+<div class="fix">
+<div class="fix-row win"><div class="fix-home"><span class="fix-win">The Mighty Blues</span><span class="fix-score">88.06 <span class="final-chip">FINAL</span></span></div><div class="fix-away"><span class="fix-loss">TheHegs</span><span class="fix-score">81.52 <span class="final-chip">FINAL</span></span></div></div>
+</div>
+</section>
+<section id="table" class="duo-col">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>THE TABLE</h2>
+<div class="scroll">
+<table class="tbl">
+<thead><tr><th scope="col">#</th><th scope="col">TEAM</th><th scope="col">REC</th><th scope="col">PF</th><th scope="col">+/-</th></tr></thead>
+<tbody>
+<tr><td class="tbl-num">1</td><td>2001 New York Jets<div class="tbl-owner">Gorvel</div></td><td>11-2</td><td class="tbl-num">1837.46</td><td class="tbl-num tbl-move">–</td></tr>
+<tr><td class="tbl-num">2</td><td>KansasKeefKings<div class="tbl-owner">jackCronin</div></td><td>10-3</td><td class="tbl-num">1837.32</td><td class="tbl-num tbl-move">–</td></tr>
+<tr><td class="tbl-num">3</td><td>The Mighty Blues<div class="tbl-owner">tomsam23</div></td><td>8-5</td><td class="tbl-num">1627.10</td><td class="tbl-num tbl-move">–</td></tr>
+<tr><td class="tbl-num">4</td><td>danokeeffe<div class="tbl-owner">danokeeffe</div></td><td>8-5</td><td class="tbl-num">1433.42</td><td class="tbl-num tbl-move">–</td></tr>
+<tr><td class="tbl-num">5</td><td>TheHegs<div class="tbl-owner">TheHegs</div></td><td>6-7</td><td class="tbl-num">1681.14</td><td class="tbl-num tbl-move">–</td></tr>
+<tr><td class="tbl-num">6</td><td>X Gon’ Gibbs It To Ya<div class="tbl-owner">JakeM1998</div></td><td>5-8</td><td class="tbl-num">1572.72</td><td class="tbl-num tbl-move up">+2</td></tr>
+<tr><td class="tbl-num">7</td><td>The Dawg Pound Dropouts<div class="tbl-owner">conork29</div></td><td>5-8</td><td class="tbl-num">1564.40</td><td class="tbl-num tbl-move down">−1</td></tr>
+<tr><td class="tbl-num">8</td><td>Lombardeez Nutz<div class="tbl-owner">Scody94</div></td><td>5-8</td><td class="tbl-num">1538.06</td><td class="tbl-num tbl-move up">+1</td></tr>
+<tr><td class="tbl-num">9</td><td>D&#x27;Andre Spliff<div class="tbl-owner">DAndreSpliff</div></td><td>5-8</td><td class="tbl-num">1521.42</td><td class="tbl-num tbl-move down">−2</td></tr>
+<tr><td class="tbl-num">10</td><td>RipSirNicolasChubb<div class="tbl-owner">IanMcAuliffe</div></td><td>2-11</td><td class="tbl-num">1388.60</td><td class="tbl-num tbl-move">–</td></tr>
+</tbody>
+</table>
+</div>
+<p class="yard-desc" style="margin-top:.75rem">PF is season points for, after thirteen weeks. +/- is movement since Week 12. Gorvel leads Jack by a game and by 0.14 points. Tom and Dano are both 8-5, 193.68 points apart. Hegs is 6-7, fifth. Jake, Conor, Scody and Dara are all 5-8 and separated by 51.30 points. Ian is 2-11, last, and will stay there.</p>
+</section>
+</div>
+<section id="yards" class="wrap" style="scroll-margin-top:72px;">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>WHAT THE BENCH COST</h2>
+<p class="bc-lede">Managers left 114.60 on their benches this week, down from 209.92. One bench cost a game, and it was Conor's: a best lineup of 122.80 against Scody's 117.92. Conor left 37.10, the most of the week. Dara left 28.40 and lost by 33.98, so Dara's bench is off the hook, and Dara isn't. Gorvel, Hegs and Jake all started their best possible lineup: Gorvel because Gorvel, Jake because Jake had a good week and lost anyway, and Hegs because Hegs's bench was on holiday.</p>
+<ul class="bc-key"><li><span class="bc-sw scored"></span>Scored: the lineup they started</li><li><span class="bc-sw bench"></span>Bench: everything their bench scored</li><li><span class="bc-sw best"></span>Best: the best possible legal lineup</li></ul>
+<div class="bc-grid">
+<article class="sb flip" data-nick="Conor"><div class="sb-head"><span class="sb-res l" aria-label="Lost">L</span><span class="sb-name">Conor<span class="sb-team">The Dawg Pound Dropouts</span></span><span class="sb-left">left 37.10 on the bench</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.4180)"></span><span class="sb-val">85.70</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.3044)"></span><span class="sb-val">62.40</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.5990)"></span><span class="sb-val">122.80</span></span></div><p class="sb-flag">Best lineup would have beaten Scody (117.92)</p></article>
+<article class="sb" data-nick="Dara"><div class="sb-head"><span class="sb-res l" aria-label="Lost">L</span><span class="sb-name">Dara<span class="sb-team">D&#x27;Andre Spliff</span></span><span class="sb-left">left 28.40 on the bench</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.3361)"></span><span class="sb-val">68.90</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1932)"></span><span class="sb-val">39.60</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.4746)"></span><span class="sb-val">97.30</span></span></div></article>
+<article class="sb" data-nick="Tom"><div class="sb-head"><span class="sb-res w" aria-label="Won">W</span><span class="sb-name">Tom<span class="sb-team">The Mighty Blues</span></span><span class="sb-left">left 19.40 on the bench</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.4296)"></span><span class="sb-val">88.06</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.2259)"></span><span class="sb-val">46.30</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.5242)"></span><span class="sb-val">107.46</span></span></div></article>
+<article class="sb" data-nick="Scody"><div class="sb-head"><span class="sb-res w" aria-label="Won">W</span><span class="sb-name">Scody<span class="sb-team">Lombardeez Nutz</span></span><span class="sb-left">left 15.10 on the bench</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.5752)"></span><span class="sb-val">117.92</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.2747)"></span><span class="sb-val">56.32</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.6489)"></span><span class="sb-val">133.02</span></span></div></article>
+<article class="sb" data-nick="Dano"><div class="sb-head"><span class="sb-res w" aria-label="Won">W</span><span class="sb-name">Dano<span class="sb-team">danokeeffe</span></span><span class="sb-left">left 8.10 on the bench</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.5019)"></span><span class="sb-val">102.88</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1639)"></span><span class="sb-val">33.60</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.5414)"></span><span class="sb-val">110.98</span></span></div></article>
+<article class="sb" data-nick="Jack"><div class="sb-head"><span class="sb-res w" aria-label="Won">W</span><span class="sb-name">Jack<span class="sb-team">KansasKeefKings</span></span><span class="sb-left">left 4.10 on the bench</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.7755)"></span><span class="sb-val">158.98</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1766)"></span><span class="sb-val">36.20</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.7955)"></span><span class="sb-val">163.08</span></span></div></article>
+<article class="sb" data-nick="Ian"><div class="sb-head"><span class="sb-res l" aria-label="Lost">L</span><span class="sb-name">Ian<span class="sb-team">RipSirNicolasChubb</span></span><span class="sb-left">left 2.40 on the bench</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.5764)"></span><span class="sb-val">118.16</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1991)"></span><span class="sb-val">40.82</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.5881)"></span><span class="sb-val">120.56</span></span></div></article>
+<article class="sb" data-nick="Gorvel"><div class="sb-head"><span class="sb-res w" aria-label="Won">W</span><span class="sb-name">Gorvel<span class="sb-team">2001 New York Jets</span></span><span class="sb-left">played the best lineup available</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.6504)"></span><span class="sb-val">133.34</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1561)"></span><span class="sb-val">32.00</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.6504)"></span><span class="sb-val">133.34</span></span></div></article>
+<article class="sb" data-nick="Jake"><div class="sb-head"><span class="sb-res l" aria-label="Lost">L</span><span class="sb-name">Jake<span class="sb-team">X Gon’ Gibbs It To Ya</span></span><span class="sb-left">played the best lineup available</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.6274)"></span><span class="sb-val">128.62</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.1325)"></span><span class="sb-val">27.16</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.6274)"></span><span class="sb-val">128.62</span></span></div></article>
+<article class="sb" data-nick="Hegs"><div class="sb-head"><span class="sb-res l" aria-label="Lost">L</span><span class="sb-name">Hegs<span class="sb-team">TheHegs</span></span><span class="sb-left">played the best lineup available</span></div><div class="sb-row scored"><span class="sb-lab">Scored</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.3977)"></span><span class="sb-val">81.52</span></span></div><div class="sb-row bench"><span class="sb-lab">Bench</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.0000)"></span><span class="sb-val">0.00</span></span></div><div class="sb-row best"><span class="sb-lab">Best</span><span class="sb-track"><span class="sb-bar" style="width:calc((100% - 56px) * 0.3977)"></span><span class="sb-val">81.52</span></span></div></article>
+<aside class="bc-total"><p class="stat-label">LEFT ON BENCHES, LEAGUE-WIDE</p><p class="bc-total-num">114.60</p><ul class="bc-weeks five twelve thirteen" aria-label="Points left on benches by week"><li><span class="bc-wplot"><span class="bc-wv">181.08</span><span class="bc-wbar" style="height:55px"></span></span><span class="bc-wl">WK 1</span></li><li><span class="bc-wplot"><span class="bc-wv">127.68</span><span class="bc-wbar" style="height:39px"></span></span><span class="bc-wl">WK 2</span></li><li><span class="bc-wplot"><span class="bc-wv">177.28</span><span class="bc-wbar" style="height:54px"></span></span><span class="bc-wl">WK 3</span></li><li><span class="bc-wplot"><span class="bc-wv">202.46</span><span class="bc-wbar" style="height:62px"></span></span><span class="bc-wl">WK 4</span></li><li><span class="bc-wplot"><span class="bc-wv">75.96</span><span class="bc-wbar" style="height:23px"></span></span><span class="bc-wl">WK 5</span></li><li><span class="bc-wplot"><span class="bc-wv">123.24</span><span class="bc-wbar" style="height:38px"></span></span><span class="bc-wl">WK 6</span></li><li><span class="bc-wplot"><span class="bc-wv">170.60</span><span class="bc-wbar" style="height:52px"></span></span><span class="bc-wl">WK 7</span></li><li><span class="bc-wplot"><span class="bc-wv">130.90</span><span class="bc-wbar" style="height:40px"></span></span><span class="bc-wl">WK 8</span></li><li><span class="bc-wplot"><span class="bc-wv">108.36</span><span class="bc-wbar" style="height:33px"></span></span><span class="bc-wl">WK 9</span></li><li><span class="bc-wplot"><span class="bc-wv">178.28</span><span class="bc-wbar" style="height:54px"></span></span><span class="bc-wl">WK 10</span></li><li><span class="bc-wplot"><span class="bc-wv">44.88</span><span class="bc-wbar" style="height:14px"></span></span><span class="bc-wl">WK 11</span></li><li><span class="bc-wplot"><span class="bc-wv">209.92</span><span class="bc-wbar" style="height:64px"></span></span><span class="bc-wl">WK 12</span></li><li class="now"><span class="bc-wplot"><span class="bc-wv">114.60</span><span class="bc-wbar" style="height:35px"></span></span><span class="bc-wl">WK 13</span></li></ul><p class="bc-total-txt">Down from 209.92 in Week 12, the most of the season, to 114.60.</p></aside>
+</div>
+<p class="yard-desc" style="margin-top:1rem">The best possible lineup only makes legal moves: every player in their own position or the flex, and the flex here takes receivers and running backs only, never a tight end. And it only uses players you could genuinely have started: nobody signed after their own game, or after the slot they would have filled had already locked. That is why it is usually less than scored plus bench.</p>
+</section>
+<section id="injuries" class="wrap" style="scroll-margin-top:72px;">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>THE MEDICAL BAY</h2>
+<p class="yard-desc paragraph">Conor has the busiest ward, with five: Bhayshul Tuten, Davante Adams, Drake London, Alec Pierce and Kyren Williams. Ian has four. Jack has nobody in here at all, which is suspicious.</p>
+<div class="inj-row"><div class="inj-chip serious">OUT</div><div class="inj-player">Jayden Daniels</div><div class="inj-meta">QB · WAS · Ankle</div><p class="inj-quip">Four passes, no completions, 0.40 for Dara, and now out. Dara's quarterback is out, and so, very nearly, is Dara.</p></div>
+<div class="inj-row"><div class="inj-chip serious">IR</div><div class="inj-player">Lamar Jackson</div><div class="inj-meta">QB · BAL · Thumb (surgery)</div><p class="inj-quip">On the NFL's injured reserve and on Hegs's bench, and Baltimore had a bye anyway. Dak Prescott started for Hegs again: 9.82. Dallas have a bye in Week 14, and Hegs's other quarterback is Lamar.</p></div>
+<div class="inj-row"><div class="inj-chip serious">OUT</div><div class="inj-player">Brock Bowers</div><div class="inj-meta">TE · LV · Ankle</div><p class="inj-quip">Out, and on a bye, which is being unavailable twice. Hegs signed Dalton Kincaid on Wednesday and started Kincaid: 14.10.</p></div>
+<div class="inj-row"><div class="inj-chip serious">OUT</div><div class="inj-player">Drake Maye</div><div class="inj-meta">QB · NE · Ankle</div><p class="inj-quip">Dano signed Sam Darnold on Thursday to stand in: 6.28. Dano won by 33.98. Dano could start a traffic cone at quarterback and clinch.</p></div>
+<div class="inj-row"><div class="inj-chip serious">OUT</div><div class="inj-player">Antonio Williams</div><div class="inj-meta">WR · WAS · Knee (meniscus, surgery)</div><p class="inj-quip">Tom's favourite bench receiver is having surgery. 0.00, which this week was still 1.00 more than Tom's kicker.</p></div>
+<div class="inj-row"><div class="inj-chip quar">Q</div><div class="inj-player">Kyren Williams</div><div class="inj-meta">RB · LAR · Toe</div><p class="inj-quip">2.50 in Conor's flex, with Khalil Shakir's 20.00 on the bench. The toe is not the problem here.</p></div>
+<div class="inj-row"><div class="inj-chip quar">Q</div><div class="inj-player">Drake London</div><div class="inj-meta">WR · ATL · Arm</div><p class="inj-quip">22.80 for Conor with a sore arm, the best score in Conor's lineup. The one part of Conor's team that worked was the injured one.</p></div>
+<div class="inj-row"><div class="inj-chip quar">Q</div><div class="inj-player">Jahmyr Gibbs</div><div class="inj-meta">RB · DET · Ankle</div><p class="inj-quip">23.50 for Tom, with an ankle. Gibbs is questionable the way the sun coming up is questionable.</p></div>
+<div class="inj-row"><div class="inj-chip quar">Q</div><div class="inj-player">Matthew Golden</div><div class="inj-meta">WR · GB · Ankle</div><p class="inj-quip">26.60 for Jake with an ankle, Jake's second-best score of the week, behind Purdy's 30.32.</p></div>
+<div class="inj-row"><div class="inj-chip quar">Q</div><div class="inj-player">Caleb Williams</div><div class="inj-meta">QB · CHI · Finger</div><p class="inj-quip">21.16 on Jake's bench with a finger. Week 14 is a knockout, and Jake has two quarterbacks to choose from. No pressure.</p></div>
+<p class="yard-desc paragraph" style="margin-top:1rem">Still in the bay: Keon Coleman (out, a coach's decision) and Deebo Samuel (out, shoulder), Gorvel's. Ollie Gordon II and Quinshon Judkins (questionable), Chimere Dike (IR) and Seth McGowan (out), Ian's. Tee Higgins (out) and Jameson Williams (questionable), Scody's. Bhayshul Tuten (out), Davante Adams and Alec Pierce (IR), Conor's. Colston Loveland and Parker Washington (out), Dano's. A.J. Brown (IR), Dara's. Cam Skattebo (out), Tom's. Brenton Strange (out, concussion), Jake's.</p>
+</section>
+<section id="extra" class="wrap" style="scroll-margin-top:72px;">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>ALSO THIS WEEK</h2>
+<div class="side-note">
+<p class="side-head">THE 1 SEED, BY A WHISKER</p>
+<p class="side-txt">Gorvel 1837.46, Jack 1837.32. After 13 weeks and every catch, carry and kick, the top two are 0.14 points apart, which in this league's scoring is 1.4 receiving yards. Gorvel is a game ahead, so Week 14 is simple: Gorvel wins and is the 1 seed; Jack wins by more than 0.14 and Jack is. Both already have a bye. It is only for pride. Neither of them has ever been told that's not enough.</p>
+</div>
+<div class="side-note">
+<p class="side-head">THE ADVICE AUDIT, WEEK 13</p>
+<p class="side-txt">Last week's footer gave advice sideways. Jack (beat Jake with Jake's old players): Chase 30.20, done. Jake (beat Jack with Jack's old players): Cook 14.30, Flowers on a bye. Tom (pick the other quarterback): Tom released the other one, signed a new other one, and picked right by 0.76. Dano (win one game, just the one): done, and clinched. Dara (beat Dano, start Warren): lost, and Warren was on a bye. Conor (beat Scody, bench anyone with 0.00): Conor started nobody on 0.00. Conor started a 1.00, a 2.20 and a 2.50 instead, and lost. Scody (win both, then pray): one down. Hegs (there are 31 other defences): Hegs started Tampa Bay again, and Tampa Bay scored 13.00, joint second-best defence score anyone started. Gorvel (try losing a game): won. Ian (ruin someone's December): lost to Gorvel. Dara's December is next. Finding: three out of ten, and Tampa Bay.</p>
+</div>
+<div class="side-note">
+<p class="side-head">THE KINGMAKER, PART TWO</p>
+<p class="side-txt">Ian has clinched last place, and plays Dara in Week 14. If Ian wins, Dara is out. Ian has won two games all season. A third ends Dara's. This page has no favourite in that game, and also it's Ian.</p>
+</div>
+<div class="side-note">
+<p class="side-head">THE AUTUMN OF THE BYES</p>
+<p class="side-txt">Four teams had a bye in Week 13: Baltimore, Indianapolis, Las Vegas and the New York Jets. Hegs had five players from them, the most; nobody else had more than two. Hegs lost by 6.54. And it isn't over: Arizona and Dallas have a bye in Week 14, which takes Tyler Allgeier and Trey McBride from Scody and Dak Prescott from Hegs, in the last week of the hunt.</p>
+</div>
+</section>
+<section id="zone" class="wrap" style="scroll-margin-top:72px;">
+<h2 class="sec-head"><svg class="ball-marker ball" aria-hidden="true"><use href="#ball"></use></svg>THE BIG NEWS ZONE</h2>
+<p class="yard-desc paragraph">A three-minute whip-around of Week 13, the quietest week of the season: Jack, Jake and Ja&#x27;Marr Chase, Dara&#x27;s 68.90, the Tate benching, Tom&#x27;s lowest winning score, Dano&#x27;s clinch, Gorvel&#x27;s trades and the hunt for the last two places. It is presented by Bot Hanson, the Big News Zone&#x27;s AI anchor: a robot, not a real broadcaster, and every number it says is one from this page.</p>
+<video class="zone-video" controls playsinline preload="metadata" poster="redzone-poster.jpg">
+<source src="redzone.mp4" type="video/mp4">
+<track kind="captions" src="redzone.vtt" srclang="en" label="English" default>
+<a href="redzone.mp4">Download the Week 13 whip-around (MP4)</a>
+</video>
+</section>
+<footer class="foot">
+<p class="foot-intro">Week 14 next, the last week of the regular season, and the hunt. Jack: beat Gorvel by 0.15 or more. Gorvel: beat Jack by anything. Tom: start a kicker with a positive number. Dano: you're in, so score some points before the playoffs, for the look of it. Hegs: beat Dano and stop reading this page. Jake: beat Scody. That's the whole plan. Scody: beat Jake, then watch Conor's game through your fingers. Conor: start Carnell Tate. Start Carnell Tate. Start Carnell Tate. Dara: beat Ian by a lot, then by a bit more. Ian: one game left, against Dara. Make it count. Everyone else: don't tell your motha.</p>
+<nav class="foot-nav" aria-label="Review weeks">
+<a class="foot-link" href="../week-12/">← WEEK 12</a>
+<a class="foot-link" href="../">ALL WEEKS</a>
+</nav>
+<p class="foot-meta">Compiled from the Sleeper API · League 1389724530838114304 · Week 13, 2026 season</p>
+<a href="#top" class="top-btn">TOP</a>
+</footer>
+</body>
+</html>
